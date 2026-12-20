@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: B. O. Peirce, A Short Table of Integrals, Boston, Ginn, 1910. -->
+<!-- Catalog record: books/peirce-table-of-integrals-1910.yml.  Scan: internet-archive integralstable00peirrich. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-peirce-table-of-integrals-1910">
+        <title>A Short Table of Integrals</title>
+
+        <frontmatter>
+            <bibinfo>
+                <author><personname>B. O. Peirce</personname></author>
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <!-- Original: A Short Table of Integrals, printed pages [1]-[2] -->
+            <xi:include href="entries/front-matter.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. Fundamental forms, printed pages 3-4 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. Rational algebraic functions, printed pages 5-15 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. Irrational algebraic functions, printed pages 16-30 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. Miscellaneous algebraic expressions, printed pages 31-34 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: V. Transcendental functions, printed pages 35-61 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: VI. Miscellaneous definite integrals, printed pages 62-65 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: VII. Elliptic integrals, printed pages 66-72 -->
+        <xi:include href="entries/ch7.ptx"/>
+        <!-- Original: VIII. Auxiliary formulas, printed pages 73-114 -->
+        <xi:include href="entries/ch8.ptx"/>
+        <!-- Original: Tables, printed pages 121 -->
+        <xi:include href="entries/tables.ptx"/>
+
+        <backmatter>
+            <!-- Original: Page index, printed pages 152 -->
+            <xi:include href="entries/index.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
