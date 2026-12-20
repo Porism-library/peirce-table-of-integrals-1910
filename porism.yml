@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: peirce-table-of-integrals-1910
+scan: {provider: internet-archive, provider_id: "integralstable00peirrich", sha256: eb0b89bfcf54ed5e72e58b93dce1d0a0cc1c593869fd63da130831347b2530e2}
