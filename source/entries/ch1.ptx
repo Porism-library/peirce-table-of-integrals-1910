@@ -1,8 +1,119 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: I. Fundamental forms -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 3 (PDF 7) -->
+    <!-- The page opens with the book's general heading "TABLE OF INTEGRALS." above this chapter's heading; see notes. -->
     <title>Fundamental forms</title>
+
+    <!-- Original: formula 1 -->
     <p>
-        Not yet transcribed (printed pages 3-4).
+        <md xml:id="ch1-eq-1">\int a\, dx = ax. \tag{1}</md>
+    </p>
+
+    <!-- Original: formula 2 -->
+    <p>
+        <md xml:id="ch1-eq-2">\int af(x)\, dx = a\int f(x)\, dx. \tag{2}</md>
+    </p>
+
+    <!-- Original: formula 3 -->
+    <p>
+        <md xml:id="ch1-eq-3">\int \frac{dx}{x} = \log x. \quad [\log x = \log(-x) + (2k+1)\pi i.] \tag{3}</md>
+    </p>
+
+    <!-- Original: formula 4 -->
+    <p>
+        <md xml:id="ch1-eq-4">\int x^m\, dx = \frac{x^{m+1}}{m+1}, \text{ when } m \text{ is different from } -1. \tag{4}</md>
+    </p>
+
+    <!-- Original: formula 5 -->
+    <p>
+        <md xml:id="ch1-eq-5">\int e^x\, dx = e^x. \tag{5}</md>
+    </p>
+
+    <!-- Original: formula 6 -->
+    <p>
+        <md xml:id="ch1-eq-6">\int a^x \log a\, dx = a^x. \tag{6}</md>
+    </p>
+
+    <!-- Original: formula 7 -->
+    <p>
+        <md xml:id="ch1-eq-7">\int \frac{dx}{1+x^2} = \tan^{-1}x, \text{ or } -\ctn^{-1}x. \tag{7}</md>
+    </p>
+
+    <!-- Original: formula 8 -->
+    <!-- The last x is worn (it looks like a chi) and no period follows it on the page; read as x, period not supplied. -->
+    <p>
+        <md xml:id="ch1-eq-8">\int \frac{dx}{\sqrt{1-x^2}} = \sin^{-1}x, \text{ or } -\cos^{-1}x \tag{8}</md>
+    </p>
+
+    <!-- Original: formula 9 -->
+    <p>
+        <md xml:id="ch1-eq-9">\int \frac{dx}{x\sqrt{x^2-1}} = \sec^{-1}x, \text{ or } -\csc^{-1}x. \tag{9}</md>
+    </p>
+
+    <!-- Original: formula 10 -->
+    <p>
+        <md xml:id="ch1-eq-10">\int \frac{dx}{\sqrt{2x-x^2}} = \versin^{-1}x, \text{ or } -\coversin^{-1}x. \tag{10}</md>
+    </p>
+
+    <!-- page 4 (PDF 8) -->
+    <!-- Original: formula 11 -->
+    <p>
+        <md xml:id="ch1-eq-11">\int \cos x\, dx = \sin x, \text{ or } -\coversin x. \tag{11}</md>
+    </p>
+
+    <!-- Original: formula 12 -->
+    <p>
+        <md xml:id="ch1-eq-12">\int \sin x\, dx = -\cos x, \text{ or } \versin x. \tag{12}</md>
+    </p>
+
+    <!-- Original: formula 13 -->
+    <p>
+        <md xml:id="ch1-eq-13">\int \ctn x\, dx = \log \sin x. \tag{13}</md>
+    </p>
+
+    <!-- Original: formula 14 -->
+    <p>
+        <md xml:id="ch1-eq-14">\int \tan x\, dx = -\log \cos x. \tag{14}</md>
+    </p>
+
+    <!-- Original: formula 15 -->
+    <p>
+        <md xml:id="ch1-eq-15">\int \tan x \sec x\, dx = \sec x. \tag{15}</md>
+    </p>
+
+    <!-- Original: formula 16 -->
+    <p>
+        <md xml:id="ch1-eq-16">\int \sec^2 x\, dx = \tan x. \tag{16}</md>
+    </p>
+
+    <!-- Original: formula 17 -->
+    <p>
+        <md xml:id="ch1-eq-17">\int \csc^2 x\, dx = -\ctn x. \tag{17}</md>
+    </p>
+
+    <p>
+        In the following formulas, <m>u</m>, <m>v</m>, <m>w</m>, and <m>y</m> represent any functions of <m>x</m>:
+    </p>
+
+    <!-- Original: formula 18 -->
+    <p>
+        <md xml:id="ch1-eq-18">\int (u + v + w + \text{etc.})\, dx = \int u\, dx + \int v\, dx + \int w\, dx + \text{etc.} \tag{18}</md>
+    </p>
+
+    <!-- Original: formula 19 a -->
+    <p>
+        <md xml:id="ch1-eq-19a">\int u\, dv = uv - \int v\, du. \tag{19a}</md>
+    </p>
+
+    <!-- Original: formula 19 b -->
+    <p>
+        <md xml:id="ch1-eq-19b">\int u \frac{dv}{dx}\, dx = uv - \int v \frac{du}{dx}\, dx. \tag{19b}</md>
+    </p>
+
+    <!-- Original: formula 20 -->
+    <!-- The y of the inner dy is broken in the print (looks like a dotless i with a tail); read as dy.  No period after the formula on the page. -->
+    <p>
+        <md xml:id="ch1-eq-20">\int f(y)\, dx = \int \frac{f(y)\, dy}{\dfrac{dy}{dx}} \tag{20}</md>
     </p>
 </chapter>
