@@ -8,6 +8,9 @@
         <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
         <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
         <macros>
+            \newcommand{\ctn}{\operatorname{ctn}}
+            \newcommand{\versin}{\operatorname{versin}}
+            \newcommand{\coversin}{\operatorname{coversin}}
         </macros>
     </docinfo>
 
