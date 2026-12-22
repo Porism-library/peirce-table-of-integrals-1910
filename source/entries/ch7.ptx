@@ -277,7 +277,7 @@
         <md>
             <mrow xml:id="ch7-eq-550">\int_\alpha^x \frac{dx}{\sqrt{(x - \alpha)\,(x - \beta)\,(x - \gamma)\,(x - \delta)}} \tag{550}</mrow>
             <mrow>= \frac{2}{\sqrt{(\alpha - \gamma)\,(\beta - \delta)}}\operatorname{sn}^{-1}\left(\sqrt{\frac{\beta - \delta}{\alpha - \delta}\cdot\frac{x - \alpha}{x - \beta}},\ \sqrt{\frac{\beta - \gamma}{\alpha - \gamma}\cdot\frac{\alpha - \delta}{\beta - \delta}}\right).</mrow>
-            <mrow>\qquad\qquad\qquad\qquad\qquad\qquadx \gt \alpha.</mrow>
+            <mrow>\qquad\qquad\qquad\qquad\qquad\qquad x \gt \alpha.</mrow>
         </md>
     </p>
 

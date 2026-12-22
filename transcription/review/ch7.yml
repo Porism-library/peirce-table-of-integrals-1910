@@ -1,0 +1,23 @@
+entry: ch7
+decisions:
+  - pdf_page: 73
+    where: "formula 542, upper limit of the integral"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "The page image shows a small upper limit wider than the lower-limit x, consistent with ∞ (the transcriber's 800 dpi zoom p73d read ∞). The mathematics settles it: at x → ∞ the right side sn⁻¹(√((α−γ)/(x−γ)), …) → 0, which fits ∫_x^∞ and not an upper limit x. Kept \\infty."
+  - pdf_page: 74
+    where: "formula 550, third line (condition 'x > α.')"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "'\\qquadx' is an undefined control sequence; it is now '\\qquad x \\gt \\alpha.'"
+  - pdf_page: 74
+    where: "formula 551, condition 'α > x > β'"
+    reviewers: []
+    severity: minor
+    verdict: question
+    note: "At 150 dpi the condition line of 551 seems to have no closing period, while 552 and the others do. I could not zoom (shell commands were unavailable in this session). Transcription left with the period. Someone should zoom page 74 at the right end of 551's condition line and decide: if the period really is missing, keep it as printed with a comment."
+summary: "One real defect fixed: the '\\qquadx' markup typo in 550. The worn upper limit of 542 is kept as ∞, which the mathematics confirms. One possible missing period after 551's condition is left as a question, because the scan could not be zoomed in this session."
