@@ -1,8 +1,2803 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VIII. Auxiliary formulas -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 73 (PDF 77) -->
     <title>Auxiliary formulas</title>
-    <p>
-        Not yet transcribed (printed pages 73-114).
-    </p>
+
+    <!-- Original: A. Trigonometric Functions -->
+    <section xml:id="ch8-section-a">
+        <title>Trigonometric Functions</title>
+
+        <!-- Original: formula 570 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-570">\tan\alpha\cdot\ctn\alpha = \sin\alpha\cdot\csc\alpha = \cos\alpha\cdot\sec\alpha = 1. \tag{570}</mrow>
+                <mrow>\tan\alpha = \sin\alpha\div\cos\alpha,\quad \sec^2\alpha = 1 + \tan^2\alpha,</mrow>
+                <mrow>\csc^2\alpha = 1 + \ctn^2\alpha,\quad \sin^2\alpha + \cos^2\alpha = 1.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 571 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-571">\sin\alpha \amp = \sqrt{1 - \cos^2\alpha} = 2\sin\tfrac{1}{2}\alpha\cdot\cos\tfrac{1}{2}\alpha = \cos\alpha\cdot\tan\alpha \tag{571}</mrow>
+                <mrow>\amp = \frac{1}{\sqrt{1 + \ctn^2\alpha}} = \frac{\tan\alpha}{\sqrt{1 + \tan^2\alpha}} = \sqrt{\frac{1 - \cos 2\alpha}{2}} = \frac{2\tan\frac{1}{2}\alpha}{1 + \tan^2\frac{1}{2}\alpha}</mrow>
+                <mrow>\amp = \sqrt{\frac{\sec^2\alpha - 1}{\sec^2\alpha}} = \ctn\tfrac{1}{2}\alpha\cdot(1 - \cos\alpha) = \tan\tfrac{1}{2}\alpha\cdot(1 + \cos\alpha).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 572 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-572">\cos\alpha \amp = \sqrt{1 - \sin^2\alpha} = \frac{1}{\sqrt{1 + \tan^2\alpha}} = \frac{\ctn\alpha}{\sqrt{1 + \ctn^2\alpha}} \tag{572}</mrow>
+                <mrow>\amp = \sqrt{\frac{1 + \cos 2\alpha}{2}} = \frac{1 - \tan^2\frac{1}{2}\alpha}{1 + \tan^2\frac{1}{2}\alpha} = \cos^2\tfrac{1}{2}\alpha - \sin^2\tfrac{1}{2}\alpha</mrow>
+                <mrow>\amp = 1 - 2\sin^2\tfrac{1}{2}\alpha = 2\cos^2\tfrac{1}{2}\alpha - 1 = \sin\alpha\cdot\ctn\alpha</mrow>
+                <mrow>\amp = \frac{\sin 2\alpha}{2\sin\alpha} = \sqrt{\frac{\csc^2\alpha - 1}{\csc^2\alpha}} = \frac{\ctn\frac{1}{2}\alpha - \tan\frac{1}{2}\alpha}{\ctn\frac{1}{2}\alpha + \tan\frac{1}{2}\alpha}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 573 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-573">\tan\alpha \amp = \frac{\sin\alpha}{\sqrt{1 - \sin^2\alpha}} = \frac{\sqrt{1 - \cos^2\alpha}}{\cos\alpha} = \frac{\sin 2\alpha}{1 + \cos 2\alpha} \tag{573}</mrow>
+                <mrow>\amp = \frac{1 - \cos 2\alpha}{\sin 2\alpha} = \sqrt{\frac{1 - \cos 2\alpha}{1 + \cos 2\alpha}} = \frac{2\tan\frac{1}{2}\alpha}{1 - \tan^2\frac{1}{2}\alpha}</mrow>
+                <mrow>\amp = \frac{\sec\alpha}{\csc\alpha} = \frac{2}{\ctn\frac{1}{2}\alpha - \tan\frac{1}{2}\alpha} = \frac{2\ctn\frac{1}{2}\alpha}{\ctn^2\frac{1}{2}\alpha - 1}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 74 (PDF 78) -->
+        <!-- Original: formula 574 (a ruled table) -->
+        <p xml:id="ch8-eq-574">
+            574.
+        </p>
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+            <col halign="left" right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col/>
+            <row header="yes" bottom="minor">
+                <cell/>
+                <cell><m>-\alpha.</m></cell>
+                <cell><m>90^\circ \pm \alpha.</m></cell>
+                <cell><m>180^\circ \pm \alpha.</m></cell>
+                <cell><m>270^\circ \pm \alpha.</m></cell>
+                <cell><m>360^\circ \pm \alpha.</m></cell>
+            </row>
+            <row>
+                <cell>sin</cell>
+                <cell><m>-\sin\alpha</m></cell>
+                <cell><m>+\cos\alpha</m></cell>
+                <cell><m>\mp\sin\alpha</m></cell>
+                <cell><m>-\cos\alpha</m></cell>
+                <cell><m>\pm\sin\alpha</m></cell>
+            </row>
+            <row>
+                <cell>cos</cell>
+                <cell><m>+\cos\alpha</m></cell>
+                <cell><m>\mp\sin\alpha</m></cell>
+                <cell><m>-\cos\alpha</m></cell>
+                <cell><m>\pm\sin\alpha</m></cell>
+                <cell><m>+\cos\alpha</m></cell>
+            </row>
+            <row>
+                <cell>tan</cell>
+                <cell><m>-\tan\alpha</m></cell>
+                <cell><m>\mp\ctn\alpha</m></cell>
+                <cell><m>\pm\tan\alpha</m></cell>
+                <cell><m>\mp\ctn\alpha</m></cell>
+                <cell><m>\pm\tan\alpha</m></cell>
+            </row>
+            <row>
+                <cell>ctn</cell>
+                <cell><m>-\ctn\alpha</m></cell>
+                <cell><m>\mp\tan\alpha</m></cell>
+                <cell><m>\pm\ctn\alpha</m></cell>
+                <cell><m>\mp\tan\alpha</m></cell>
+                <cell><m>\pm\ctn\alpha</m></cell>
+            </row>
+            <row>
+                <cell>sec</cell>
+                <cell><m>+\sec\alpha</m></cell>
+                <cell><m>\mp\csc\alpha</m></cell>
+                <cell><m>-\sec\alpha</m></cell>
+                <cell><m>\pm\csc\alpha</m></cell>
+                <cell><m>+\sec\alpha</m></cell>
+            </row>
+            <row>
+                <cell>csc</cell>
+                <cell><m>-\csc\alpha</m></cell>
+                <cell><m>+\sec\alpha</m></cell>
+                <cell><m>\mp\csc\alpha</m></cell>
+                <cell><m>-\sec\alpha</m></cell>
+                <cell><m>\pm\csc\alpha</m></cell>
+            </row>
+        </tabular>
+
+        <!-- Original: formula 575 (a ruled table) -->
+        <p xml:id="ch8-eq-575">
+            575.
+        </p>
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+            <col halign="left" right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col/>
+            <row header="yes" bottom="minor">
+                <cell/>
+                <cell><m>0^\circ.</m></cell>
+                <cell><m>30^\circ.</m></cell>
+                <cell><m>45^\circ.</m></cell>
+                <cell><m>60^\circ.</m></cell>
+                <cell><m>90^\circ.</m></cell>
+                <cell><m>120^\circ.</m></cell>
+                <cell><m>135^\circ.</m></cell>
+                <cell><m>150^\circ.</m></cell>
+                <cell><m>180^\circ.</m></cell>
+            </row>
+            <row>
+                <cell>sin</cell>
+                <cell><m>0</m></cell>
+                <cell><m>\frac{1}{2}</m></cell>
+                <cell><m>\frac{1}{2}\sqrt{2}</m></cell>
+                <cell><m>\frac{1}{2}\sqrt{3}</m></cell>
+                <cell><m>1</m></cell>
+                <cell><m>\frac{1}{2}\sqrt{3}</m></cell>
+                <cell><m>\frac{1}{2}\sqrt{2}</m></cell>
+                <cell><m>\frac{1}{2}</m></cell>
+                <cell><m>0</m></cell>
+            </row>
+            <row>
+                <cell>cos</cell>
+                <cell><m>1</m></cell>
+                <cell><m>\frac{1}{2}\sqrt{3}</m></cell>
+                <cell><m>\frac{1}{2}\sqrt{2}</m></cell>
+                <cell><m>\frac{1}{2}</m></cell>
+                <cell><m>0</m></cell>
+                <cell><m>-\frac{1}{2}</m></cell>
+                <cell><m>-\frac{1}{2}\sqrt{2}</m></cell>
+                <cell><m>-\frac{1}{2}\sqrt{3}</m></cell>
+                <cell><m>-1</m></cell>
+            </row>
+            <row>
+                <cell>tan</cell>
+                <cell><m>0</m></cell>
+                <cell><m>\dfrac{1}{\sqrt{3}}</m></cell>
+                <cell><m>1</m></cell>
+                <cell><m>\sqrt{3}</m></cell>
+                <cell><m>\infty</m></cell>
+                <cell><m>-\sqrt{3}</m></cell>
+                <cell><m>-1</m></cell>
+                <cell><m>-\dfrac{1}{\sqrt{3}}</m></cell>
+                <cell><m>0</m></cell>
+            </row>
+            <row>
+                <cell>ctn</cell>
+                <cell><m>\infty</m></cell>
+                <cell><m>\sqrt{3}</m></cell>
+                <cell><m>1</m></cell>
+                <cell><m>\dfrac{1}{\sqrt{3}}</m></cell>
+                <cell><m>0</m></cell>
+                <cell><m>-\dfrac{1}{\sqrt{3}}</m></cell>
+                <cell><m>-1</m></cell>
+                <cell><m>-\sqrt{3}</m></cell>
+                <cell><m>\infty</m></cell>
+            </row>
+            <row>
+                <cell>sec</cell>
+                <cell><m>1</m></cell>
+                <cell><m>\dfrac{2}{\sqrt{3}}</m></cell>
+                <cell><m>\sqrt{2}</m></cell>
+                <cell><m>2</m></cell>
+                <cell><m>\infty</m></cell>
+                <cell><m>-2</m></cell>
+                <cell><m>-\sqrt{2}</m></cell>
+                <cell><m>-\dfrac{2}{\sqrt{3}}</m></cell>
+                <cell><m>-1</m></cell>
+            </row>
+            <row>
+                <cell>csc</cell>
+                <cell><m>\infty</m></cell>
+                <cell><m>2</m></cell>
+                <cell><m>\sqrt{2}</m></cell>
+                <cell><m>\dfrac{2}{\sqrt{3}}</m></cell>
+                <cell><m>1</m></cell>
+                <cell><m>\dfrac{2}{\sqrt{3}}</m></cell>
+                <cell><m>\sqrt{2}</m></cell>
+                <cell><m>2</m></cell>
+                <cell><m>\infty</m></cell>
+            </row>
+        </tabular>
+
+        <!-- Original: formula 576 -->
+        <p>
+            <md xml:id="ch8-eq-576">\sin\tfrac{1}{2}\alpha = \sqrt{\tfrac{1}{2}(1 - \cos\alpha)}. \tag{576}</md>
+        </p>
+
+        <!-- Original: formula 577 -->
+        <p>
+            <md xml:id="ch8-eq-577">\cos\tfrac{1}{2}\alpha = \sqrt{\tfrac{1}{2}(1 + \cos\alpha)}. \tag{577}</md>
+        </p>
+
+        <!-- Original: formula 578 -->
+        <p>
+            <md xml:id="ch8-eq-578">\tan\tfrac{1}{2}\alpha = \sqrt{\frac{1 - \cos\alpha}{1 + \cos\alpha}} = \frac{1 - \cos\alpha}{\sin\alpha} = \frac{\sin\alpha}{1 + \cos\alpha}. \tag{578}</md>
+        </p>
+
+        <!-- Original: formula 579 -->
+        <p>
+            <md xml:id="ch8-eq-579">\sin 2\alpha = 2\sin\alpha\cos\alpha. \tag{579}</md>
+        </p>
+
+        <!-- Original: formula 580 -->
+        <p>
+            <md xml:id="ch8-eq-580">\sin 3\alpha = 3\sin\alpha - 4\sin^3\alpha. \tag{580}</md>
+        </p>
+
+        <!-- Original: formula 581 -->
+        <p>
+            <md xml:id="ch8-eq-581">\sin 4\alpha = 8\cos^3\alpha\cdot\sin\alpha - 4\cos\alpha\sin\alpha. \tag{581}</md>
+        </p>
+
+        <!-- page 75 (PDF 79) -->
+        <!-- Original: formula 582 -->
+        <p>
+            <md xml:id="ch8-eq-582">\sin 5\alpha = 5\sin\alpha - 20\sin^3\alpha + 16\sin^5\alpha. \tag{582}</md>
+        </p>
+
+        <!-- Original: formula 583 -->
+        <p>
+            <md xml:id="ch8-eq-583">\sin 6\alpha = 32\cos^5\alpha\sin\alpha - 32\cos^3\alpha\sin\alpha + 6\cos\alpha\sin\alpha. \tag{583}</md>
+        </p>
+
+        <!-- Original: formula 584 -->
+        <p>
+            <md xml:id="ch8-eq-584">\cos 2\alpha = \cos^2\alpha - \sin^2\alpha = 1 - 2\sin^2\alpha = 2\cos^2\alpha - 1. \tag{584}</md>
+        </p>
+
+        <!-- Original: formula 585 -->
+        <p>
+            <md xml:id="ch8-eq-585">\cos 3\alpha = 4\cos^3\alpha - 3\cos\alpha. \tag{585}</md>
+        </p>
+
+        <!-- Original: formula 586 -->
+        <p>
+            <md xml:id="ch8-eq-586">\cos 4\alpha = 8\cos^4\alpha - 8\cos^2\alpha + 1. \tag{586}</md>
+        </p>
+
+        <!-- Original: formula 587 -->
+        <p>
+            <md xml:id="ch8-eq-587">\cos 5\alpha = 16\cos^5\alpha - 20\cos^3\alpha + 5\cos\alpha. \tag{587}</md>
+        </p>
+
+        <!-- Original: formula 588 -->
+        <p>
+            <md xml:id="ch8-eq-588">\cos 6\alpha = 32\cos^6\alpha - 48\cos^4\alpha + 18\cos^2\alpha - 1. \tag{588}</md>
+        </p>
+
+        <!-- Original: formula 589 -->
+        <p>
+            <md xml:id="ch8-eq-589">\tan 2\alpha = \frac{2\tan\alpha}{1 - \tan^2\alpha}. \tag{589}</md>
+        </p>
+
+        <!-- Original: formula 590 -->
+        <p>
+            <md xml:id="ch8-eq-590">\ctn 2\alpha = \frac{\ctn^2\alpha - 1}{2\ctn\alpha}. \tag{590}</md>
+        </p>
+
+        <!-- Original: formula 591 -->
+        <p>
+            <md xml:id="ch8-eq-591">\sin(\alpha \pm \beta) = \sin\alpha\cdot\cos\beta \pm \cos\alpha\cdot\sin\beta. \tag{591}</md>
+        </p>
+
+        <!-- Original: formula 592 -->
+        <p>
+            <md xml:id="ch8-eq-592">\cos(\alpha \pm \beta) = \cos\alpha\cdot\cos\beta \mp \sin\alpha\cdot\sin\beta. \tag{592}</md>
+        </p>
+
+        <!-- Original: formula 593 -->
+        <p>
+            <md xml:id="ch8-eq-593">\tan(\alpha \pm \beta) = \frac{\tan\alpha \pm \tan\beta}{1 \mp \tan\alpha\cdot\tan\beta}. \tag{593}</md>
+        </p>
+
+        <!-- Original: formula 594 -->
+        <p>
+            <md xml:id="ch8-eq-594">\ctn(\alpha \pm \beta) = \frac{\ctn\alpha\cdot\ctn\beta \mp 1}{\ctn\alpha \pm \ctn\beta}. \tag{594}</md>
+        </p>
+
+        <!-- Original: formula 595 -->
+        <p>
+            <md xml:id="ch8-eq-595">\sin\alpha \pm \sin\beta = 2\sin\tfrac{1}{2}(\alpha \pm \beta)\cdot\cos\tfrac{1}{2}(\alpha \mp \beta). \tag{595}</md>
+        </p>
+
+        <!-- Original: formula 596 -->
+        <p>
+            <md xml:id="ch8-eq-596">\cos\alpha + \cos\beta = 2\cos\tfrac{1}{2}(\alpha + \beta)\cdot\cos\tfrac{1}{2}(\alpha - \beta). \tag{596}</md>
+        </p>
+
+        <!-- Original: formula 597 -->
+        <p>
+            <md xml:id="ch8-eq-597">\cos\alpha - \cos\beta = -2\sin\tfrac{1}{2}(\alpha + \beta)\cdot\sin\tfrac{1}{2}(\alpha - \beta). \tag{597}</md>
+        </p>
+
+        <!-- Original: formula 598 -->
+        <p>
+            <md xml:id="ch8-eq-598">\tan\alpha \pm \tan\beta = \frac{\sin(\alpha \pm \beta)}{\cos\alpha\cdot\cos\beta}. \tag{598}</md>
+        </p>
+
+        <!-- Original: formula 599 -->
+        <p>
+            <md xml:id="ch8-eq-599">\ctn\alpha \pm \ctn\beta = \pm\frac{\sin(\alpha \pm \beta)}{\sin\alpha\cdot\sin\beta}. \tag{599}</md>
+        </p>
+
+        <!-- page 76 (PDF 80) -->
+        <!-- Original: formula 600 -->
+        <p>
+            <md xml:id="ch8-eq-600">\frac{\sin\alpha \pm \sin\beta}{\cos\alpha + \cos\beta} = \tan\tfrac{1}{2}(\alpha \pm \beta). \tag{600}</md>
+        </p>
+
+        <!-- Original: formula 601 -->
+        <p>
+            <md xml:id="ch8-eq-601">\frac{\sin\alpha \pm \sin\beta}{\cos\alpha - \cos\beta} = -\ctn\tfrac{1}{2}(\alpha \mp \beta). \tag{601}</md>
+        </p>
+
+        <!-- Original: formula 602 -->
+        <p>
+            <md xml:id="ch8-eq-602">\frac{\sin\alpha + \sin\beta}{\sin\alpha - \sin\beta} = \frac{\tan\frac{1}{2}(\alpha + \beta)}{\tan\frac{1}{2}(\alpha - \beta)}. \tag{602}</md>
+        </p>
+
+        <!-- Original: formula 603 -->
+        <p>
+            <md xml:id="ch8-eq-603">\sin^2\alpha - \sin^2\beta = \sin(\alpha + \beta)\cdot\sin(\alpha - \beta). \tag{603}</md>
+        </p>
+
+        <!-- Original: formula 604 -->
+        <p>
+            <md xml:id="ch8-eq-604">\cos^2\alpha - \cos^2\beta = -\sin(\alpha + \beta)\cdot\sin(\alpha - \beta). \tag{604}</md>
+        </p>
+
+        <!-- Original: formula 605 -->
+        <p>
+            <md xml:id="ch8-eq-605">\cos^2\alpha - \sin^2\beta = \cos(\alpha + \beta)\cdot\cos(\alpha - \beta). \tag{605}</md>
+        </p>
+
+        <!-- Original: formula 606 -->
+        <p>
+            <md xml:id="ch8-eq-606">\sin xi = \tfrac{1}{2}i(e^x - e^{-x}) = i\sinh x. \tag{606}</md>
+        </p>
+
+        <!-- Original: formula 607 -->
+        <p>
+            <md xml:id="ch8-eq-607">\cos xi = \tfrac{1}{2}(e^x + e^{-x}) = \cosh x. \tag{607}</md>
+        </p>
+
+        <!-- Original: formula 608 -->
+        <p>
+            <md xml:id="ch8-eq-608">\tan xi = \frac{i(e^x - e^{-x})}{e^x + e^{-x}} = i\tanh x. \tag{608}</md>
+        </p>
+
+        <!-- Original: formula 609 -->
+        <p>
+            <md xml:id="ch8-eq-609">e^{x + yi} = e^x\cos y + ie^x\sin y. \tag{609}</md>
+        </p>
+
+        <!-- Original: formula 610 -->
+        <p>
+            <md xml:id="ch8-eq-610">a^{x + yi} = a^x\cos(y\cdot\log a) + ia^x\sin(y\cdot\log a). \tag{610}</md>
+        </p>
+
+        <!-- Original: formula 611 -->
+        <p>
+            <md xml:id="ch8-eq-611">(\cos\theta \pm i\cdot\sin\theta)^n = \cos n\theta \pm i\cdot\sin n\theta. \tag{611}</md>
+        </p>
+
+        <!-- Original: formula 612 -->
+        <p>
+            <md xml:id="ch8-eq-612">\sin x = -\tfrac{1}{2}i(e^{xi} - e^{-xi}). \tag{612}</md>
+        </p>
+
+        <!-- Original: formula 613 -->
+        <p>
+            <md xml:id="ch8-eq-613">\cos x = \tfrac{1}{2}(e^{xi} + e^{-xi}). \tag{613}</md>
+        </p>
+
+        <!-- Original: formula 614 -->
+        <p>
+            <md xml:id="ch8-eq-614">\tan x = -i\frac{e^{2xi} - 1}{e^{2xi} + 1}. \tag{614}</md>
+        </p>
+
+        <!-- Original: formula 615 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-615">\sin(x \pm yi) \amp = \sin x\cos yi \pm \cos x\sin yi \tag{615}</mrow>
+                <mrow>\amp = \sin x\cosh y \pm i\cos x\sinh y.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 616 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-616">\cos(x \pm yi) \amp = \cos x\cos yi \mp \sin x\sin yi \tag{616}</mrow>
+                <mrow>\amp = \cos x\cosh y \mp i\sin x\sinh y.</mrow>
+            </md>
+        </p>
+
+        <!-- page 77 (PDF 81) -->
+        <p>
+            In any plane triangle,
+        </p>
+
+        <!-- Original: formula 617 -->
+        <p>
+            <md xml:id="ch8-eq-617">\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}. \tag{617}</md>
+        </p>
+
+        <!-- Original: formula 618 -->
+        <p>
+            <md xml:id="ch8-eq-618">a^2 = b^2 + c^2 - 2bc\cos A. \tag{618}</md>
+        </p>
+
+        <!-- Original: formula 619 -->
+        <p>
+            <md xml:id="ch8-eq-619">\frac{a + b}{a - b} = \frac{\sin A + \sin B}{\sin A - \sin B} = \frac{\tan\frac{1}{2}(A + B)}{\tan\frac{1}{2}(A - B)} = \frac{\ctn\frac{1}{2}C}{\tan\frac{1}{2}(A - B)}. \tag{619}</md>
+        </p>
+
+        <!-- Original: formula 620 -->
+        <p>
+            <md xml:id="ch8-eq-620">\sin\tfrac{1}{2}A = \sqrt{\frac{(s - b)(s - c)}{bc}},\ \text{where } 2s = a + b + c. \tag{620}</md>
+        </p>
+
+        <!-- Original: formula 621 -->
+        <p>
+            <md xml:id="ch8-eq-621">\cos\tfrac{1}{2}A = \sqrt{\frac{s(s - a)}{bc}}. \tag{621}</md>
+        </p>
+
+        <!-- Original: formula 622 -->
+        <p>
+            <md xml:id="ch8-eq-622">\tan\tfrac{1}{2}A = \sqrt{\frac{(s - b)(s - c)}{s(s - a)}}. \tag{622}</md>
+        </p>
+
+        <!-- Original: formula 623 -->
+        <p>
+            <md xml:id="ch8-eq-623">\text{Area} = \tfrac{1}{2}bc\sin A = \sqrt{s(s - a)(s - b)(s - c)}. \tag{623}</md>
+        </p>
+
+        <!-- A short rule is printed here, between the plane and the spherical formulas. -->
+        <p>
+            In any spherical triangle,
+        </p>
+
+        <!-- Original: formula 624 -->
+        <p>
+            <md xml:id="ch8-eq-624">\frac{\sin A}{\sin a} = \frac{\sin B}{\sin b} = \frac{\sin C}{\sin c}. \tag{624}</md>
+        </p>
+
+        <!-- Original: formula 625 -->
+        <p>
+            <md xml:id="ch8-eq-625">\cos a = \cos b\cos c + \sin b\sin c\cos A. \tag{625}</md>
+        </p>
+
+        <!-- Original: formula 626 -->
+        <p>
+            <md xml:id="ch8-eq-626">-\cos A = \cos B\cos C - \sin B\sin C\cos a. \tag{626}</md>
+        </p>
+
+        <!-- Original: formula 627 -->
+        <p>
+            <md xml:id="ch8-eq-627">\sin a\ctn b = \sin C\ctn B + \cos a\cos C. \tag{627}</md>
+        </p>
+
+        <!-- Original: formula 628 -->
+        <p>
+            <md xml:id="ch8-eq-628">\cos\tfrac{1}{2}A = \sqrt{\frac{\sin s\cdot\sin(s - a)}{\sin b\cdot\sin c}}. \tag{628}</md>
+        </p>
+
+        <!-- Original: formula 629 -->
+        <p>
+            <md xml:id="ch8-eq-629">\sin\tfrac{1}{2}A = \sqrt{\frac{\sin(s - b)\cdot\sin(s - c)}{\sin b\cdot\sin c}}. \tag{629}</md>
+        </p>
+
+        <!-- Original: formula 630 -->
+        <p>
+            <md xml:id="ch8-eq-630">\tan\tfrac{1}{2}A = \sqrt{\frac{\sin(s - b)\cdot\sin(s - c)}{\sin s\cdot\sin(s - a)}}. \tag{630}</md>
+        </p>
+
+        <!-- page 78 (PDF 82) -->
+        <!-- Original: formula 631 -->
+        <p>
+            <md xml:id="ch8-eq-631">\cos\tfrac{1}{2}a = \sqrt{\frac{\cos(S - B)\cdot\cos(S - C)}{\sin B\cdot\sin C}}. \tag{631}</md>
+        </p>
+
+        <!-- Original: formula 632 -->
+        <p>
+            <md xml:id="ch8-eq-632">\sin\tfrac{1}{2}a = \sqrt{\frac{-\cos S\cdot\cos(S - A)}{\sin B\sin C}}. \tag{632}</md>
+        </p>
+
+        <!-- Original: formula 633, with the line that defines s and S below it -->
+        <!-- The period after the last C is faint on the page; kept. -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-633">\tan\tfrac{1}{2}a = \sqrt{\frac{-\cos S\cdot\cos(S - A)}{\cos(S - B)\cdot\cos(S - C)}}. \tag{633}</mrow>
+                <mrow>2s = a + b + c.\qquad 2S = A + B + C.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 634 -->
+        <p>
+            <md xml:id="ch8-eq-634">\cos\tfrac{1}{2}(A + B) = \frac{\cos\frac{1}{2}(a + b)}{\cos\frac{1}{2}c}\sin\tfrac{1}{2}C. \tag{634}</md>
+        </p>
+
+        <!-- Original: formula 635 -->
+        <p>
+            <md xml:id="ch8-eq-635">\cos\tfrac{1}{2}(A - B) = \frac{\sin\frac{1}{2}(a + b)}{\sin\frac{1}{2}c}\sin\tfrac{1}{2}C. \tag{635}</md>
+        </p>
+
+        <!-- Original: formula 636 -->
+        <p>
+            <md xml:id="ch8-eq-636">\sin\tfrac{1}{2}(A + B) = \frac{\cos\frac{1}{2}(a - b)}{\cos\frac{1}{2}c}\cos\tfrac{1}{2}C. \tag{636}</md>
+        </p>
+
+        <!-- Original: formula 637 -->
+        <p>
+            <md xml:id="ch8-eq-637">\sin\tfrac{1}{2}(A - B) = \frac{\sin\frac{1}{2}(a - b)}{\sin\frac{1}{2}c}\cos\tfrac{1}{2}C. \tag{637}</md>
+        </p>
+
+        <!-- Original: formula 638 -->
+        <p>
+            <md xml:id="ch8-eq-638">\tan\tfrac{1}{2}(A + B) = \frac{\cos\frac{1}{2}(a - b)}{\cos\frac{1}{2}(a + b)}\ctn\tfrac{1}{2}C. \tag{638}</md>
+        </p>
+
+        <!-- Original: formula 639 -->
+        <p>
+            <md xml:id="ch8-eq-639">\tan\tfrac{1}{2}(A - B) = \frac{\sin\frac{1}{2}(a - b)}{\sin\frac{1}{2}(a + b)}\ctn\tfrac{1}{2}C. \tag{639}</md>
+        </p>
+
+        <!-- Original: formula 640 -->
+        <p>
+            <md xml:id="ch8-eq-640">\tan\tfrac{1}{2}(a + b) = \frac{\cos\frac{1}{2}(A - B)}{\cos\frac{1}{2}(A + B)}\tan\tfrac{1}{2}c. \tag{640}</md>
+        </p>
+
+        <!-- Original: formula 641 -->
+        <p>
+            <md xml:id="ch8-eq-641">\tan\tfrac{1}{2}(a - b) = \frac{\sin\frac{1}{2}(A - B)}{\sin\frac{1}{2}(A + B)}\tan\tfrac{1}{2}c. \tag{641}</md>
+        </p>
+
+        <!-- Original: formula 642 -->
+        <p>
+            <md xml:id="ch8-eq-642">\frac{\cos\frac{1}{2}(a + b)}{\cos\frac{1}{2}(a - b)} = \frac{\ctn\frac{1}{2}C}{\tan\frac{1}{2}(A + B)}. \tag{642}</md>
+        </p>
+
+        <!-- page 79 (PDF 83) -->
+        <p>
+            In interpreting equations which involve logarithmic and anti-trigonometric functions,
+            it is necessary to remember that these functions are multiple valued.
+            To save space the formulas on this page and the next are printed in contracted form.
+        </p>
+
+        <!-- Original: formula 643 -->
+        <!-- In the first line the exponent of the last x is broken in the print (it reads as a 2, kept so);
+             the exponent after the bracket in the second line is a faint 1/2. -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-643">\sin^{-1}x \amp = \cos^{-1}\sqrt{1 - x^2} = \tan^{-1}\frac{x}{\sqrt{1 - x^2}} = \sec^{-1}\frac{1}{\sqrt{1 - x^2}} \tag{643}</mrow>
+                <mrow>\amp = \csc^{-1}\frac{1}{x} = 2\sin^{-1}\left[\tfrac{1}{2} - \tfrac{1}{2}\sqrt{1 - x^2}\right]^{\frac{1}{2}}</mrow>
+                <mrow>\amp = \tfrac{1}{2}\sin^{-1}\left(2x\sqrt{1 - x^2}\right) = 2\tan^{-1}\left[\frac{1 - \sqrt{1 - x^2}}{x}\right]</mrow>
+                <mrow>\amp = \tfrac{1}{2}\tan^{-1}\left[\frac{2x\sqrt{1 - x^2}}{1 - 2x^2}\right] = \tfrac{1}{2}\pi - \cos^{-1}x</mrow>
+                <mrow>\amp = \tfrac{1}{2}\pi - \sin^{-1}\sqrt{1 - x^2} = -\sin^{-1}(-x)</mrow>
+                <mrow>\amp = \ctn^{-1}\frac{\sqrt{1 - x^2}}{x} = (2n + \tfrac{1}{2})\pi - i\log\left(x + \sqrt{x^2 - 1}\right)</mrow>
+                <mrow>\amp = \tfrac{1}{4}\pi + \tfrac{1}{2}\sin^{-1}(2x^2 - 1) = \tfrac{1}{2}\cos^{-1}(1 - 2x^2).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 644 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-644">\cos^{-1}x \amp = \sin^{-1}\sqrt{1 - x^2} = \tan^{-1}\frac{\sqrt{1 - x^2}}{x} = \sec^{-1}\frac{1}{x} \tag{644}</mrow>
+                <mrow>\amp = \tfrac{1}{2}\pi - \sin^{-1}x = 2\cos^{-1}\sqrt{\frac{1 + x}{2}}</mrow>
+                <mrow>\amp = \tfrac{1}{2}\cos^{-1}(2x^2 - 1)</mrow>
+                <mrow>\amp = 2\tan^{-1}\sqrt{\frac{1 - x}{1 + x}} = \tfrac{1}{2}\tan^{-1}\left[\frac{2x\sqrt{1 - x^2}}{2x^2 - 1}\right]</mrow>
+                <mrow>\amp = \csc^{-1}\frac{1}{\sqrt{1 - x^2}} = \pi - \cos^{-1}(-x)</mrow>
+                <mrow>\amp = \ctn^{-1}\frac{x}{\sqrt{1 - x^2}}</mrow>
+                <mrow>\amp = i\log\left(x + \sqrt{x^2 - 1}\right) = \pi - i\log\left(\sqrt{x^2 - 1} - x\right).</mrow>
+            </md>
+        </p>
+
+        <!-- page 80 (PDF 84) -->
+        <!-- Original: formula 645 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-645">\tan^{-1}x \amp = \sin^{-1}\frac{x}{\sqrt{1 + x^2}} = \cos^{-1}\frac{1}{\sqrt{1 + x^2}} = \tfrac{1}{2}\sin^{-1}\frac{2x}{1 + x^2} \tag{645}</mrow>
+                <mrow>\amp = \ctn^{-1}\frac{1}{x} = \tfrac{1}{2}\pi - \ctn^{-1}x = \sec^{-1}\sqrt{1 + x^2}</mrow>
+                <mrow>\amp = \tfrac{1}{2}\pi - \tan^{-1}\frac{1}{x}</mrow>
+                <mrow>\amp = \csc^{-1}\frac{\sqrt{1 + x^2}}{x} = \tfrac{1}{2}\cos^{-1}\left[\frac{1 - x^2}{1 + x^2}\right]</mrow>
+                <mrow>\amp = 2\cos^{-1}\left[\frac{1 + \sqrt{1 + x^2}}{2\sqrt{1 + x^2}}\right]^{\frac{1}{2}} = 2\sin^{-1}\left[\frac{\sqrt{1 + x^2} - 1}{2\sqrt{1 + x^2}}\right]^{\frac{1}{2}}</mrow>
+                <mrow>\amp = \tfrac{1}{2}\tan^{-1}\frac{2x}{1 - x^2} = 2\tan^{-1}\left[\frac{\sqrt{1 + x^2} - 1}{x}\right]</mrow>
+                <mrow>\amp = -\tan^{-1}c + \tan^{-1}\left[\frac{x + c}{1 - cx}\right] = -\tan^{-1}(-x)</mrow>
+                <mrow>\amp = \tfrac{1}{2}i\log\frac{1 - xi}{1 + xi} = \tfrac{1}{2}i\log\frac{i + x}{i - x}</mrow>
+                <mrow>\amp = -\tfrac{1}{2}i\log\frac{1 + xi}{1 - xi}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 646 -->
+        <p>
+            <md xml:id="ch8-eq-646">\sin^{-1}x \pm \sin^{-1}y = \sin^{-1}\left[x\sqrt{1 - y^2} \pm y\sqrt{1 - x^2}\right]. \tag{646}</md>
+        </p>
+
+        <!-- Original: formula 647 -->
+        <p>
+            <md xml:id="ch8-eq-647">\cos^{-1}x \pm \cos^{-1}y = \cos^{-1}\left[xy \mp \sqrt{(1 - x^2)(1 - y^2)}\right]. \tag{647}</md>
+        </p>
+
+        <!-- Original: formula 648 -->
+        <p>
+            <md xml:id="ch8-eq-648">\tan^{-1}x \pm \tan^{-1}y = \tan^{-1}\left[\frac{x \pm y}{1 \mp xy}\right]. \tag{648}</md>
+        </p>
+
+        <!-- Original: formula 649 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-649">\sin^{-1}x \pm \cos^{-1}y \amp = \sin^{-1}\left[xy \pm \sqrt{(1 - x^2)(1 - y^2)}\right] \tag{649}</mrow>
+                <mrow>\amp = \cos^{-1}\left[y\sqrt{1 - x^2} \mp x\sqrt{1 - y^2}\right].</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 650 -->
+        <p>
+            <md xml:id="ch8-eq-650">\tan^{-1}x \pm \ctn^{-1}y = \tan^{-1}\left[\frac{xy \pm 1}{y \mp x}\right] = \ctn^{-1}\left[\frac{y \mp x}{xy \pm 1}\right] \tag{650}</md>
+        </p>
+
+        <!-- Original: formula 651 -->
+        <p>
+            <md xml:id="ch8-eq-651">\log(x + yi) = \tfrac{1}{2}\log(x^2 + y^2) + i\tan^{-1}(y/x). \tag{651}</md>
+        </p>
+    </section>
+
+    <!-- page 81 (PDF 85) -->
+    <!-- Original: B. Hyperbolic Functions -->
+    <section xml:id="ch8-section-b">
+        <title>Hyperbolic Functions</title>
+
+        <!-- Original: formula 652 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-652">\sinh x \amp = \tfrac{1}{2}(e^x - e^{-x}) = -\sinh(-x) = -i\sin(ix) \tag{652}</mrow>
+                <mrow>\amp = (\csch x)^{-1} = 2\tanh\tfrac{1}{2}x\div\left(1 - \tanh^2\tfrac{1}{2}x\right).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 653 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-653">\cosh x \amp = \tfrac{1}{2}(e^x + e^{-x}) = \cosh(-x) = \cos(ix) = (\sech x)^{-1} \tag{653}</mrow>
+                <mrow>\amp = \left(1 + \tanh^2\tfrac{1}{2}x\right)\div\left(1 - \tanh^2\tfrac{1}{2}x\right).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 654 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-654">\tanh x \amp = (e^x - e^{-x})\div(e^x + e^{-x}) = -\tanh(-x) \tag{654}</mrow>
+                <mrow>\amp = -i\tan(ix) = (\ctnh x)^{-1} = \sinh x\div\cosh x.</mrow>
+            </md>
+        </p>
+
+        <!-- A reader has written beside 655 and 656 in red ink; not transcribed. -->
+        <!-- Original: formula 655 -->
+        <p>
+            <md xml:id="ch8-eq-655">\cosh xi = \cos x. \tag{655}</md>
+        </p>
+
+        <!-- Original: formula 656 -->
+        <p>
+            <md xml:id="ch8-eq-656">\sinh xi = i\sin x. \tag{656}</md>
+        </p>
+
+        <!-- Original: formula 657 -->
+        <p>
+            <md xml:id="ch8-eq-657">\cosh^2 x - \sinh^2 x = 1. \tag{657}</md>
+        </p>
+
+        <!-- Original: formula 658 -->
+        <p>
+            <md xml:id="ch8-eq-658">1 - \tanh^2 x = \sech^2 x. \tag{658}</md>
+        </p>
+
+        <!-- Original: formula 659 -->
+        <p>
+            <md xml:id="ch8-eq-659">1 - \ctnh^2 x = -\csch^2 x. \tag{659}</md>
+        </p>
+
+        <!-- Original: formula 660 -->
+        <p>
+            <md xml:id="ch8-eq-660">\sinh(x \pm y) = \sinh x\cdot\cosh y \pm \cosh x\cdot\sinh y. \tag{660}</md>
+        </p>
+
+        <!-- Original: formula 661 -->
+        <p>
+            <md xml:id="ch8-eq-661">\cosh(x \pm y) = \cosh x\cdot\cosh y \pm \sinh x\cdot\sinh y. \tag{661}</md>
+        </p>
+
+        <!-- Original: formula 662 -->
+        <p>
+            <md xml:id="ch8-eq-662">\tanh(x \pm y) = (\tanh x \pm \tanh y)\div(1 \pm \tanh x\cdot\tanh y). \tag{662}</md>
+        </p>
+
+        <!-- Original: formula 663 -->
+        <p>
+            <md xml:id="ch8-eq-663">\sinh(2x) = 2\sinh x\cosh x. \tag{663}</md>
+        </p>
+
+        <!-- Original: formula 664 -->
+        <p>
+            <md xml:id="ch8-eq-664">\cosh(2x) = \cosh^2 x + \sinh^2 x = 2\cosh^2 x - 1 = 1 + 2\sinh^2 x. \tag{664}</md>
+        </p>
+
+        <!-- Original: formula 665 -->
+        <!-- The final stop has a speck above it on the page; read as a period. -->
+        <p>
+            <md xml:id="ch8-eq-665">\tanh(2x) = 2\tanh x\div(1 + \tanh^2 x). \tag{665}</md>
+        </p>
+
+        <!-- Original: formula 666 -->
+        <p>
+            <md xml:id="ch8-eq-666">\sinh(\tfrac{1}{2}x) = \sqrt{\tfrac{1}{2}(\cosh x - 1)}. \tag{666}</md>
+        </p>
+
+        <!-- Original: formula 667 -->
+        <p>
+            <md xml:id="ch8-eq-667">\cosh(\tfrac{1}{2}x) = \sqrt{\tfrac{1}{2}(\cosh x + 1)}. \tag{667}</md>
+        </p>
+
+        <!-- Original: formula 668 -->
+        <p>
+            <md xml:id="ch8-eq-668">\tanh(\tfrac{1}{2}x) = (\cosh x - 1)\div\sinh x = \sinh x\div(\cosh x + 1). \tag{668}</md>
+        </p>
+
+        <!-- Original: formula 669 -->
+        <p>
+            <md xml:id="ch8-eq-669">\sinh x + \sinh y = 2\sinh\tfrac{1}{2}(x + y)\cdot\cosh\tfrac{1}{2}(x - y). \tag{669}</md>
+        </p>
+
+        <!-- Original: formula 670 -->
+        <p>
+            <md xml:id="ch8-eq-670">\sinh x - \sinh y = 2\cosh\tfrac{1}{2}(x + y)\cdot\sinh\tfrac{1}{2}(x - y). \tag{670}</md>
+        </p>
+
+        <!-- page 82 (PDF 86) -->
+        <!-- Original: formula 671 -->
+        <p>
+            <md xml:id="ch8-eq-671">\cosh x + \cosh y = 2\cosh\tfrac{1}{2}(x + y)\cdot\cosh\tfrac{1}{2}(x - y). \tag{671}</md>
+        </p>
+
+        <!-- Original: formula 672 -->
+        <!-- No final period on the page. -->
+        <p>
+            <md xml:id="ch8-eq-672">\cosh x - \cosh y = 2\sinh\tfrac{1}{2}(x + y)\cdot\sinh\tfrac{1}{2}(x - y) \tag{672}</md>
+        </p>
+
+        <!-- Original: formula 673 -->
+        <p>
+            <md xml:id="ch8-eq-673">d\sinh x = \cosh x\cdot dx. \tag{673}</md>
+        </p>
+
+        <!-- Original: formula 674 -->
+        <p>
+            <md xml:id="ch8-eq-674">d\cosh x = \sinh x\cdot dx. \tag{674}</md>
+        </p>
+
+        <!-- Original: formula 675 -->
+        <p>
+            <md xml:id="ch8-eq-675">d\tanh x = \sech^2 x\cdot dx. \tag{675}</md>
+        </p>
+
+        <!-- Original: formula 676 -->
+        <p>
+            <md xml:id="ch8-eq-676">d\ctnh x = -\csch^2 x\cdot dx. \tag{676}</md>
+        </p>
+
+        <!-- Original: formula 677 -->
+        <p>
+            <md xml:id="ch8-eq-677">d\sech x = -\sech x\cdot\tanh x\cdot dx. \tag{677}</md>
+        </p>
+
+        <!-- Original: formula 678 -->
+        <p>
+            <md xml:id="ch8-eq-678">d\csch x = -\csch x\cdot\ctnh x\cdot dx. \tag{678}</md>
+        </p>
+
+        <!-- Original: formula 679 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-679">\sinh^{-1}x \amp = \log\left(x + \sqrt{x^2 + 1}\right) = \int\frac{dx}{\sqrt{x^2 + 1}} \tag{679}</mrow>
+                <mrow>\amp = \cosh^{-1}\sqrt{x^2 + 1}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 680 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-680">\cosh^{-1}x \amp = \log\left(x + \sqrt{x^2 - 1}\right) = \int\frac{dx}{\sqrt{x^2 - 1}} \tag{680}</mrow>
+                <mrow>\amp = \sinh^{-1}\sqrt{x^2 - 1}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 681 -->
+        <p>
+            <md xml:id="ch8-eq-681">\tanh^{-1}x = \tfrac{1}{2}\log(1 + x) - \tfrac{1}{2}\log(1 - x) = \int\frac{dx}{1 - x^2}. \tag{681}</md>
+        </p>
+
+        <!-- Original: formula 682 -->
+        <!-- No final period on the page. -->
+        <p>
+            <md xml:id="ch8-eq-682">\ctnh^{-1}x = \tfrac{1}{2}\log(1 + x) - \tfrac{1}{2}\log(x - 1) = \int\frac{dx}{1 - x^2} \tag{682}</md>
+        </p>
+
+        <!-- Original: formula 683 -->
+        <!-- The minus sign of the exponent of sech is broken in the print. -->
+        <p>
+            <md xml:id="ch8-eq-683">\sech^{-1}x = \log\left(\frac{1}{x} + \sqrt{\frac{1}{x^2} - 1}\right) = -\int\frac{dx}{x\sqrt{1 - x^2}}. \tag{683}</md>
+        </p>
+
+        <!-- Original: formula 684 -->
+        <p>
+            <md xml:id="ch8-eq-684">\csch^{-1}x = \log\left(\frac{1}{x} + \sqrt{\frac{1}{x^2} + 1}\right) = -\int\frac{dx}{x\sqrt{x^2 + 1}}. \tag{684}</md>
+        </p>
+
+        <!-- Original: formula 685 -->
+        <p>
+            <md xml:id="ch8-eq-685">d\sinh^{-1}x = \frac{dx}{\sqrt{1 + x^2}}. \tag{685}</md>
+        </p>
+
+        <!-- Original: formula 686 -->
+        <p>
+            <md xml:id="ch8-eq-686">d\cosh^{-1}x = \frac{dx}{\sqrt{x^2 - 1}}. \tag{686}</md>
+        </p>
+
+        <!-- page 83 (PDF 87) -->
+        <!-- Original: formula 687 -->
+        <p>
+            <md xml:id="ch8-eq-687">d\tanh^{-1}x = \frac{dx}{1 - x^2}. \tag{687}</md>
+        </p>
+
+        <!-- Original: formula 688 -->
+        <p>
+            <md xml:id="ch8-eq-688">d\ctnh^{-1}x = -\frac{dx}{x^2 - 1}. \tag{688}</md>
+        </p>
+
+        <!-- Original: formula 689 -->
+        <p>
+            <md xml:id="ch8-eq-689">d\sech^{-1}x = -\frac{dx}{x\sqrt{1 - x^2}}. \tag{689}</md>
+        </p>
+
+        <!-- Original: formula 690 -->
+        <p>
+            <md xml:id="ch8-eq-690">d\csch^{-1}x = -\frac{dx}{x\sqrt{x^2 + 1}}. \tag{690}</md>
+        </p>
+
+        <!-- A short rule is printed here. -->
+        <p>
+            If <m>m</m> is an integer,
+        </p>
+
+        <!-- Original: formula 691 -->
+        <p>
+            <md xml:id="ch8-eq-691">\sinh(m\pi i) = 0. \tag{691}</md>
+        </p>
+
+        <!-- Original: formula 692 -->
+        <p>
+            <md xml:id="ch8-eq-692">\cosh(m\pi i) = \cos m\pi = (-1)^m. \tag{692}</md>
+        </p>
+
+        <!-- Original: formula 693 -->
+        <p>
+            <md xml:id="ch8-eq-693">\tanh(m\pi i) = 0. \tag{693}</md>
+        </p>
+
+        <!-- Original: formula 694 -->
+        <p>
+            <md xml:id="ch8-eq-694">\sinh(x + m\pi i) = (-1)^m\sinh x. \tag{694}</md>
+        </p>
+
+        <!-- Original: formula 695 -->
+        <p>
+            <md xml:id="ch8-eq-695">\cosh(x + m\pi i) = (-1)^m\cosh(x). \tag{695}</md>
+        </p>
+
+        <!-- Original: formula 696 -->
+        <p>
+            <md xml:id="ch8-eq-696">\sinh(2m + 1)\tfrac{1}{2}\pi i = i\sin(2m + 1)\tfrac{1}{2}\pi = \pm i. \tag{696}</md>
+        </p>
+
+        <!-- Original: formula 697 -->
+        <p>
+            <md xml:id="ch8-eq-697">\cosh(2m + 1)\tfrac{1}{2}\pi i = 0. \tag{697}</md>
+        </p>
+
+        <!-- Original: formula 698 -->
+        <p>
+            <md xml:id="ch8-eq-698">\sinh\left(\frac{\pi i}{2} \pm x\right) = i\cosh x. \tag{698}</md>
+        </p>
+
+        <!-- Original: formula 799 (as printed; it stands between 698 and 700) -->
+        <p>
+            <md xml:id="ch8-eq-699">\cosh\left(\frac{\pi i}{2} \pm x\right) = \pm i\sinh x. \tag{799}</md>
+        </p>
+
+        <!-- Original: formula 700 -->
+        <p>
+            <md xml:id="ch8-eq-700">\sinh u = \tan\gd u. \tag{700}</md>
+        </p>
+
+        <!-- Original: formula 701 -->
+        <p>
+            <md xml:id="ch8-eq-701">\cosh u = \sec\gd u. \tag{701}</md>
+        </p>
+
+        <!-- Original: formula 702 -->
+        <p>
+            <md xml:id="ch8-eq-702">\tanh u = \sin\gd u. \tag{702}</md>
+        </p>
+
+        <!-- Original: formula 703 -->
+        <p>
+            <md xml:id="ch8-eq-703">\tanh\tfrac{1}{2}u = \tan\tfrac{1}{2}\gd u. \tag{703}</md>
+        </p>
+
+        <!-- Original: formula 704 -->
+        <!-- The second formula on this line, "int sec x dx = gd^{-1} x.", is printed lighter and in
+             another face (italic gd); it may be a later addition to this copy. Transcribed as on the page. -->
+        <p>
+            <md xml:id="ch8-eq-704">u = \log\tan(\tfrac{1}{4}\pi + \tfrac{1}{2}\gd u).\qquad \int\sec x\, dx = gd^{-1}x. \tag{704}</md>
+        </p>
+
+    </section>
+
+    <!-- page 84 (PDF 88) -->
+    <!-- Original: C. Elliptic Functions -->
+    <section xml:id="ch8-section-c">
+        <title>Elliptic Functions</title>
+
+        <p>
+            If
+            <md>u \equiv F(\phi, k) \equiv \int_0^x\frac{dz}{\sqrt{(1 - z^2)(1 - k^2z^2)}} \equiv \int_0^\phi\frac{d\theta}{\sqrt{1 - k^2\sin^2\theta}},</md>
+            where <m>k \lt 1</m>, and <m>x \equiv \sin\phi</m>, <m>\phi</m> is called the <em>amplitude</em> of <m>u</m>
+            and is written <m>\am(u, \operatorname{mod} k)</m>, or, more simply, <m>\am u</m>;
+            <m>x \equiv \sin\phi \equiv \sn u</m>,
+            <md>
+                <mrow>\sqrt{1 - x^2} \equiv \cos\phi \equiv \cn u,\quad \sqrt{1 - k^2x^2} \equiv \Delta\phi \equiv \operatorname{\Delta n} u \equiv \dn u,</mrow>
+                <mrow>K \equiv F(\tfrac{1}{2}\pi, k),\qquad K' \equiv F(\tfrac{1}{2}\pi, k').</mrow>
+            </md>
+            Hence,
+            <md>
+                <mrow>\amp \am(0) = 0,\quad \sn(0) = 0,\quad \cn(0) = 1,\quad \dn(0) = 1,</mrow>
+                <mrow>\amp \am(-u) = -\am u,\qquad \sn(-u) = -\sn u,</mrow>
+                <mrow>\amp \cn(-u) = \cn u,\qquad \dn(-u) = \dn u.</mrow>
+            </md>
+        </p>
+
+        <!-- A short rule is printed here. -->
+        <!-- Original: formula 705 -->
+        <p>
+            <md xml:id="ch8-eq-705">\sn^2 u + \cn^2 u = 1. \tag{705}</md>
+        </p>
+
+        <!-- Original: formula 706 -->
+        <p>
+            <md xml:id="ch8-eq-706">\dn^2 u + k^2\sn^2 u = 1. \tag{706}</md>
+        </p>
+
+        <!-- Original: formula 707 -->
+        <p>
+            <md xml:id="ch8-eq-707">\dn^2 u - k^2\cn^2 u = 1 - k^2 = k'^2. \tag{707}</md>
+        </p>
+
+        <!-- Original: formula 708 -->
+        <p>
+            <md xml:id="ch8-eq-708">\sn 2u = \frac{2\sn u\cdot\cn u\cdot\dn u}{1 - k^2\sn^4 u}. \tag{708}</md>
+        </p>
+
+        <!-- Original: formula 709 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-709">\cn 2u \amp = \frac{\cn^2 u - \sn^2 u\cdot\dn^2 u}{1 - k^2\sn^4 u} = \frac{1 - 2\sn^2 u + k^2\sn^4 u}{1 - k^2\sn^4 u} \tag{709}</mrow>
+                <mrow>\amp = 1 - \frac{2\sn^2 u\cdot\dn^2 u}{1 - k^2\sn^4 u} = \frac{2\cn^2 u}{1 - k^2\sn^4 u} - 1.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 710 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-710">\dn 2u \amp = \frac{\dn^2 u - k^2\sn^2 u\cdot\cn^2 u}{1 - k^2\sn^4 u} = \frac{1 - 2k^2\sn^2 u + k^2\sn^4 u}{1 - k^2\sn^4 u} \tag{710}</mrow>
+                <mrow>\amp = 1 - \frac{2k^2\sn^2 u\cdot\cn^2 u}{1 - k^2\sn^4 u} = \frac{2\dn^2 u}{1 - k^2\sn^4 u} - 1.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 711 -->
+        <p>
+            <md xml:id="ch8-eq-711">\sn^2\left(\frac{u}{2}\right) = \frac{1 - \cn u}{1 + \dn u} = \frac{1 - \dn u}{k^2(1 + \cn u)} = \frac{\dn u - \cn u}{k'^2 + \dn u - k^2\cn u}. \tag{711}</md>
+        </p>
+
+        <!-- Original: formula 712 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-712">\cn^2\left(\frac{u}{2}\right) \amp = \frac{\dn u + \cn u}{1 + \dn u} = \frac{k^2\cn u - k'^2 + \dn u}{k^2(1 + \cn u)} \tag{712}</mrow>
+                <mrow>\amp = \frac{k'^2(1 + \cn u)}{k'^2 + \dn u - k^2\cn u}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 85 (PDF 89) -->
+        <!-- Original: formula 713 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-713">\dn^2\left(\frac{u}{2}\right) \amp = \frac{k'^2 + \dn u + k^2\cn u}{1 + \dn u} = \frac{k^2(\cn u + \dn u)}{k^2(1 + \cn u)} \tag{713}</mrow>
+                <mrow>\amp = \frac{k'^2(1 + \dn u)}{k'^2 + \dn u - k^2\cn u}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If, moreover,
+            <md>v = \int_0^y\frac{dz}{\sqrt{(1 - z^2)(1 - k^2z^2)}},</md>
+        </p>
+
+        <!-- Original: formula 714 -->
+        <p>
+            <md xml:id="ch8-eq-714">\sn^2 u - \sn^2 v = \cn^2 v - \cn^2 u. \tag{714}</md>
+        </p>
+
+        <!-- Original: formula 715 -->
+        <p>
+            <md xml:id="ch8-eq-715">\sn(u \pm v) = \frac{\sn u\cdot\cn v\cdot\dn v \pm \cn u\cdot\sn v\cdot\dn u}{1 - k^2\sn^2 u\cdot\sn^2 v}. \tag{715}</md>
+        </p>
+
+        <!-- Original: formula 716 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-716">\cn(u \pm v) \amp = \frac{\cn u\cdot\cn v \mp \sn u\cdot\sn v\cdot\dn u\cdot\dn v}{1 - k^2\sn^2 u\cdot\sn^2 v} \tag{716}</mrow>
+                <mrow>\amp = \cn u\cdot\cn v \mp \sn u\cdot\sn v\cdot\dn(u \pm v).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 717 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-717">\dn(u \pm v) \amp = \frac{\dn u\cdot\dn v \mp k^2\sn u\cdot\sn v\cdot\cn u\cdot\cn v}{1 - k^2\sn^2 u\cdot\sn^2 v} \tag{717}</mrow>
+                <mrow>\amp = \dn u\cdot\dn v \mp k^2\sn u\cdot\sn v\cdot\cn(u \pm v).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 718 -->
+        <p>
+            <md xml:id="ch8-eq-718">\tn(u \pm v) = \frac{\tn u\cdot\dn v \pm \tn v\cdot\dn u}{1 \mp \tn u\cdot\tn v\cdot\dn u\cdot\dn v}. \tag{718}</md>
+        </p>
+
+        <!-- Original: formula 719 -->
+        <p>
+            <md xml:id="ch8-eq-719">\sn(u + v) + \sn(u - v) = \frac{2\sn u\cdot\cn v\cdot\dn v}{1 - k^2\sn^2 u\cdot\sn^2 v}. \tag{719}</md>
+        </p>
+
+        <!-- Original: formula 720 -->
+        <p>
+            <md xml:id="ch8-eq-720">\sn(u + v) - \sn(u - v) = \frac{2\sn v\cdot\cn u\cdot\dn u}{1 - k^2\sn^2 u\cdot\sn^2 v}. \tag{720}</md>
+        </p>
+
+        <!-- Original: formula 721 -->
+        <!-- UNREADABLE: PDF page 89, the number of this formula has not printed (only specks remain);
+             721 is supplied from the sequence 720, 722. -->
+        <p>
+            <md xml:id="ch8-eq-721">\cn(u + v) + \cn(u - v) = \frac{2\cn u\cdot\cn v}{1 - k^2\sn^2 u\cdot\sn^2 v}. \tag{721}</md>
+        </p>
+
+        <!-- Original: formula 722 -->
+        <p>
+            <md xml:id="ch8-eq-722">\cn(u + v) - \cn(u - v) = -\frac{2\sn u\cdot\sn v\cdot\dn u\cdot\dn v}{1 - k^2\sn^2 u\cdot\sn^2 v}. \tag{722}</md>
+        </p>
+
+        <!-- Original: formula 723 -->
+        <p>
+            <md xml:id="ch8-eq-723">\dn(u + v) + \dn(u - v) = \frac{2\dn u\cdot\dn v}{1 - k^2\sn^2 u\cdot\sn^2 v}. \tag{723}</md>
+        </p>
+
+        <!-- page 86 (PDF 90) -->
+        <!-- Original: formula 724 -->
+        <p>
+            <md xml:id="ch8-eq-724">\dn(u + v) - \dn(u - v) = -\frac{2k^2\sn u\cdot\sn v\cdot\cn u\cdot\cn v}{1 - k^2\sn^2 u\cdot\sn^2 v}. \tag{724}</md>
+        </p>
+
+        <!-- Original: formula 725 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-725">\sn(u + v)\cdot\sn(u - v) \amp = \frac{\sn^2 u - \sn^2 v}{1 - k^2\sn^2 u\cdot\sn^2 v} \tag{725}</mrow>
+                <mrow>\amp = \frac{\cn^2 v + \sn^2 u\cdot\dn^2 v}{1 - k^2\sn^2 u\cdot\sn^2 v} - 1 = \frac{1}{k^2}\left[\frac{\dn^2 v + k^2\sn^2 u\cdot\cn^2 v}{1 - k^2\sn^2 u\cdot\sn^2 v} - 1\right].</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 726 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-726">\cn(u + v)\cdot\cn(u - v) \amp = \frac{\cn^2 u - \sn^2 v + k^2\sn^2 u\cdot\sn^2 v}{1 - k^2\sn^2 u\cdot\sn^2 v} \tag{726}</mrow>
+                <mrow>\amp = \frac{\cn^2 u + \cn^2 v}{1 - k^2\sn^2 u\cdot\sn^2 v} - 1 = 1 - \frac{\sn^2 u\cdot\dn^2 v + \sn^2 v\cdot\dn^2 u}{1 - k^2\sn^2 u\cdot\sn^2 v}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 727 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-727">\dn(u + v)\cdot\dn(u - v) \amp \tag{727}</mrow>
+                <mrow>\amp = \frac{1 - k^2\sn^2 u - k^2\sn^2 v + k^2\sn^2 u\cdot\sn^2 v}{1 - k^2\sn^2 u\cdot\sn^2 v}</mrow>
+                <mrow>\amp = \frac{\dn^2 u + \dn^2 v}{1 - k^2\sn^2 u\cdot\sn^2 v} - 1.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 728 -->
+        <p>
+            <md xml:id="ch8-eq-728">\sn(u \pm v)\cn(u \mp v) = \frac{\sn u\cdot\cn u\cdot\dn v \pm \sn v\cdot\cn v\cdot\dn u}{1 - k^2\sn^2 u\cdot\sn^2 v}. \tag{728}</md>
+        </p>
+
+        <!-- Original: formula 729 -->
+        <p>
+            <md xml:id="ch8-eq-729">\sn(u \pm v)\dn(u \mp v) = \frac{\sn u\cdot\dn u\cdot\cn v \pm \sn v\cdot\dn v\cdot\cn u}{1 - k^2\sn^2 u\cdot\sn^2 v}. \tag{729}</md>
+        </p>
+
+        <!-- Original: formula 730 -->
+        <p>
+            <md xml:id="ch8-eq-730">\cn(u \pm v)\dn(u \mp v) = \frac{\cn u\cdot\dn u\cdot\cn v\cdot\dn v \mp k'^2\sn u\cdot\sn v}{1 - k^2\sn^2 u\cdot\sn^2 v}. \tag{730}</md>
+        </p>
+
+        <!-- Original: formula 731 -->
+        <p>
+            <md xml:id="ch8-eq-731">[1 \pm \sn(u + v)][1 \pm \sn(u - v)] = \frac{(\cn v \pm \sn u\cdot\dn v)^2}{1 - k^2\sn^2 u\cdot\sn^2 v}. \tag{731}</md>
+        </p>
+
+        <!-- Original: formula 732 -->
+        <p>
+            <md xml:id="ch8-eq-732">\sn(ui, k) = i\sn(u, k')/\cn(u, k'). \tag{732}</md>
+        </p>
+
+        <!-- Original: formula 733 -->
+        <p>
+            <md xml:id="ch8-eq-733">\cn(ui, k) = 1/\cn(u, k'). \tag{733}</md>
+        </p>
+
+        <!-- Original: formula 734 -->
+        <p>
+            <md xml:id="ch8-eq-734">\dn(ui, k) = \dn(u, k')/\cn(u, k'). \tag{734}</md>
+        </p>
+
+    </section>
+
+    <!-- page 87 (PDF 91) -->
+    <!-- Original: D. Bessel's Functions -->
+    <section xml:id="ch8-section-d">
+        <title>Bessel's Functions</title>
+
+        <!-- Original: formula 735 -->
+        <p>
+            <md xml:id="ch8-eq-735">J_0(x) = 1 - \frac{x^2}{2^2} + \frac{x^4}{2^2\cdot 4^2} - \frac{x^6}{2^2\cdot 4^2\cdot 6^2} + \cdots. \tag{735}</md>
+        </p>
+
+        <!-- Original: formula 736 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-736">K_0(x) = J_0(x)\cdot\log x + \frac{x^2}{2^2} - \frac{x^4\cdot\Omega_2}{2^2\cdot 4^2} + \frac{x^6\cdot\Omega_3}{2^2\cdot 4^2\cdot 6^2} - \cdots. \tag{736}</mrow>
+                <mrow>\left[\Omega_k = 1 + \tfrac{1}{2} + \tfrac{1}{3} + \cdots + 1/k.\right]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 737 -->
+        <p>
+            <md xml:id="ch8-eq-737">J_n(x) = \frac{n!}{\Gamma(n + 1)}\sum_0^\infty\frac{(-1)^k x^{n + 2k}}{2^{n + 2k}\cdot k!\,(n + k)!}. \tag{737}</md>
+            [When <m>n</m> is an integer <xref ref="ch8-eq-819" text="custom">819</xref> may be used.]
+        </p>
+
+        <!-- Original: formula 738 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-738">K_n(x) \amp = J_n(x)\cdot\log x - \frac{x^{-n}}{2^{1 - n}}\sum_0^{n - 1}\frac{(n - k - 1)!\,x^{2k}}{2^{2k}\cdot k!} \tag{738}</mrow>
+                <mrow>\amp \quad - \frac{x^n}{2^{1 + n}}\sum_0^\infty\frac{(-1)^k}{(n + k)!\,k!}\left[\Omega_k + \Omega_{k + n}\left(\frac{x}{2}\right)^{2k}\right].</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 739 (a numbered paragraph) -->
+        <p xml:id="ch8-eq-739">
+            739. According as <m>n</m> is or is not an integer, <m>A\cdot J_n(x) + B\cdot K_n(x)</m>,
+            or <m>A\cdot J_n(x) + B\cdot J_{-n}(x)</m> is a particular solution of Bessel's equation,
+            <md>\frac{d^2z}{dx^2} + \frac{1}{x}\cdot\frac{dz}{dx} + \left(1 - \frac{n^2}{x^2}\right)z = 0.</md>
+        </p>
+
+        <!-- Original: formula 740 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-740">dJ_0(x)/dx = -J_1(x);\ d[x^n\cdot J_n(x)]/dx = x^n\cdot J_{n - 1}(x), \tag{740}</mrow>
+                <mrow>\text{if } n \gt \tfrac{1}{2};\ d[x^{-n}\cdot J_n(x)]/dx = -x^{-n}\cdot J_{n + 1}(x),\ \text{if } n \gt -\tfrac{1}{2}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 741 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-741">J_{n - 1}(x) - J_{n + 1}(x) = 2\cdot dJ_n(x)/dx; \tag{741}</mrow>
+                <mrow>2n\cdot J_n(x) = x\cdot J_{n - 1}(x) + x\cdot J_{n + 1}(x).</mrow>
+            </md>
+        </p>
+
+        <p>
+            When <m>x</m> is large it is sometimes convenient to compute approximate numerical values
+            of <m>J_n(x)</m> by means of the semiconvergent series,
+        </p>
+
+        <!-- Original: formula 742 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-742">J_n(x) = \sqrt{\frac{2}{\pi x}}\biggl[P_n\cdot\cos\left\{\frac{(2n + 1)\pi}{4} - x\right\} \amp \tag{742}</mrow>
+                <mrow>\amp + Q_n\cdot\sin\left\{\frac{(2n + 1)\pi}{4} - x\right\}\biggr].</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 743 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-743">P_n \amp = 1 - \frac{(4n^2 - 1)(4n^2 - 9)}{2!\,(8x)^2} \tag{743}</mrow>
+                <mrow>\amp \quad + \frac{(4n^2 - 1)(4n^2 - 9)(4n^2 - 25)(4n^2 - 49)}{4!\,(8x)^4} - \cdots.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 744 -->
+        <p>
+            <md xml:id="ch8-eq-744">Q_n = \frac{4n^2 - 1}{8x} - \frac{(4n^2 - 1)(4n^2 - 9)(4n^2 - 25)}{3!\,(8x)^3} + \cdots. \tag{744}</md>
+        </p>
+    </section>
+
+    <!-- page 88 (PDF 92) -->
+    <!-- Original: E. Series and Products -->
+    <section xml:id="ch8-section-e">
+        <title>Series and Products</title>
+
+        <p>
+            [The expression in brackets attached to an infinite series shows values of the variable
+            which lie within the interval of convergence.
+            If a series is convergent for all finite values of <m>x</m>,
+            the expression <m>[x^2 \lt \infty]</m> is used.]
+        </p>
+
+        <!-- Original: formula 745 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-745">(a + b)^n \amp = a^n + na^{n - 1}b \tag{745}</mrow>
+                <mrow>\amp \quad + \frac{n(n - 1)}{2!}a^{n - 2}b^2 + \cdots + \frac{n!\,a^{n - k}b^k}{(n - k)!\,k!} + \cdots.\qquad [b^2 \lt a^2.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 746 -->
+        <p>
+            <md xml:id="ch8-eq-746">(a - bx)^{-1} = \frac{1}{a}\left[1 + \frac{bx}{a} + \frac{b^2x^2}{a^2} + \frac{b^3x^3}{a^3} + \cdots\right].\qquad [b^2x^2 \lt a^2.] \tag{746}</md>
+        </p>
+
+        <!-- Original: formula 747 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-747">(1 \pm x)^n \amp = 1 \pm nx + \frac{n(n - 1)}{2!}x^2 \tag{747}</mrow>
+                <mrow>\amp \quad \pm \frac{n(n - 1)(n - 2)x^3}{3!} + \cdots + \frac{(\pm 1)^k n!\,x^k}{(n - k)!\,k!} + \cdots.\qquad [x^2 \lt 1.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 748 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-748">(1 \pm x)^{-n} \amp = 1 \mp nx + \frac{n(n + 1)}{2!}x^2 \tag{748}</mrow>
+                <mrow>\amp \quad \mp \frac{n(n + 1)(n + 2)x^3}{3!} + \cdots (\mp)^k\frac{(n + k - 1)!\,x^k}{(n - 1)!\,k!} + \cdots.\qquad [x^2 \lt 1.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 749 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-749">(1 \pm x)^{\frac{1}{2}} \amp = 1 \pm \tfrac{1}{2}x - \frac{1\cdot 1}{2\cdot 4}x^2 \pm \frac{1\cdot 1\cdot 3}{2\cdot 4\cdot 6}x^3 \tag{749}</mrow>
+                <mrow>\amp \quad - \frac{1\cdot 1\cdot 3\cdot 5}{2\cdot 4\cdot 6\cdot 8}x^4 \pm \cdots.\qquad [x^2 \lt 1.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 750 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-750">(1 \pm x)^{-\frac{1}{2}} \amp = 1 \mp \tfrac{1}{2}x + \frac{1\cdot 3}{2\cdot 4}x^2 \mp \frac{1\cdot 3\cdot 5}{2\cdot 4\cdot 6}x^3 \tag{750}</mrow>
+                <mrow>\amp \quad + \frac{1\cdot 3\cdot 5\cdot 7}{2\cdot 4\cdot 6\cdot 8}x^4 \mp \cdots.\qquad [x^2 \lt 1.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 751 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-751">(1 \pm x)^{\frac{1}{3}} \amp = 1 \pm \tfrac{1}{3}x - \frac{1\cdot 2}{3\cdot 6}x^2 \pm \frac{1\cdot 2\cdot 5}{3\cdot 6\cdot 9}x^3 \tag{751}</mrow>
+                <mrow>\amp \quad - \frac{1\cdot 2\cdot 5\cdot 8}{3\cdot 6\cdot 9\cdot 12}x^4 \pm \cdots.\qquad [x^2 \lt 1.]</mrow>
+            </md>
+        </p>
+
+        <!-- page 89 (PDF 93) -->
+        <!-- Original: formula 752 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-752">(1 \pm x)^{-\frac{1}{3}} \amp = 1 \mp \tfrac{1}{3}x + \frac{1\cdot 4}{3\cdot 6}x^2 \mp \frac{1\cdot 4\cdot 7}{3\cdot 6\cdot 9}x^3 \tag{752}</mrow>
+                <mrow>\amp \quad + \frac{1\cdot 4\cdot 7\cdot 10}{3\cdot 6\cdot 9\cdot 12}x^4 \mp \cdots.\qquad [x^2 \lt 1.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 753 -->
+        <p>
+            <md xml:id="ch8-eq-753">(1 \pm x^2)^{\frac{1}{2}} = 1 \pm \tfrac{1}{2}x^2 - \frac{x^4}{2\cdot 4} \pm \frac{1\cdot 3x^6}{2\cdot 4\cdot 6} - \frac{1\cdot 3\cdot 5x^8}{2\cdot 4\cdot 6\cdot 8} \pm \cdots.\qquad [x^2 \lt 1.] \tag{753}</md>
+        </p>
+
+        <!-- Original: formula 754 -->
+        <p>
+            <md xml:id="ch8-eq-754">(1 \pm x^2)^{-\frac{1}{2}} = 1 \mp \tfrac{1}{2}x^2 + \frac{1\cdot 3}{2\cdot 4}x^4 \mp \frac{1\cdot 3\cdot 5}{2\cdot 4\cdot 6}x^6 + \cdots.\qquad [x^2 \lt 1.] \tag{754}</md>
+        </p>
+
+        <!-- Original: formula 755 -->
+        <p>
+            <md xml:id="ch8-eq-755">(1 \pm x)^{-1} = 1 \mp x + x^2 \mp x^3 + x^4 \mp x^5 + \cdots.\qquad [x^2 \lt 1.] \tag{755}</md>
+        </p>
+
+        <!-- Original: formula 756 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-756">(1 \pm x)^{\frac{3}{2}} \amp = 1 \pm \tfrac{3}{2}x + \frac{3\cdot 1}{2\cdot 4}x^2 \mp \frac{3\cdot 1\cdot 1}{2\cdot 4\cdot 6}x^3 \tag{756}</mrow>
+                <mrow>\amp \quad + \frac{3\cdot 1\cdot 1\cdot 3}{2\cdot 4\cdot 6\cdot 8}x^4 \mp \frac{3\cdot 1\cdot 1\cdot 3\cdot 5}{2\cdot 4\cdot 6\cdot 8\cdot 10}x^5 + \cdots.\qquad [x^2 \lt 1.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 757 -->
+        <p>
+            <md xml:id="ch8-eq-757">(1 \pm x)^{-\frac{3}{2}} = 1 \mp \tfrac{3}{2}x + \frac{3\cdot 5}{2\cdot 4}x^2 \mp \frac{3\cdot 5\cdot 7}{2\cdot 4\cdot 6}x^3 + \cdots.\qquad [x^2 \lt 1.] \tag{757}</md>
+        </p>
+
+        <!-- Original: formula 758 -->
+        <p>
+            <md xml:id="ch8-eq-758">(1 \pm x)^{-2} = 1 \mp 2x + 3x^2 \mp 4x^3 + 5x^4 \mp 6x^5 + \cdots.\qquad [x^2 \lt 1.] \tag{758}</md>
+        </p>
+
+        <!-- A short rule is printed here. -->
+        <!-- Original: formula 759 -->
+        <p>
+            <md xml:id="ch8-eq-759">e^x = 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \cdots.\qquad [x^2 \lt \infty.] \tag{759}</md>
+        </p>
+
+        <!-- Original: formula 760 -->
+        <p>
+            <md xml:id="ch8-eq-760">a^x = 1 + x\log a + \frac{(x\log a)^2}{2!} + \frac{(x\log a)^3}{3!} + \cdots.\qquad [x^2 \lt \infty.] \tag{760}</md>
+        </p>
+
+        <!-- Original: formula 761 -->
+        <p>
+            <md xml:id="ch8-eq-761">\tfrac{1}{2}(e^x + e^{-x}) = 1 + \frac{x^2}{2!} + \frac{x^4}{4!} + \frac{x^6}{6!} + \cdots.\qquad [x^2 \lt \infty.] \tag{761}</md>
+        </p>
+
+        <!-- Original: formula 762 -->
+        <p>
+            <md xml:id="ch8-eq-762">\tfrac{1}{2}(e^x - e^{-x}) = x + \frac{x^3}{3!} + \frac{x^5}{5!} + \frac{x^7}{7!} + \cdots.\qquad [x^2 \lt \infty.] \tag{762}</md>
+        </p>
+
+        <!-- Original: formula 763 -->
+        <p>
+            <md xml:id="ch8-eq-763">e^{-x^2} = 1 - x^2 + \frac{x^4}{2!} - \frac{x^6}{3!} + \frac{x^8}{4!} - \cdots.\qquad [x^2 \lt \infty.] \tag{763}</md>
+        </p>
+
+        <!-- page 90 (PDF 94) -->
+        <p>
+            A series of numbers, <m>B_1</m>, <m>B_2</m>, <m>B_3\cdots</m>, of odd and even orders,
+            which appear in the developments of many functions,
+            may be computed by means of the equations,
+            <md>
+                <mrow>\amp B_{2n} - \frac{2n(2n - 1)}{2!}B_{2n - 2}</mrow>
+                <mrow>\amp \quad + \frac{2n(2n - 1)(2n - 2)(2n - 3)}{4!}B_{2n - 4} - \cdots(-1)^n = 0.</mrow>
+                <mrow>\amp \frac{2^{2n}(2^{2n} - 1)}{2n}B_{2n - 1} = (2n - 1)B_{2n - 2}</mrow>
+                <mrow>\amp \quad - \frac{(2n - 1)(2n - 2)(2n - 3)}{3!}B_{2n - 4} + \cdots(-1)^{n - 1} = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Whence <m>B_1 = \frac{1}{6}</m>, <m>B_2 = 1</m>, <m>B_3 = \frac{1}{30}</m>, <m>B_4 = 5</m>,
+            <m>B_5 = \frac{1}{42}</m>, <m>B_6 = 61</m>, <m>B_7 = \frac{1}{30}</m>, <m>B_8 = 1385</m>,
+            <m>B_9 = \frac{5}{66}</m>, <m>B_{10} = 50521</m>, <m>B_{11} = \frac{691}{2730}</m>,
+            <m>B_{12} = 2702765</m>, <m>B_{13} = \frac{7}{6}</m>, etc.
+            The <m>B</m>'s of odd orders are called Bernoulli's Numbers;
+            those of even orders, Euler's Numbers.
+            What are here denoted by <m>B_{2n - 1}</m> and <m>B_{2n}</m> are sometimes represented
+            by <m>B_n</m> and <m>E_n</m>, respectively,
+            <md>
+                <mrow>\frac{B_{2n - 1}}{(2n)!} = \frac{2}{(2^{2n} - 1)\pi^{2n}}\left[1 + \frac{1}{3^{2n}} + \frac{1}{5^{2n}} + \frac{1}{7^{2n}} + \cdots\right],</mrow>
+                <mrow>\frac{B_{2n}}{(2n)!} = \frac{2^{2n + 2}}{\pi^{2n + 1}}\left[1 - \frac{1}{3^{2n + 1}} + \frac{1}{5^{2n + 1}} - \frac{1}{7^{2n + 1}} + \cdots\right].</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 764 -->
+        <p>
+            <md xml:id="ch8-eq-764">\frac{x}{e^x - 1} = 1 - \frac{x}{2} + \frac{B_1x^2}{2!} - \frac{B_3x^4}{4!} + \frac{B_5x^6}{6!} - \frac{B_7x^8}{8!} + \cdots.\qquad [x \lt 2\pi.] \tag{764}</md>
+        </p>
+
+        <!-- A short rule is printed here. -->
+        <!-- Original: formula 765 -->
+        <p>
+            <md xml:id="ch8-eq-765">\log x = (x - 1) - \tfrac{1}{2}(x - 1)^2 + \tfrac{1}{3}(x - 1)^3 - \cdots.\qquad [2 \gt x \gt 0.] \tag{765}</md>
+        </p>
+
+        <!-- Original: formula 766 -->
+        <p>
+            <md xml:id="ch8-eq-766">\log x = \frac{x - 1}{x} + \tfrac{1}{2}\left(\frac{x - 1}{x}\right)^2 + \tfrac{1}{3}\left(\frac{x - 1}{x}\right)^3 + \cdots.\qquad [x \gt \tfrac{1}{2}.] \tag{766}</md>
+        </p>
+
+        <!-- page 91 (PDF 95) -->
+        <!-- Original: formula 767 -->
+        <p>
+            <md xml:id="ch8-eq-767">\log x = 2\left[\frac{x - 1}{x + 1} + \frac{1}{3}\left(\frac{x - 1}{x + 1}\right)^3 + \frac{1}{5}\left(\frac{x - 1}{x + 1}\right)^5 + \cdots\right].\qquad [x \gt 0.] \tag{767}</md>
+        </p>
+
+        <!-- Original: formula 768 -->
+        <p>
+            <md xml:id="ch8-eq-768">\log(1 + x) = x - \tfrac{1}{2}x^2 + \tfrac{1}{3}x^3 - \tfrac{1}{4}x^4 + \cdots.\qquad [x^2 \lt 1.] \tag{768}</md>
+        </p>
+
+        <!-- Original: formula 769 -->
+        <p>
+            <md xml:id="ch8-eq-769">\log\left(\frac{1 + x}{1 - x}\right) = 2\left[x + \tfrac{1}{3}x^3 + \tfrac{1}{5}x^5 + \tfrac{1}{7}x^7 + \cdots\right].\qquad [x^2 \lt 1.] \tag{769}</md>
+        </p>
+
+        <!-- Original: formula 770 -->
+        <p>
+            <md xml:id="ch8-eq-770">\log\left(\frac{x + 1}{x - 1}\right) = 2\left[\frac{1}{x} + \frac{1}{3}\left(\frac{1}{x}\right)^3 + \frac{1}{5}\left(\frac{1}{x}\right)^5 + \cdots\right].\qquad [x^2 \gt 1.] \tag{770}</md>
+        </p>
+
+        <!-- Original: formula 771 -->
+        <p>
+            <md xml:id="ch8-eq-771">\log\left(x + \sqrt{1 + x^2}\right) = x - \frac{1\,x^3}{6} + \frac{1\cdot 3x^5}{2\cdot 4\cdot 5} - \frac{1\cdot 3\cdot 5x^7}{2\cdot 4\cdot 6\cdot 7} + \cdots.\qquad [x^2 \lt 1.] \tag{771}</md>
+        </p>
+
+        <p>
+            Series for denary and other logarithms can be obtained from the foregoing developments
+            by aid of the equations,
+            <md>
+                <mrow>\log_a x = \log_e x\cdot\log_a e,\ \log_e x = \log_a x\cdot\log_e a,</mrow>
+                <mrow>\log_e(-z) = (2n + 1)\pi i + \log_e z.</mrow>
+            </md>
+        </p>
+
+        <!-- A short rule is printed here. -->
+        <!-- Original: formula 772 -->
+        <p>
+            <md xml:id="ch8-eq-772">\sin x = x - \frac{x^3}{3!} + \frac{x^5}{5!} - \frac{x^7}{7!} + \cdots.\qquad [x^2 \lt \infty.] \tag{772}</md>
+        </p>
+
+        <!-- Original: formula 773 -->
+        <p>
+            <md xml:id="ch8-eq-773">\cos x = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \frac{x^6}{6!} + \cdots = 1 - \versin x.\qquad [x^2 \lt \infty.] \tag{773}</md>
+        </p>
+
+        <!-- Original: formula 774 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-774">\tan x \amp = x + \frac{x^3}{3} + \frac{2x^5}{15} + \frac{17x^7}{315} + \frac{62x^9}{2835} \tag{774}</mrow>
+                <mrow>\amp \quad + \cdots + \frac{2^{2n}(2^{2n} - 1)B_{2n - 1}x^{2n - 1}}{(2n)!} + \cdots.\qquad [x^2 \lt \tfrac{1}{4}\pi^2.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 775 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-775">\ctn x \amp = \frac{1}{x} - \frac{x}{3} - \frac{x^3}{45} - \frac{2x^5}{945} - \frac{x^7}{4725} \tag{775}</mrow>
+                <mrow>\amp \quad - \cdots - \frac{B_{2n - 1}(2x)^{2n}}{x(2n)!} - \cdots.\qquad [x^2 \lt \pi^2.]</mrow>
+            </md>
+        </p>
+
+        <!-- page 92 (PDF 96) -->
+        <!-- Original: formula 776 -->
+        <p>
+            <md xml:id="ch8-eq-776">\sec x = 1 + \frac{x^2}{2!} + \frac{5x^4}{4!} + \frac{61x^6}{6!} + \cdots + \frac{B_{2n}x^{2n}}{(2n)!} + \cdots.\ \left[x^2 \lt \frac{\pi^2}{4}.\right] \tag{776}</md>
+        </p>
+
+        <!-- Original: formula 777 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-777">\csc x \amp = \frac{1}{x} + \frac{x}{3!} + \frac{7x^3}{3\cdot 5!} + \frac{31x^5}{3\cdot 7!} \tag{777}</mrow>
+                <mrow>\amp \quad + \cdots + \frac{2(2^{2n + 1} - 1)}{(2n + 2)!}B_{2n + 1}x^{2n + 1} + \cdots.\qquad [x^2 \lt \pi^2.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 778 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-778">\sin^{-1}x \amp = x + \frac{x^3}{6} + \frac{1\cdot 3}{2\cdot 4}\cdot\frac{x^5}{5} + \frac{1\cdot 3\cdot 5}{2\cdot 4\cdot 6}\cdot\frac{x^7}{7} \tag{778}</mrow>
+                <mrow>\amp \quad + \cdots = \tfrac{1}{2}\pi - \cos^{-1}x.\qquad [x^2 \lt 1.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 779 -->
+        <p>
+            <md xml:id="ch8-eq-779">\tan^{-1}x = x - \tfrac{1}{3}x^3 + \tfrac{1}{5}x^5 - \tfrac{1}{7}x^7 + \cdots = \tfrac{1}{2}\pi - \ctn^{-1}x.\qquad [x^2 \lt 1.] \tag{779}</md>
+        </p>
+
+        <!-- Original: formula 780 -->
+        <p>
+            <md xml:id="ch8-eq-780">\tan^{-1}x = \frac{\pi}{2} - \frac{1}{x} + \frac{1}{3x^3} - \frac{1}{5x^5} + \cdots.\qquad [x^2 \gt 1.] \tag{780}</md>
+        </p>
+
+        <!-- Original: formula 781 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-781">\sec^{-1}x \amp = \frac{\pi}{2} - \frac{1}{x} - \frac{1}{6x^3} - \frac{1\cdot 3}{2\cdot 4\cdot 5x^5} - \frac{1\cdot 3\cdot 5}{2\cdot 4\cdot 6\cdot 7x^7} - \cdots \tag{781}</mrow>
+                <mrow>\amp = \tfrac{1}{2}\pi - \csc^{-1}x.\qquad [x^2 \gt 1.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 782 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-782">\log\sin x \amp = \log x - \tfrac{1}{6}x^2 - \tfrac{1}{180}x^4 - \tfrac{1}{2835}x^6 \tag{782}</mrow>
+                <mrow>\amp \quad - \cdots - \frac{2^{2n - 1}B_{2n - 1}x^{2n}}{n(2n)!} - \cdots.\qquad [x^2 \lt \pi^2.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 783 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-783">\log\cos x \amp = -\tfrac{1}{2}x^2 - \tfrac{1}{12}x^4 - \tfrac{1}{45}x^6 - \tfrac{17}{2520}x^8 \tag{783}</mrow>
+                <mrow>\amp \quad - \cdots - \frac{2^{2n - 1}(2^{2n} - 1)B_{2n - 1}x^{2n}}{n(2n)!} - \cdots.\qquad [x^2 \lt \tfrac{1}{4}\pi^2.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 784 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-784">\log\tan x \amp = \log x + \tfrac{1}{3}x^2 + \tfrac{7}{90}x^4 + \tfrac{62}{2835}x^6 \tag{784}</mrow>
+                <mrow>\amp \quad + \cdots + \frac{(2^{2n - 1} - 1)2^{2n}B_{2n - 1}x^{2n}}{n(2n)!} + \cdots.\qquad [x^2 \lt \tfrac{1}{4}\pi^2.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 785 -->
+        <p>
+            <md xml:id="ch8-eq-785">e^{\sin x} = 1 + x + \frac{x^2}{2!} - \frac{3x^4}{4!} - \frac{8x^5}{5!} - \frac{3x^6}{6!} + \frac{56x^7}{7!} + \cdots.\qquad [x^2 \lt \infty.] \tag{785}</md>
+        </p>
+
+        <!-- page 93 (PDF 97) -->
+        <!-- Original: formula 786 -->
+        <p>
+            <md xml:id="ch8-eq-786">e^{\cos x} = e\left(1 - \frac{x^2}{2!} + \frac{4x^4}{4!} - \frac{31x^6}{6!} + \cdots\right).\qquad [x^2 \lt \infty.] \tag{786}</md>
+        </p>
+
+        <!-- Original: formula 787 -->
+        <p>
+            <md xml:id="ch8-eq-787">e^{\tan x} = 1 + x + \frac{x^2}{2!} + \frac{3x^3}{3!} + \frac{9x^4}{4!} + \frac{37x^5}{5!} + \cdots.\qquad [x^2 \lt \tfrac{1}{4}\pi^2.] \tag{787}</md>
+        </p>
+
+        <!-- Original: formula 788 -->
+        <p>
+            <md xml:id="ch8-eq-788">e^{\sin^{-1}x} = 1 + x + \frac{x^2}{2!} + \frac{2x^3}{3!} + \frac{5x^4}{4!} + \cdots.\qquad [x^2 \lt 1.] \tag{788}</md>
+        </p>
+
+        <!-- Original: formula 789 -->
+        <p>
+            <md xml:id="ch8-eq-789">e^{\tan^{-1}x} = 1 + x + \frac{x^2}{2} - \frac{x^3}{6} - \frac{7x^4}{24} - \cdots.\qquad [x^2 \lt 1.] \tag{789}</md>
+        </p>
+
+        <!-- A short rule is printed here. -->
+        <!-- Original: formula 790 -->
+        <p>
+            <md xml:id="ch8-eq-790">\sinh x = x + \frac{x^3}{3!} + \frac{x^5}{5!} + \frac{x^7}{7!} + \cdots.\qquad [x^2 \lt \infty.] \tag{790}</md>
+        </p>
+
+        <!-- Original: formula 791 -->
+        <p>
+            <md xml:id="ch8-eq-791">\cosh x = 1 + \frac{x^2}{2!} + \frac{x^4}{4!} + \frac{x^6}{6!} + \frac{x^8}{8!} + \cdots.\qquad [x^2 \lt \infty.] \tag{791}</md>
+        </p>
+
+        <!-- Original: formula 792 -->
+        <!-- The summation sign in 792-795 is a capital sigma set in the line, not a large operator. -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-792">\tanh x \amp = (2^2 - 1)2^2B_1\frac{x}{2!} - (2^4 - 1)2^4B_3\frac{x^3}{4!} + \cdots \tag{792}</mrow>
+                <mrow>\amp = \Sigma[(-1)^{n - 1}2^{2n}(2^{2n} - 1)B_{2n - 1}x^{2n - 1}/(2n)!].\qquad [x^2 \lt \tfrac{1}{4}\pi^2.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 793 -->
+        <p>
+            <md xml:id="ch8-eq-793">\ctnh x = \frac{1}{x}(1 + \Sigma[(-1)^{n - 1}2^{2n}B_{2n - 1}x^{2n}/(2n)!]).\qquad [x^2 \lt \pi^2.] \tag{793}</md>
+        </p>
+
+        <!-- Original: formula 794 -->
+        <p>
+            <md xml:id="ch8-eq-794">\sech x = 1 + \Sigma[(-1)^nB_{2n}x^{2n}/(2n)!].\qquad [x^2 \lt \tfrac{1}{4}\pi^2.] \tag{794}</md>
+        </p>
+
+        <!-- Original: formula 795 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-795">\csch x \amp = \frac{1}{x} - (2 - 1)2B_1\frac{x}{2!} + (2^3 - 1)2B_3\frac{x^3}{4!} - \cdots \tag{795}</mrow>
+                <mrow>\amp = \frac{1}{x}(1 + 2\Sigma[(-1)^n(2^{2n - 1} - 1)B_{2n - 1}x^{2n}/(2n)!]).\qquad [x^2 \lt \pi^2.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 796 -->
+        <p>
+            <md xml:id="ch8-eq-796">\sinh^{-1}x = x - \tfrac{1}{6}x^3 + \frac{1\cdot 3\cdot x^5}{2\cdot 4\cdot 5} - \frac{1\cdot 3\cdot 5\cdot x^7}{2\cdot 4\cdot 6\cdot 7} + \cdots.\qquad [x^2 \lt 1.] \tag{796}</md>
+        </p>
+
+        <!-- page 94 (PDF 98) -->
+        <!-- Original: formula 797 -->
+        <p>
+            <md xml:id="ch8-eq-797">\tanh^{-1}x = x + \frac{x^3}{3} + \frac{x^5}{5} + \frac{x^7}{7} + \cdots.\qquad [x^2 \lt 1.] \tag{797}</md>
+        </p>
+
+        <!-- Original: formula 798 -->
+        <p>
+            <md xml:id="ch8-eq-798">\ctnh^{-1}x = \frac{1}{x} + \frac{1}{3x^3} + \frac{1}{5x^5} + \cdots.\qquad [x^2 \gt 1.] \tag{798}</md>
+        </p>
+
+        <!-- Original: formula 799 -->
+        <p>
+            <md xml:id="ch8-eq-799">\csch^{-1}x = \frac{1}{x} - \frac{1}{2\cdot 3\cdot x^3} + \frac{1\cdot 3}{2\cdot 4\cdot 5\cdot x^5} - \frac{1\cdot 3\cdot 5}{2\cdot 4\cdot 6\cdot 7\cdot x^7} + \cdots.\qquad [x^2 \gt 1.] \tag{799}</md>
+        </p>
+
+        <!-- Original: formula 800 -->
+        <p>
+            <md xml:id="ch8-eq-800">\int_0^x e^{-x^2}\,dx = x - \tfrac{1}{3}x^3 + \frac{x^5}{5\cdot 2!} - \frac{x^7}{7\cdot 3!} + \cdots.\qquad [x^2 \lt \infty.] \tag{800}</md>
+        </p>
+
+        <!-- Original: formula 801 -->
+        <p>
+            <md xml:id="ch8-eq-801">\int_0^x\cos(x^2)\,dx = x - \frac{x^5}{5\cdot 2!} + \frac{x^9}{9\cdot 4!} - \frac{x^{13}}{13\cdot 6!} + \cdots.\qquad [x^2 \lt \infty.] \tag{801}</md>
+        </p>
+
+        <!-- Original: formula 802 -->
+        <p>
+            <md xml:id="ch8-eq-802">\int_0^1\frac{x^{a - 1}\,dx}{1 + x^b} = \frac{1}{a} - \frac{1}{a + b} + \frac{1}{a + 2b} - \frac{1}{a + 3b} + \cdots. \tag{802}</md>
+        </p>
+
+        <!-- A short rule is printed here. -->
+        <!-- Original: formula 803 -->
+        <p>
+            <md xml:id="ch8-eq-803">f(x + h) = f(x) + h\cdot f'(x + \theta h). \tag{803}</md>
+        </p>
+
+        <!-- Original: formula 804 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-804">f(x + h) \amp = f(x) + h\cdot f'(x) + \frac{h^2}{2!}f''(x) \tag{804}</mrow>
+                <mrow>\amp \qquad + \cdots + \frac{h^n}{n!}\cdot f^n(x + \theta h).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 805 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-805">f(x + h) \amp = f(x) + h\cdot f'(x) + \frac{h^2}{2!}f''(x) \tag{805}</mrow>
+                <mrow>\amp \qquad + \cdots + \frac{h^n}{(n - 1)!}\cdot(1 - \theta)^{n - 1}\cdot f^n(x + \theta h).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 806 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-806">f(x + h, y + k) \amp = f(x, y) + hf'_x(x + \theta h, y + \theta k) \tag{806}</mrow>
+                <mrow>\amp \quad + kf'_y(x + \theta h, y + \theta k).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 807 (runs onto page 95, PDF 99) -->
+        <!-- As printed: the last term of the third-order bracket has "\partial f(x, y)" over "\partial y^3",
+             with no exponent on the upper partial sign (zoom p99a). -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-807">f(x + h, y + k) \amp = f(x, y) + \left(h\frac{\partial f(x, y)}{\partial x} + k\frac{\partial f(x, y)}{\partial y}\right) \tag{807}</mrow>
+                <mrow>\amp \quad + \frac{1}{2!}\left(h^2\frac{\partial^2 f(x, y)}{\partial x^2} + 2hk\frac{\partial^2 f(x, y)}{\partial x\cdot\partial y} + k^2\frac{\partial^2 f(x, y)}{\partial y^2}\right)</mrow>
+                <!-- page 95 (PDF 99) -->
+                <mrow>\amp \quad + \frac{1}{3!}\biggl(h^3\frac{\partial^3 f(x, y)}{\partial x^3} + 3h^2k\frac{\partial^3 f(x, y)}{\partial y\cdot\partial x^2} + 3hk^2\frac{\partial^3 f(x, y)}{\partial x\cdot\partial y^2}</mrow>
+                <mrow>\amp \quad + k^3\frac{\partial f(x, y)}{\partial y^3}\biggr) + \cdots + R_n</mrow>
+                <mrow>\amp = f(x, y) + (hD_x + kD_y)f(x, y) + \frac{1}{2!}(hD_x + kD_y)^2f(x, y)</mrow>
+                <mrow>\amp \quad + \cdots + \frac{1}{(n - 1)!}(hD_x + kD_y)^{n - 1}f(x, y)</mrow>
+                <mrow>\amp \quad + \frac{1}{n!}(hD_x + kD_y)^nf(x + \theta h, y + \theta k).</mrow>
+            </md>
+        </p>
+
+        <!-- A short rule is printed here. -->
+        <!-- Original: formula 808 -->
+        <p>
+            <md xml:id="ch8-eq-808">1 = \frac{4}{\pi}\left[\sin\frac{\pi x}{c} + \frac{1}{3}\sin\frac{3\pi x}{c} + \frac{1}{5}\sin\frac{5\pi x}{c} + \cdots\right].\qquad [0 \lt x \lt c.] \tag{808}</md>
+        </p>
+
+        <!-- Original: formula 809 -->
+        <p>
+            <md xml:id="ch8-eq-809">x = \frac{2c}{\pi}\left[\sin\frac{\pi x}{c} - \frac{1}{2}\sin\frac{2\pi x}{c} + \frac{1}{3}\sin\frac{3\pi x}{c} - \cdots\right].\qquad [-c \lt x \lt c.] \tag{809}</md>
+        </p>
+
+        <!-- Original: formula 810 -->
+        <p>
+            <md xml:id="ch8-eq-810">x = \frac{c}{2} - \frac{4c}{\pi^2}\left[\cos\frac{\pi x}{c} + \frac{1}{3^2}\cos\frac{3\pi x}{c} + \frac{1}{5^2}\cos\frac{5\pi x}{c} + \cdots\right].\qquad [0 \lt x \lt c.] \tag{810}</md>
+        </p>
+
+        <!-- Original: formula 811 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-811">x^2 = \frac{2c^2}{\pi^3}\biggl[\amp \left(\frac{\pi^2}{1} - \frac{4}{1}\right)\sin\frac{\pi x}{c} - \frac{\pi^2}{2}\sin\frac{2\pi x}{c} \tag{811}</mrow>
+                <mrow>\amp + \left(\frac{\pi^2}{3} - \frac{4}{3^3}\right)\sin\frac{3\pi x}{c} - \frac{\pi^2}{4}\sin\frac{4\pi x}{c}</mrow>
+                <mrow>\amp + \left(\frac{\pi^2}{5} - \frac{4}{5^3}\right)\sin\frac{5\pi x}{c} + \cdots\biggr].\qquad [0 \lt x \lt c.]</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 812 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-812">x^2 = \frac{c^2}{3} - \frac{4c^2}{\pi^2}\biggl[\amp \cos\frac{\pi x}{c} - \frac{1}{2^2}\cos\frac{2\pi x}{c} + \frac{1}{3^2}\cos\frac{3\pi x}{c} \tag{812}</mrow>
+                <mrow>\amp - \frac{1}{4^2}\cos\frac{4\pi x}{c} + \cdots\biggr].\qquad [-c \lt x \lt c.]</mrow>
+            </md>
+        </p>
+
+        <!-- page 96 (PDF 100) -->
+        <!-- Original: formula 813 -->
+        <p>
+            <md xml:id="ch8-eq-813">\log\sin\tfrac{1}{2}x = -\log 2 - \cos x - \tfrac{1}{2}\cos 2x - \tfrac{1}{3}\cos 3x - \cdots.\qquad [0 \lt x \lt \tfrac{1}{2}\pi.] \tag{813}</md>
+        </p>
+
+        <!-- Original: formula 814 -->
+        <p>
+            <md xml:id="ch8-eq-814">\log\cos\tfrac{1}{2}x = -\log 2 + \cos x - \tfrac{1}{2}\cos 2x + \tfrac{1}{3}\cos 3x - \cdots.\qquad [0 \lt x \lt \tfrac{1}{2}\pi.] \tag{814}</md>
+        </p>
+
+        <!-- Original: formula 815 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-815">f(x) \amp = \tfrac{1}{2}b_0 + b_1\cos\frac{\pi x}{c} + b_2\cos\frac{2\pi x}{c} + \cdots \tag{815}</mrow>
+                <mrow>\amp \qquad + a_1\sin\frac{\pi x}{c} + a_2\sin\frac{2\pi x}{c} + \cdots,\ [-c \lt x \lt c.]</mrow>
+                <mrow>\amp \text{where } b_m = \frac{1}{c}\int_{-c}^{+c}f(\alpha)\cos\frac{m\pi\alpha}{c}\,d\alpha,</mrow>
+                <mrow>\amp \phantom{\text{where }} a_m = \frac{1}{c}\int_{-c}^{+c}f(\alpha)\sin\frac{m\pi\alpha}{c}\,d\alpha.</mrow>
+            </md>
+        </p>
+
+        <!-- A short rule is printed here. -->
+        <!-- Original: formula 816 -->
+        <p>
+            <md xml:id="ch8-eq-816">\sin\theta = \theta\left[1 - \left(\frac{\theta}{\pi}\right)^2\right]\left[1 - \left(\frac{\theta}{2\pi}\right)^2\right]\left[1 - \left(\frac{\theta}{3\pi}\right)^2\right]\cdots.\qquad [\theta^2 \lt \infty.] \tag{816}</md>
+        </p>
+
+        <!-- Original: formula 817 -->
+        <p>
+            <md xml:id="ch8-eq-817">\cos\theta = \left[1 - \left(\frac{2\theta}{\pi}\right)^2\right]\left[1 - \left(\frac{2\theta}{3\pi}\right)^2\right]\left[1 - \left(\frac{2\theta}{5\pi}\right)^2\right]\cdots.\qquad [\theta^2 \lt \infty.] \tag{817}</md>
+        </p>
+
+        <!-- Original: formula 818 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-818">\frac{2^2\cdot 4^2\cdot 6^2\cdots(2m)^2(2m + 2)}{1^2\cdot 3^2\cdot 5^2\cdots(2m + 1)^2} \amp \gt \frac{\pi}{2} \tag{818}</mrow>
+                <mrow>\amp \gt \frac{2^2\cdot 4^2\cdot 6^2\cdots(2m)^2(2m + 1)}{1^2\cdot 3^2\cdot 5^2\cdots(2m + 1)^2}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 819 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-819">J_n(x) = \frac{x^n}{2^nn!}\biggl\{\amp 1 - \frac{x^2}{2(2n + 2)} + \frac{x^4}{2\cdot 4(2n + 2)(2n + 4)} \tag{819}</mrow>
+                <mrow>\amp - \frac{x^6}{2\cdot 4\cdot 6(2n + 2)(2n + 4)(2n + 6)} + \cdots\biggr\}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 97 (PDF 101) -->
+    <!-- Original: F. Derivatives -->
+    <section xml:id="ch8-section-f">
+        <title>Derivatives</title>
+
+        <!-- Original: formula 820 -->
+        <p>
+            <md xml:id="ch8-eq-820">\frac{d(au)}{dx} = \frac{a\,du}{dx}. \tag{820}</md>
+        </p>
+
+        <!-- Original: formula 821 -->
+        <p>
+            <md xml:id="ch8-eq-821">\frac{d(u + v)}{dx} = \frac{du}{dx} + \frac{dv}{dx}. \tag{821}</md>
+        </p>
+
+        <!-- Original: formula 822 -->
+        <!-- The first d is broken in the print (it looks like an l); read as d. -->
+        <p>
+            <md xml:id="ch8-eq-822">\frac{d(uv)}{dx} = v\frac{du}{dx} + u\frac{dv}{dx}. \tag{822}</md>
+        </p>
+
+        <!-- Original: formula 823 -->
+        <p>
+            <md xml:id="ch8-eq-823">\frac{d\left(\dfrac{u}{v}\right)}{dx} = \frac{v\dfrac{du}{dx} - u\dfrac{dv}{dx}}{v^2}. \tag{823}</md>
+        </p>
+
+        <!-- Original: formula 824 -->
+        <p>
+            <md xml:id="ch8-eq-824">\frac{df(u)}{dx} = \frac{df(u)}{du}\cdot\frac{du}{dx}. \tag{824}</md>
+        </p>
+
+        <!-- Original: formula 825 -->
+        <p>
+            <md xml:id="ch8-eq-825">\frac{d^2f(u)}{dx^2} = \frac{df}{du}\cdot\frac{d^2u}{dx^2} + \frac{d^2f}{du^2}\cdot\frac{du^2}{dx^2}. \tag{825}</md>
+        </p>
+
+        <!-- Original: formula 826 -->
+        <p>
+            <md xml:id="ch8-eq-826">\frac{dx^n}{dx} = nx^{n - 1}. \tag{826}</md>
+        </p>
+
+        <!-- Original: formula 827 -->
+        <p>
+            <md xml:id="ch8-eq-827">\frac{de^x}{dx} = e^x. \tag{827}</md>
+        </p>
+
+        <!-- Original: formula 828 -->
+        <!-- The first d is broken in the print; read as d. -->
+        <p>
+            <md xml:id="ch8-eq-828">\frac{da^u}{dx} = a^u\cdot\frac{du}{dx}\cdot\log_e a. \tag{828}</md>
+        </p>
+
+        <!-- Original: formula 829 -->
+        <p>
+            <md xml:id="ch8-eq-829">\frac{dx^x}{dx} = x^x(1 + \log_e x). \tag{829}</md>
+        </p>
+
+        <!-- Original: formula 830 -->
+        <!-- No final period on the page. -->
+        <p>
+            <md xml:id="ch8-eq-830">\frac{d(\log_a x)}{dx} = \frac{1}{x\cdot\log_e a} = \frac{\log_a e}{x} \tag{830}</md>
+        </p>
+
+        <!-- Original: formula 831 -->
+        <p>
+            <md xml:id="ch8-eq-831">\frac{d\sin x}{dx} = \cos x. \tag{831}</md>
+        </p>
+
+        <!-- Original: formula 832 -->
+        <p>
+            <md xml:id="ch8-eq-832">\frac{d\cos x}{dx} = -\sin x. \tag{832}</md>
+        </p>
+
+        <!-- page 98 (PDF 102) -->
+        <!-- Original: formula 833 -->
+        <p>
+            <md xml:id="ch8-eq-833">\frac{d\tan x}{dx} = \sec^2 x. \tag{833}</md>
+        </p>
+
+        <!-- Original: formula 834 -->
+        <p>
+            <md xml:id="ch8-eq-834">\frac{d\ctn x}{dx} = -\csc^2 x. \tag{834}</md>
+        </p>
+
+        <!-- Original: formula 835 -->
+        <p>
+            <md xml:id="ch8-eq-835">\frac{d\sec x}{dx} = \tan x\cdot\sec x. \tag{835}</md>
+        </p>
+
+        <!-- Original: formula 836 -->
+        <p>
+            <md xml:id="ch8-eq-836">\frac{d\csc x}{dx} = -\ctn x\cdot\csc x. \tag{836}</md>
+        </p>
+
+        <!-- Original: formula 837 -->
+        <p>
+            <md xml:id="ch8-eq-837">\frac{d\sin^{-1}x}{dx} = \frac{1}{\sqrt{1 - x^2}}. \tag{837}</md>
+        </p>
+
+        <!-- Original: formula 838 -->
+        <p>
+            <md xml:id="ch8-eq-838">\frac{d\cos^{-1}x}{dx} = \frac{-1}{\sqrt{1 - x^2}}. \tag{838}</md>
+        </p>
+
+        <!-- Original: formula 839 -->
+        <p>
+            <md xml:id="ch8-eq-839">\frac{d\tan^{-1}x}{dx} = \frac{1}{1 + x^2}. \tag{839}</md>
+        </p>
+
+        <!-- Original: formula 840 -->
+        <p>
+            <md xml:id="ch8-eq-840">\frac{d\ctn^{-1}x}{dx} = -\frac{1}{1 + x^2}. \tag{840}</md>
+        </p>
+
+        <!-- Original: formula 841 -->
+        <p>
+            <md xml:id="ch8-eq-841">\frac{d\sec^{-1}x}{dx} = \frac{1}{x\sqrt{x^2 - 1}}. \tag{841}</md>
+        </p>
+
+        <!-- Original: formula 842 -->
+        <p>
+            <md xml:id="ch8-eq-842">\frac{d\csc^{-1}x}{dx} = -\frac{1}{x\sqrt{x^2 - 1}}. \tag{842}</md>
+        </p>
+
+        <!-- Original: formula 843 -->
+        <p>
+            <md xml:id="ch8-eq-843">\frac{d\sinh x}{dx} = \cosh x. \tag{843}</md>
+        </p>
+
+        <!-- Original: formula 844 -->
+        <p>
+            <md xml:id="ch8-eq-844">\frac{d\cosh x}{dx} = \sinh x. \tag{844}</md>
+        </p>
+
+        <!-- Original: formula 845 -->
+        <p>
+            <md xml:id="ch8-eq-845">\frac{d\tanh x}{dx} = \sech^2 x. \tag{845}</md>
+        </p>
+
+        <!-- Original: formula 846 -->
+        <p>
+            <md xml:id="ch8-eq-846">\frac{d\ctnh x}{dx} = -\csch^2 x. \tag{846}</md>
+        </p>
+
+        <!-- page 99 (PDF 103) -->
+        <!-- Original: formula 847 -->
+        <p>
+            <md xml:id="ch8-eq-847">\frac{d\sech x}{dx} = -\sech x\cdot\tanh x. \tag{847}</md>
+        </p>
+
+        <!-- Original: formula 848 -->
+        <p>
+            <md xml:id="ch8-eq-848">\frac{d\csch x}{dx} = -\csch x\cdot\ctnh x. \tag{848}</md>
+        </p>
+
+        <!-- Original: formula 849 -->
+        <p>
+            <md xml:id="ch8-eq-849">\frac{d\sinh^{-1}x}{dx} = \frac{1}{\sqrt{x^2 + 1}}. \tag{849}</md>
+        </p>
+
+        <!-- Original: formula 850 -->
+        <p>
+            <md xml:id="ch8-eq-850">\frac{d\cosh^{-1}x}{dx} = \frac{1}{\sqrt{x^2 - 1}}. \tag{850}</md>
+        </p>
+
+        <!-- Original: formula 851 -->
+        <p>
+            <md xml:id="ch8-eq-851">\frac{d\tanh^{-1}x}{dx} = \frac{1}{1 - x^2}. \tag{851}</md>
+        </p>
+
+        <!-- Original: formula 852 -->
+        <p>
+            <md xml:id="ch8-eq-852">\frac{d\ctnh^{-1}x}{dx} = \frac{1}{1 - x^2}. \tag{852}</md>
+        </p>
+
+        <!-- Original: formula 853 -->
+        <p>
+            <md xml:id="ch8-eq-853">\frac{d\sech^{-1}x}{dx} = \frac{-1}{x\sqrt{1 - x^2}}. \tag{853}</md>
+        </p>
+
+        <!-- Original: formula 854 -->
+        <p>
+            <md xml:id="ch8-eq-854">\frac{d\csch^{-1}x}{dx} = \frac{-1}{x\sqrt{x^2 + 1}}. \tag{854}</md>
+        </p>
+
+        <!-- Original: formula 855 -->
+        <p>
+            <md xml:id="ch8-eq-855">\frac{d}{db}\int_a^bf(x)\,dx = f(b). \tag{855}</md>
+        </p>
+
+        <!-- Original: formula 856 -->
+        <p>
+            <md xml:id="ch8-eq-856">\frac{d}{da}\int_a^bf(x)\,dx = -f(a). \tag{856}</md>
+        </p>
+
+        <!-- Original: formula 857 -->
+        <p>
+            <md xml:id="ch8-eq-857">\frac{d}{dc}\int_a^bf(x, c)\,dx = \int_a^bD_cf(x,c)\cdot dx + f(b, c)\frac{db}{dc} - f(a, c)\frac{da}{dc}. \tag{857}</md>
+        </p>
+
+        <!-- Original: formula 858 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-858">\frac{d^n(u\cdot v)}{dx^n} \amp = v\cdot\frac{d^nu}{dx^n} + n\cdot\frac{dv}{dx}\cdot\frac{d^{n - 1}u}{dx^{n - 1}} \tag{858}</mrow>
+                <mrow>\amp \quad + \frac{n(n - 1)}{2!}\cdot\frac{d^2v}{dx^2}\cdot\frac{d^{n - 2}u}{dx^{n - 2}} + \cdots + u\frac{d^nv}{dx^n}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 859 (a numbered paragraph) -->
+        <p xml:id="ch8-eq-859">
+            859. If <m>f(x, y, z, \cdots)</m> is a homogeneous function of the <m>n</m>th order,
+            so that <m>f(\lambda x, \lambda y, \lambda z, \cdots) \equiv \lambda^nf(x, y, z, \cdots)</m>,
+            <md>x\cdot D_xf + y\cdot D_yf + z\cdot D_zf + \cdots \equiv nf.</md>
+        </p>
+
+        <!-- page 100 (PDF 104) -->
+        <!-- Original: formula 860 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-860">\amp \text{If } x = \phi(y), \tag{860}</mrow>
+                <mrow>\amp \frac{dy}{dx} = \frac{1}{\phi'(y)},\quad \frac{d^2y}{dx^2} = -\frac{\phi''(y)}{[\phi'(y)]^3},</mrow>
+                <mrow>\amp \qquad\qquad \frac{d^3y}{dx^3} = \frac{3[\phi''(y)]^2 - \phi'(y)\cdot\phi'''(y)}{[\phi'(y)]^5}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 861 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-861">\amp \text{If } x = f(t) \text{ and } y = \phi(t), \tag{861}</mrow>
+                <mrow>\amp \frac{dy}{dx} = \frac{\phi'(t)}{f'(t)},\quad \frac{d^2y}{dx^2} = \frac{f'(t)\cdot\phi''(t) - f''(t)\cdot\phi'(t)}{[f'(t)]^3}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 862 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-862">\amp \text{If } f(x, y) = 0, \tag{862}</mrow>
+                <mrow>\amp \frac{dy}{dx} = -\frac{\partial f}{\partial x}\Big/\frac{\partial f}{\partial y} \equiv -\frac{D_xf}{D_yf},</mrow>
+                <mrow>\amp \frac{d^2y}{dx^2} = -\frac{D_x^2f\cdot(D_yf)^2 - 2D_xD_yf\cdot D_xf\cdot D_yf + D_y^2f\cdot(D_xf)^2}{(D_yf)^3}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 863 -->
+        <!-- As printed: the third term of the second derivative has "\partial^2 v" in its denominator (zoom p104b). -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-863">\amp \text{If } y = f(u, v),\ u = \phi(x), \text{ and } v = \psi(x), \tag{863}</mrow>
+                <mrow>\amp \frac{df}{dx} = \frac{\partial f}{\partial u}\cdot\frac{du}{dx} + \frac{\partial f}{\partial v}\cdot\frac{dv}{dx} = u'\cdot D_uf + v'\cdot D_vf,</mrow>
+                <mrow>\amp \frac{d^2f}{dx^2} = \frac{\partial^2f}{\partial u^2}\cdot\left(\frac{du}{dx}\right)^2 + 2\frac{\partial^2f}{\partial u\cdot\partial v}\cdot\frac{du}{dx}\cdot\frac{dv}{dx} + \frac{\partial^2f}{\partial^2v}\cdot\left(\frac{dv}{dx}\right)^2</mrow>
+                <mrow>\amp \qquad\qquad + \frac{\partial f}{\partial u}\cdot\frac{d^2u}{dx^2} + \frac{\partial f}{\partial v}\cdot\frac{d^2v}{dx^2}</mrow>
+                <mrow>\amp \qquad = u'^2\cdot D^2_uf + 2u'\cdot v'\cdot D_uD_vf + v'^2\cdot D_v^2f</mrow>
+                <mrow>\amp \qquad\qquad + u''\cdot D_uf + v''\cdot D_vf.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 864 -->
+        <!-- As printed: "D_x D_y f" in the second line of D_x^2 z (zoom p104d, 600 dpi).
+             The exponents of the last (D_z f) in both fractions are partly broken; read as 3. -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-864">\amp \text{If } f(x, y, z) = 0,\ D_xz = -D_xf/D_zf, \tag{864}</mrow>
+                <mrow>\amp D_x^2z = -[D_x^2f\cdot(D_zf)^2</mrow>
+                <mrow>\amp \qquad - 2D_zf\cdot D_xf\cdot D_xD_yf + D_z^2f(D_xf)^2]/(D_zf)^3,</mrow>
+                <mrow>\amp D_xD_yz = -[D_xD_yf\cdot(D_zf)^2 - D_zf\,D_xf\cdot D_yD_zf</mrow>
+                <mrow>\amp \qquad + D_zf\cdot D_yf\cdot D_xD_zf + D_xf\cdot D_yf\cdot D_z^2f]/(D_zf)^3.</mrow>
+            </md>
+        </p>
+
+        <!-- page 101 (PDF 105) -->
+        <!-- Original: formula 865 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-865">\amp \text{If } V = \phi(u, v),\ u = f_1(x, y), \text{ and } v = f_2(x, y), \tag{865}</mrow>
+                <mrow>\amp D_xV = D_u\phi\cdot D_xu + D_v\phi\cdot D_xv,</mrow>
+                <mrow>\amp D_x^2V = D_u^2\phi\cdot(D_xu)^2 + D_v^2\phi\cdot(D_xv)^2 + 2D_uD_v\phi\cdot D_xu\cdot D_xv</mrow>
+                <mrow>\amp \qquad + D_u\phi\,D_x^2u + D_v\phi\cdot D_x^2v,</mrow>
+                <mrow>\amp D_yD_xV = D_u^2\phi\cdot D_xu\cdot D_yu + D_v^2\phi\cdot D_xv\cdot D_yv</mrow>
+                <mrow>\amp \qquad + D_uD_v\phi(D_xv\cdot D_yu + D_xu\cdot D_yv)</mrow>
+                <mrow>\amp \qquad + D_u\phi\cdot D_xD_yu + D_v\phi\cdot D_xD_yv,</mrow>
+                <mrow>\amp D_x^2V + D_y^2V = D_u^2\phi\cdot[(D_xu)^2 + (D_yu)^2]</mrow>
+                <mrow>\amp \qquad + D_v^2\phi\cdot[(D_xv)^2 + (D_yv)^2]</mrow>
+                <mrow>\amp \qquad + 2D_uD_v\phi\cdot[D_xu\cdot D_xv + D_yu\cdot D_yv]</mrow>
+                <mrow>\amp \qquad + D_u\phi\cdot[D_x^2u + D_y^2u]</mrow>
+                <mrow>\amp \qquad + D_v\phi\cdot[D_x^2v + D_y^2v].</mrow>
+            </md>
+        </p>
+
+        <p>
+            In the special case, <m>u \equiv r \equiv \sqrt{x^2 + y^2}</m>, <m>v \equiv \theta \equiv \tan^{-1}(y/x)</m>,
+            we have <m>D_rx = \cos\theta = x/\sqrt{x^2 + y^2}</m>; <m>D_ry = \sin\theta = y/\sqrt{x^2 + y^2}</m>;
+            <md>
+                <mrow>\amp D_\theta x = -r\sin\theta = -y;\quad D_\theta y = r\cos\theta = x;</mrow>
+                <mrow>\amp D_xr = x/\sqrt{x^2 + y^2} = \cos\theta;\quad D_yr = y/\sqrt{x^2 + y^2} = \sin\theta;</mrow>
+                <mrow>\amp D_x\theta = -y/(x^2 + y^2) = -\sin\theta/r;</mrow>
+                <mrow>\amp D_y\theta = x/(x^2 + y^2) = \cos\theta/r; \text{ and}</mrow>
+                <mrow>\amp D_x^2V + D_y^2V = D_r^2V + \frac{1}{r}\cdot D_rV + \frac{1}{r^2}\cdot D_\theta^2V.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 866 (runs onto page 102, PDF 106) -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-866">\amp \text{If } V = \phi(u, v),\ u = f_1(r, \theta), \text{ and } v = f_2(r, \theta), \tag{866}</mrow>
+                <mrow>\amp D_r^2V + \frac{1}{r}\cdot D_rV + \frac{1}{r^2}\cdot D_\theta^2V = D_u^2V\cdot\left[(D_ru)^2 + \frac{(D_\theta u)^2}{r^2}\right]</mrow>
+                <mrow>\amp \qquad + D_v^2V\cdot\left[(D_rv)^2 + \frac{(D_\theta v)^2}{r^2}\right]</mrow>
+                <mrow>\amp \qquad + 2D_uD_vV\left[D_ru\cdot D_rv + \frac{D_\theta u\cdot D_\theta v}{r^2}\right] +</mrow>
+                <!-- page 102 (PDF 106) -->
+                <mrow>\amp \qquad + D_uV\left[D_r^2u + \frac{1}{r}\cdot D_ru + \frac{1}{r^2}\cdot D_\theta^2u\right]</mrow>
+                <mrow>\amp \qquad + D_vV\left[D_r^2v + \frac{1}{r}\cdot D_rv + \frac{1}{r^2}\cdot D_\theta^2v\right].</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 867 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-867">\amp \text{If } V = \phi(u, v, w),\ u = f_1(x, y, z),\ v = f_2(x, y, z), \text{ and} \tag{867}</mrow>
+                <mrow>\amp \qquad w = f_3(x, y, z),</mrow>
+                <mrow>\amp D_xV = D_uV\cdot D_xu + D_vV\cdot D_xv + D_wV\cdot D_xw,</mrow>
+                <mrow>\amp D_x^2V = D_u^2V\cdot(D_xu)^2 + D_v^2V\cdot(D_xv)^2 + D_w^2V\cdot(D_xw)^2</mrow>
+                <mrow>\amp \qquad + D_uV\cdot D_x^2u + D_vV\cdot D_x^2v + D_wV\cdot D_x^2w</mrow>
+                <mrow>\amp \qquad + 2(D_uD_vV\cdot D_xu\cdot D_xv + D_uD_wV\cdot D_xu\cdot D_xw</mrow>
+                <mrow>\amp \qquad + D_vD_wV\cdot D_xv\cdot D_xw).</mrow>
+                <mrow>\amp D_x^2V + D_y^2V + D_z^2V = D_u^2V\cdot[(D_xu)^2 + (D_yu)^2 + (D_zu)^2]</mrow>
+                <mrow>\amp \qquad + D_v^2V\cdot[(D_xv)^2 + (D_yv)^2 + (D_zv)^2]</mrow>
+                <mrow>\amp \qquad + D_w^2V[(D_xw)^2 + (D_yw)^2 + (D_zw)^2]</mrow>
+                <mrow>\amp \qquad + 2D_uD_vV\cdot[D_xu\cdot D_xv + D_yu\cdot D_yv + D_zu\cdot D_zv]</mrow>
+                <mrow>\amp \qquad + 2D_vD_wV\cdot[D_xv\cdot D_xw + D_yv\cdot D_yw + D_zv\cdot D_zw]</mrow>
+                <mrow>\amp \qquad + 2D_wD_uV\cdot[D_xw\cdot D_xu + D_yw\cdot D_yu + D_zw\cdot D_zu]</mrow>
+                <mrow>\amp \qquad + D_uV\cdot[D_x^2u + D_y^2u + D_z^2u]</mrow>
+                <mrow>\amp \qquad + D_vV\cdot[D_x^2v + D_y^2v + D_z^2v]</mrow>
+                <mrow>\amp \qquad + D_wV\cdot[D_x^2w + D_y^2w + D_z^2w].</mrow>
+            </md>
+        </p>
+
+        <!-- As printed: "u \equiv r^2 \equiv x^2 + y^2 + z^2" (zoom p106c). -->
+        <p>
+            In particular, if
+            <md>
+                <mrow>x \equiv r\sin\theta\cos\phi,\ y \equiv r\sin\theta\sin\phi,\ z \equiv r\cos\theta,</mrow>
+            </md>
+            so that <m>u \equiv r^2 \equiv x^2 + y^2 + z^2</m>, <m>v \equiv \theta \equiv \tan^{-1}(\sqrt{x^2 + y^2}/z)</m>,
+            <m>w \equiv \phi \equiv \tan^{-1}(y/x)</m>, we have
+            <md>
+                <mrow>\amp D_rz = \cos\theta = z/\sqrt{x^2 + y^2 + z^2};</mrow>
+                <mrow>\amp D_rx = \sin\theta\cos\phi = x/\sqrt{x^2 + y^2 + z^2};</mrow>
+                <!-- page 103 (PDF 107) -->
+                <mrow>\amp D_ry = \sin\theta\sin\phi = y/\sqrt{x^2 + y^2 + z^2};</mrow>
+                <mrow>\amp D_\theta z = -r\sin\theta = -\sqrt{x^2 + y^2};</mrow>
+                <mrow>\amp D_\theta x = r\cos\theta\cos\phi = zx/\sqrt{x^2 + y^2};</mrow>
+                <mrow>\amp D_\theta y = r\cos\theta\sin\phi = zy/\sqrt{x^2 + y^2};</mrow>
+                <mrow>\amp D_\phi z = 0;</mrow>
+                <mrow>\amp D_\phi x = -r\sin\theta\sin\phi = -y;</mrow>
+                <mrow>\amp D_\phi y = r\sin\theta\cos\phi = x;</mrow>
+                <mrow>\amp D_zr = z/r = \cos\theta;</mrow>
+                <mrow>\amp D_z\theta = -\sqrt{x^2 + y^2}/r^2 = -\sin\theta/r;</mrow>
+                <mrow>\amp D_z\phi = 0;</mrow>
+                <mrow>\amp D_xr = x/r = \sin\theta\cos\phi;</mrow>
+                <mrow>\amp D_x\theta = xz/r^2\sqrt{x^2 + y^2} = \cos\theta\cos\phi/r;</mrow>
+                <mrow>\amp D_x\phi = -y/(x^2 + y^2) = -\sin\phi/r\sin\theta;</mrow>
+                <mrow>\amp D_yr = y/r = \sin\theta\sin\phi;</mrow>
+                <mrow>\amp D_y\theta = zy/r^2\sqrt{x^2 + y^2} = \cos\theta\sin\phi/r;</mrow>
+                <mrow>\amp D_y\phi = x/(x^2 + y^2) = \cos\phi/r\sin\theta;</mrow>
+                <mrow>\amp (D_xr)^2 + (D_yr)^2 + (D_zr)^2 = 1;</mrow>
+                <mrow>\amp (D_x\theta)^2 + (D_y\theta)^2 + (D_z\theta)^2 = 1/r^2;</mrow>
+                <mrow>\amp (D_x\phi)^2 + (D_y\phi)^2 + (D_z\phi)^2 = 1/r^2\sin^2\theta;</mrow>
+                <mrow>\amp (D_xV)^2 + (D_yV)^2 + (D_zV)^2</mrow>
+                <mrow>\amp \qquad = (D_rV)^2 + \left(\frac{D_\theta V}{r}\right)^2 + \left(\frac{D_\phi V}{r\sin\theta}\right)^2;</mrow>
+                <mrow>\amp D_x^2V + D_y^2V + D_z^2V</mrow>
+                <mrow>\amp = \frac{1}{r^2\sin\theta}\left[D_r(r^2\cdot D_rV)\cdot\sin\theta + \frac{D_\phi^2V}{\sin\theta} + D_\theta(\sin\theta\cdot D_\theta V)\right].</mrow>
+            </md>
+        </p>
+
+        <!-- page 104 (PDF 108) -->
+        <!-- Original: formula 868 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-868">\amp \text{If } x = f_1(u, v),\ y = f_2(u, v),\ z = f_3(u, v), \tag{868}</mrow>
+                <mrow>\amp \qquad\qquad D_xz = \frac{D_uf_3\cdot D_vf_2 - D_vf_3\cdot D_uf_2}{D_uf_1\cdot D_vf_2 - D_vf_1\cdot D_uf_2},</mrow>
+                <mrow>\amp \qquad\qquad D_yz = \frac{D_vf_3\cdot D_uf_1 - D_uf_3\cdot D_vf_1}{D_uf_1\cdot D_vf_2 - D_vf_1\cdot D_uf_2}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 869 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-869">\amp \text{If } x = f(z, u), \text{ and } y = \phi(z, u), \tag{869}</mrow>
+                <mrow>\amp D_xz = D_u\phi/(D_zf\cdot D_u\phi - D_z\phi\cdot D_uf),</mrow>
+                <mrow>\amp D_yz = D_uf/(D_z\phi\cdot D_uf - D_zf\cdot D_u\phi).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 870 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-870">\amp \text{If } F_1(x, y, z, u, v) = 0, \tag{870}</mrow>
+                <mrow>\amp \qquad F_2(x, y, z, u, v) = 0, \text{ and } F_3(x, y, z, u, v) = 0,</mrow>
+                <mrow>\amp D_xz\cdot\begin{vmatrix} D_zF_1 \amp D_uF_1 \amp D_vF_1 \\ D_zF_2 \amp D_uF_2 \amp D_vF_2 \\ D_zF_3 \amp D_uF_3 \amp D_vF_3 \end{vmatrix} = -\begin{vmatrix} D_xF_1 \amp D_uF_1 \amp D_vF_1 \\ D_xF_2 \amp D_uF_2 \amp D_vF_2 \\ D_xF_3 \amp D_uF_3 \amp D_vF_3 \end{vmatrix}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 871 -->
+        <!-- As printed: no sign of equality before the third fraction, which stands alone on the
+             line below (zoom p108d, 600 dpi). -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-871">\amp \text{If } F_1(x, y, z) = 0, \text{ and } F_2(x, y, z) = 0, \tag{871}</mrow>
+                <mrow>\amp \frac{dy}{D_zF_1\cdot D_xF_2 - D_zF_2\cdot D_xF_1} = \frac{dz}{D_xF_1\cdot D_yF_2 - D_xF_2\cdot D_yF_1}</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \frac{dx}{D_yF_1\cdot D_zF_2 - D_yF_2\cdot D_zF_1}.</mrow>
+            </md>
+        </p>
+
+        <!-- A short rule is printed here. -->
+        <p>
+            If each of the quantities <m>y_1</m>, <m>y_2</m>, <m>y_3</m>, <m>\cdots y_n</m> is a function of the
+            <m>n</m> variables <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>\cdots x_n</m>, the determinant,
+            <md>
+                <mrow>\begin{vmatrix} D_{x_1}y_1 \amp D_{x_2}y_1 \amp D_{x_3}y_1\cdots \amp \\ D_{x_1}y_2 \amp D_{x_2}y_2 \amp D_{x_3}y_2\cdots \amp \\ \cdot\ \cdot\ \cdot \amp \cdot\ \cdot\ \cdot \amp \cdot\ \cdot\ \cdot \amp \cdot\ \cdot \\ \cdot\ \cdot\ \cdot \amp \cdot\ \cdot\ \cdot \amp \cdot\ \cdot\ \cdot \amp \cdot\ \cdot \\ D_{x_1}y_n \amp D_{x_2}y_n \amp D_{x_3}y_n\cdots \amp D_{x_n}y_n \end{vmatrix}</mrow>
+            </md>
+            <!-- page 105 (PDF 109) -->
+            is called the <em>functional determinant</em> or the <em>Jacobian</em> of the
+            <m>y</m>'s with respect to the <m>x</m>'s and is denoted by the expression,
+            <md>
+                <mrow>\frac{\partial(y_1, y_2, y_3, \cdots y_n)}{\partial(x_1, x_2, x_3, \cdots x_n)},\ \text{or by J}\ (y_1, y_2, \cdots y_n).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 872 -->
+        <p>
+            <md xml:id="ch8-eq-872">\frac{\partial(y_1, y_2, y_3, \cdots y_n)}{\partial(x_1, x_2, x_3, \cdots x_n)}\cdot\frac{\partial(x_1, x_2, x_3, \cdots x_n)}{\partial(y_1, y_2, y_3, \cdots y_n)} \equiv 1. \tag{872}</md>
+        </p>
+
+        <!-- Original: formula 873 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-873">\frac{\partial(y_1, y_2, y_3, \cdots y_n)}{\partial(z_1, z_2, z_3, \cdots z_n)}\cdot\frac{\partial(z_1, z_2, z_3, \cdots z_n)}{\partial(x_1, x_2, x_3, \cdots x_n)} \amp \tag{873}</mrow>
+                <mrow>\amp \equiv \frac{\partial(y_1, y_2, y_3, \cdots y_n)}{\partial(x_1, x_2, x_3, \cdots x_n)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If the <m>y</m>'s are not all independent but are connected by an equation of the form
+            <m>\phi(y_1, y_2, y_3, \cdots y_n) = 0</m>, the Jacobian of the <m>y</m>'s with respect to the
+            <m>x</m>'s vanishes identically; and, conversely, if the Jacobian vanishes identically,
+            the <m>y</m>'s are connected by one or more relations of the above-mentioned form.
+        </p>
+
+        <!-- A short rule is printed here. -->
+        <p>
+            The <em>directional derivative</em> of any scalar point function, <m>u</m>, at any point,
+            <m>P</m>, in any fixed direction <m>PQ'</m>, is the limit, as <m>PQ</m> approaches zero,
+            of the ratio of <m>u_Q - u_P</m> to <m>PQ</m>, where <m>Q</m> is a point on the straight line
+            <m>PQ'</m> between <m>P</m> and <m>Q'</m>.
+            The <em>gradient</em>, <m>h_u</m>, of the function <m>u</m> at <m>P</m> is the directional
+            derivative of <m>u</m> at <m>P</m> taken in the direction in which <m>u</m> increases most rapidly.
+            This direction is normal to the surface of constant <m>u</m> which passes through <m>P</m>.
+        </p>
+
+        <!-- Original: formula 874 -->
+        <p>
+            <md xml:id="ch8-eq-874">h_u^2 \equiv (D_xu)^2 + (D_yu)^2 + (D_zu)^2. \tag{874}</md>
+        </p>
+
+        <p>
+            The directional derivative of any scalar point function at any point in any given
+            direction is evidently equal to the product of the gradient and the cosine of the angle
+            between the given direction and that in which the function increases most rapidly.
+        </p>
+
+        <!-- page 106 (PDF 110) -->
+        <p>
+            The <em>normal derivative</em>, at any point, <m>P</m>, of a point function <m>u</m>,
+            taken with respect to another point function <m>v</m>, is the limit as <m>PQ</m> approaches
+            zero of the ratio of <m>u_Q - u_P</m> to <m>v_Q - v_P</m>, where <m>Q</m> is a point so chosen
+            on the normal at <m>P</m> of the surface of constant <m>v</m> which passes through <m>P</m>,
+            that <m>v_Q - v_P</m> is positive.
+            If <m>(u, v)</m> denotes the angle between the directions in which <m>u</m> and <m>v</m>
+            increase most rapidly, the normal derivatives of <m>u</m> with respect to <m>v</m>,
+            and of <m>v</m> with respect to <m>u</m> may be written
+            <md>h_u\cos(u, v)\div h_v,\ \text{and}\ h_v\cdot\cos(u, v)\div h_u</md>
+            respectively.
+            If <m>h_u = h_v</m>, these derivatives are equal.
+        </p>
+    </section>
+
+    <!-- Original: G. Miscellaneous Formulas -->
+    <section xml:id="ch8-section-g">
+        <title>Miscellaneous Formulas</title>
+
+        <p>
+            If <m>s</m> is a plane analytic closed curve, <m>n</m> its normal drawn from within outwards,
+            and <m>dA</m> the element of plane area within <m>s</m>, the usual integral transformation
+            formulas for the functions <m>u</m> and <m>v</m> which, with their derivatives of the first
+            order, are continuous everywhere within <m>s</m>, may be written<mdash/>
+        </p>
+
+        <!-- Original: formula 875 -->
+        <p>
+            <md xml:id="ch8-eq-875">\int u\cdot\cos(x, n)\,ds = \iint D_xu\cdot dA. \tag{875}</md>
+        </p>
+
+        <!-- Original: formula 876 -->
+        <p>
+            <md xml:id="ch8-eq-876">\int[u\cdot\cos(x, n) + v\cdot\cos(y, n)]\,ds = \iint(D_xu + D_yv)\,dA. \tag{876}</md>
+        </p>
+
+        <!-- Original: formula 877 -->
+        <p>
+            <md xml:id="ch8-eq-877">\int D_nu\cdot ds = \iint(D_x^2u + D_y^2u)\,dA. \tag{877}</md>
+        </p>
+
+        <!-- Original: formula 878 -->
+        <!-- As printed: the last line ends "D_y^2 v" where the first line's pattern has u
+             (zoom p110d, 600 dpi; the letter is the book's italic v, which on this page looks like an r). -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-878">\iint(D_xu\cdot D_xv + D_yu\cdot D_yv)\,dA \amp \tag{878}</mrow>
+                <mrow>\amp = \int u\cdot D_nv\cdot ds - \iint u(D_x^2v + D_y^2v)\,dA</mrow>
+                <mrow>\amp = \int v\cdot D_nu\cdot ds - \iint v(D_x^2u + D_y^2v)\,dA.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 879 (runs onto page 107, PDF 111) -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-879">\iint\lambda(D_xu\cdot D_xv + D_yu\cdot D_yv)\,dA \amp = \int\lambda\cdot u\cdot D_nv\cdot ds \tag{879}</mrow>
+                <mrow>\amp \quad - \iint u[D_x(\lambda\cdot D_xv) + D_y(\lambda\cdot D_yv)]\,dA</mrow>
+            </md>
+        </p>
+
+        <!-- page 107 (PDF 111) -->
+        <p>
+            If <m>\xi</m> and <m>\eta</m> are two analytic functions which define a set of orthogonal
+            curvilinear coördinates, and if <m>(\xi, n)</m> and <m>(\eta, n)</m> represent the angles
+            between <m>n</m> and the directions in which <m>\xi</m> and <m>\eta</m>, respectively,
+            increase most rapidly.
+        </p>
+
+        <!-- Original: formula 880 -->
+        <p>
+            <md xml:id="ch8-eq-880">\iint h_\xi\cdot h_\eta\cdot D_\eta\left(\frac{u}{h_\xi}\right)dA = \int u\cdot\cos(\eta, n)\,ds. \tag{880}</md>
+        </p>
+
+        <!-- Original: formula 881 -->
+        <p>
+            <md xml:id="ch8-eq-881">\iint h_\xi\cdot h_\eta\cdot D_\xi\left(\frac{u}{h_\eta}\right)dA = \int u\cdot\cos(\xi, n)\,ds. \tag{881}</md>
+        </p>
+
+        <!-- Original: formula 882 (a numbered paragraph) -->
+        <p xml:id="ch8-eq-882">
+            882. If <m>r</m> is the distance from a fixed point, <m>Q</m>, in the coördinate plane,
+            <md>\int\frac{\cos(r, n)\,ds}{r} = 0,\ \pi,\ \text{or}\ 2\pi, \text{ according as } Q \text{ is without,}</md>
+            on, or within <m>s</m>.
+        </p>
+
+        <!-- A short rule is printed here. -->
+        <p>
+            If <m>S</m> is an analytic closed surface, <m>n</m> its normal drawn from within outwards,
+            and <m>d\tau</m> the element of volume shut in by <m>S</m>, the usual integral transformation
+            formulas may be written<mdash/>
+        </p>
+
+        <!-- Original: formula 883 -->
+        <p>
+            <md xml:id="ch8-eq-883">\iint u\cos(x, n)\,dS = \iiint D_xu\cdot d\tau. \tag{883}</md>
+        </p>
+
+        <!-- Original: formula 884 -->
+        <!-- As printed: the last angle reads (z, u); (z, n) is meant. -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-884">\iint[u\cos(x, n) + v\cos(y, n) + w\cos(z, u)]\,dS \amp \tag{884}</mrow>
+                <mrow>\amp = \iiint(D_xu + D_yv + D_zw)\,d\tau.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 885 -->
+        <p>
+            <md xml:id="ch8-eq-885">\iint D_nu\cdot ds = \iiint(D_x^2u + D_y^2u + D_z^2u)\,d\tau. \tag{885}</md>
+        </p>
+
+        <!-- Original: formula 886 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-886">\amp \iiint(D_xu\cdot D_xv + D_yu\cdot D_yv + D_zu\cdot D_zv)\,d\tau \tag{886}</mrow>
+                <mrow>\amp = \iint u\cdot D_nv\cdot dS - \iiint u(D_x^2v + D_y^2v + D_z^2v)\,d\tau</mrow>
+                <mrow>\amp = \iint v\cdot D_nu\cdot dS - \iiint v(D_x^2u + D_y^2u + D_z^2u)\,d\tau.</mrow>
+            </md>
+        </p>
+
+        <!-- page 108 (PDF 112) -->
+        <!-- Original: formula 887 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-887">\iiint\lambda(D_xu\cdot D_xv + D_yu\cdot D_yv + D_zu\cdot D_zv)\,d\tau \amp \tag{887}</mrow>
+                <mrow>\amp = \iint\lambda\cdot v\cdot D_nu\cdot dS</mrow>
+                <mrow>\amp \quad - \iiint v[D_x(\lambda D_xu) + D_y(\lambda D_yu) + D_z(\lambda D_zu)]\,d\tau.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> are three analytic functions which define a system
+            of orthogonal curvilinear coördinates,
+        </p>
+
+        <!-- Original: formula 888 -->
+        <p>
+            <md xml:id="ch8-eq-888">\iiint h_\xi\cdot h_\eta\cdot h_\zeta\cdot D_\xi\left(\frac{u}{h_\eta\cdot h_\zeta}\right)d\tau = \iint u\cdot\cos(\xi, n)\,dS. \tag{888}</md>
+        </p>
+
+        <!-- Original: formula 889 -->
+        <p>
+            <md xml:id="ch8-eq-889">\iiint h_\xi\cdot h_\eta\cdot h_\zeta\cdot D_\eta\left(\frac{u}{h_\xi\cdot h_\zeta}\right)d\tau = \iint u\cdot\cos(\eta, n)\,dS. \tag{889}</md>
+        </p>
+
+        <!-- Original: formula 890 -->
+        <p>
+            <md xml:id="ch8-eq-890">\iiint h_\xi\cdot h_\eta\cdot h_\zeta\cdot D_\zeta\left(\frac{u}{h_\xi\cdot h_\eta}\right)d\tau = \iint u\cdot\cos(\zeta, n)\,dS. \tag{890}</md>
+        </p>
+
+        <!-- Original: formula 891 (a numbered paragraph) -->
+        <p xml:id="ch8-eq-891">
+            891. If <m>r</m> is the distance from a fixed point, <m>Q</m>,
+            <md>\int\frac{\cos(r, n)}{r^2}\,dS = 0,\ 2\pi,\ \text{or}\ 4\pi \text{ according as } Q \text{ is without,}</md>
+            on, or within <m>S</m>.
+        </p>
+
+        <!-- A short rule is printed here. -->
+        <!-- Original: Stokes's Theorem (run-in head, unnumbered) -->
+        <theorem xml:id="ch8-thm-stokes">
+            <title>Stokes's Theorem</title>
+            <statement>
+                <p>
+                    The line integral, taken around a closed curve, of the tangential component of a
+                    vector point function, is equal to the surface integral, taken over a surface bounded
+                    by the curve, of the normal component of the curl of the vector, the direction of
+                    integration around the curve forming a right-handed screw rotation about the normals.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            If <m>X</m>, <m>Y</m>, <m>Z</m> are the components of the vector,
+        </p>
+
+        <!-- Original: formula 892 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-892">\int(X\,dx + Y\,dy + Z\,dz) \amp = \iint[(D_yZ - D_zY)\cos(x, n) \tag{892}</mrow>
+                <mrow>\amp \qquad + (D_zX - D_xZ)\cos(y, n)</mrow>
+                <mrow>\amp \qquad + (D_xY - D_yX)\cos(z, n)]\,dS.</mrow>
+            </md>
+        </p>
+
+        <!-- page 109 (PDF 113) -->
+        <p>
+            Equations <xref ref="ch8-eq-893" text="custom">893</xref> to <xref ref="ch8-eq-897" text="custom">897</xref>
+            give Poisson's Equation in orthogonal Cartesian, in cylindrical, in spherical,
+            and in orthogonal curvilinear coördinates.
+        </p>
+
+        <!-- Original: formula 893 -->
+        <p>
+            <md xml:id="ch8-eq-893">\nabla^2V \equiv D_x^2V + D_y^2V + D_z^2V = -4\pi\rho. \tag{893}</md>
+        </p>
+
+        <!-- Original: formula 894 -->
+        <p>
+            <md xml:id="ch8-eq-894">\frac{1}{r}\cdot D_r(r\cdot D_rV) + \frac{1}{r^2}\cdot D_\theta^2V + D_z^2V = -4\pi\rho. \tag{894}</md>
+        </p>
+
+        <!-- Original: formula 895 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-895">\sin\theta\cdot D_r(r^2\cdot D_rV) + \frac{D_\phi^2V}{\sin\theta} \amp \tag{895}</mrow>
+                <mrow>\amp + D_\theta(\sin\theta\cdot D_\theta V) = -4\pi\rho r^2\sin\theta.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 896 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-896">h_\xi^2\cdot D_\xi^2V + h_\eta^2\cdot D_\eta^2V + h_\zeta^2\cdot D_\zeta^2V \amp \tag{896}</mrow>
+                <mrow>\amp + D_\xi V\cdot\nabla^2\xi + D_\eta V\cdot\nabla^2\eta + D_\zeta V\cdot\nabla^2\zeta = -4\pi\rho.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 397 (as printed; it is the 897 that the text above names, between 896 and 898).
+             The first digit is a clean 3 at 600 dpi (zoom p113d). No final period on the page. -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-897">h_\xi\cdot h_\eta\cdot h_\zeta\biggl\{D_\xi\left(\frac{h_\xi}{h_\eta h_\zeta}\cdot D_\xi V\right) + D_\eta\left(\frac{h_\eta}{h_\xi h_\zeta}\cdot D_\eta V\right) \amp \tag{397}</mrow>
+                <mrow>\amp + D_\zeta\left(\frac{h_\zeta}{h_\xi h_\eta}\cdot D_\zeta V\right)\biggr\} = -4\pi\rho</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: H. Certain Constants -->
+    <section xml:id="ch8-section-h">
+        <title>Certain Constants</title>
+
+        <p>
+            <md>
+                <mrow>\pi \amp = 3.14159\ 26535\ 89793</mrow>
+                <mrow>\log_{10}\pi \amp = 0.49714\ 98726\ 94134</mrow>
+                <mrow>\frac{1}{\pi} \amp = 0.31830\ 98861\ 83791</mrow>
+                <mrow>\pi^2 \amp = 9.86960\ 44010\ 89359</mrow>
+                <mrow>\sqrt{\pi} \amp = 1.77245\ 38509\ 05516</mrow>
+                <mrow>\log_{10}2 \amp = 0.30102\ 99956\ 63981</mrow>
+                <mrow>e \amp = 2.71828\ 18284\ 59045</mrow>
+                <mrow>\log_{10}e \amp = 0.43429\ 44819\ 03252</mrow>
+                <mrow>\log_e 10 \amp = 2.30258\ 50929\ 94046</mrow>
+                <mrow>\log_e 2 \amp = 0.69314\ 71805\ 59945</mrow>
+                <mrow>\log_{10}\log_{10}e \amp = 9.63778\ 43113\ 00537</mrow>
+                <mrow>\log_e\pi \amp = 1.14472\ 98858\ 49400</mrow>            </md>
+        </p>
+
+    </section>
+
+    <!-- page 110 (PDF 114) -->
+    <!-- Original: I. General Formulas of Integration -->
+    <section xml:id="ch8-section-i">
+        <title>General Formulas of Integration</title>
+
+        <p>
+            <m>F</m> and <m>f</m> represent functions of <m>x</m>, and <m>F'</m>, <m>f'</m>, <m>F''</m>, <m>f''</m>,
+            their first and second derivatives with respect to <m>x</m>.
+        </p>
+
+        <!-- Original: formula 898 -->
+        <p>
+            <md xml:id="ch8-eq-898">\int F'\cdot f\cdot dx = F\cdot f - \int F\cdot f'\cdot dx. \tag{898}</md>
+        </p>
+
+        <!-- Original: formula 899 -->
+        <p>
+            <md xml:id="ch8-eq-899">\int(F)^n\cdot F'\cdot dx = (F)^{n + 1}/(n + 1). \tag{899}</md>
+        </p>
+
+        <!-- Original: formula 900 -->
+        <!-- The closing parenthesis after the final 1 is broken in the print. -->
+        <p>
+            <md xml:id="ch8-eq-900">\int(aF + b)^n\cdot F'\cdot dx = (aF + b)^{n + 1}/a(n + 1). \tag{900}</md>
+        </p>
+
+        <!-- Original: formula 901 -->
+        <p>
+            <md xml:id="ch8-eq-901">\int(F + f)^n\cdot dx = \int F(F + f)^{n - 1}dx + \int f(F + f)^{n - 1}dx. \tag{901}</md>
+        </p>
+
+        <!-- Original: formula 902 -->
+        <p>
+            <md xml:id="ch8-eq-902">\int F'/(F)^n\cdot dx = -1/(n - 1)(F)^{n - 1},\quad \int F'/F\cdot dx = \log F. \tag{902}</md>
+        </p>
+
+        <!-- Original: formula 903 -->
+        <p>
+            <md xml:id="ch8-eq-903">\int(F'\cdot f - F\cdot f')/(f)^2\cdot dx = F/f. \tag{903}</md>
+        </p>
+
+        <!-- Original: formula 904 -->
+        <p>
+            <md xml:id="ch8-eq-904">\int(F'\cdot f - F\cdot f')/Ff\cdot dx = \log(F/f). \tag{904}</md>
+        </p>
+
+        <!-- Original: formula 905 -->
+        <p>
+            <md xml:id="ch8-eq-905">\int\frac{dx}{F\cdot(x^2 - a^2)} = \frac{1}{2a}\int\frac{dx}{F\cdot(x - a)} - \frac{1}{2a}\int\frac{dx}{F\cdot(x + a)}. \tag{905}</md>
+        </p>
+
+        <!-- Original: formula 906 -->
+        <p>
+            <md xml:id="ch8-eq-906">\int\frac{dx}{F(F \pm f)} = \pm\int\frac{dx}{F\cdot f} \mp \int\frac{dx}{f(F \pm f)}. \tag{906}</md>
+        </p>
+
+        <!-- Original: formula 907 -->
+        <p>
+            <md xml:id="ch8-eq-907">\int\frac{F'\cdot dx}{\sqrt{aF + b}} = \left(2\sqrt{aF + b}\right)/a. \tag{907}</md>
+        </p>
+
+        <!-- Original: formula 908 -->
+        <p>
+            <md xml:id="ch8-eq-908">\int\frac{F'\cdot dx}{\sqrt{F^2 + a}} = \log\left(F + \sqrt{F^2 + a}\right). \tag{908}</md>
+        </p>
+
+        <!-- Original: formula 909 -->
+        <p>
+            <md xml:id="ch8-eq-909">\int\frac{F\cdot dx}{(F + a)(F + b)} = \frac{a}{a - b}\int\frac{dx}{F + a} - \frac{b}{a - b}\int\frac{dx}{F + b}. \tag{909}</md>
+        </p>
+
+        <!-- Original: formula 910 -->
+        <p>
+            <md xml:id="ch8-eq-910">\int\frac{F\cdot dx}{(F + f)^n} = \int\frac{dx}{(F + f)^{n - 1}} - \int\frac{f\,dx}{(F + f)^n}. \tag{910}</md>
+        </p>
+
+        <!-- Original: formula 911 -->
+        <p>
+            <md xml:id="ch8-eq-911">\int\frac{F'\cdot dx}{p^2 + q^2F^2} = \frac{1}{pq}\cdot\tan^{-1}\frac{qF}{p},\quad \int\frac{F'\cdot dx}{q^2F^2 - p^2} = \frac{1}{2pq}\log\frac{qF - p}{qF + p}. \tag{911}</md>
+        </p>
+
+        <!-- page 111 (PDF 115) -->
+        <!-- Original: formula 912 -->
+        <p>
+            <md xml:id="ch8-eq-912">\int\frac{F^{2n}\cdot dx}{1 - F^{2n}} = -x + \int\frac{dx}{1 - F^{2n}}. \tag{912}</md>
+        </p>
+
+        <!-- Original: formula 913 -->
+        <p>
+            <md xml:id="ch8-eq-913">\int\frac{F'\cdot dx}{F^2 + a^2} = \frac{1}{a}\tan^{-1}\left(\frac{F}{a}\right). \tag{913}</md>
+        </p>
+
+        <!-- Original: formula 914 -->
+        <p>
+            <md xml:id="ch8-eq-914">\int\frac{F'\cdot dx}{a^2F^2 - b^2} = \frac{1}{2ab}\log\frac{aF - b}{aF + b}. \tag{914}</md>
+        </p>
+
+        <!-- Original: formula 915 -->
+        <p>
+            <md xml:id="ch8-eq-915">\int\frac{F^{2n}\cdot dx}{F^{2n} - b^2} = \int\frac{F^n\cdot dx}{2(F^n - b)} + \int\frac{F^n\cdot dx}{2(F^n + b)}. \tag{915}</md>
+        </p>
+
+        <!-- Original: formula 916 -->
+        <p>
+            <md xml:id="ch8-eq-916">\int\frac{F'\cdot dx}{\sqrt{b^2 - F^2}} = \sin^{-1}\left(\frac{F}{b}\right). \tag{916}</md>
+        </p>
+
+        <!-- Original: formula 917 -->
+        <p>
+            <md xml:id="ch8-eq-917">\int\frac{F'\cdot dx}{aF^2 + bF} = \frac{1}{b}\log\frac{F}{aF + b}. \tag{917}</md>
+        </p>
+
+        <!-- Original: formula 918 -->
+        <p>
+            <md xml:id="ch8-eq-918">\int\frac{F'\cdot dx}{aF^2 - bF} = \frac{1}{b}\log\frac{aF - b}{F}. \tag{918}</md>
+        </p>
+
+        <!-- Original: formula 919 -->
+        <!-- As printed: the numerator is F' alone, with no dx (zoom p115b). -->
+        <p>
+            <md xml:id="ch8-eq-919">\int\frac{F'}{F\sqrt{F^2 - b^2}} = \frac{1}{b}\sec^{-1}\left(\frac{F}{b}\right). \tag{919}</md>
+        </p>
+
+        <!-- Original: formula 920 -->
+        <p>
+            <md xml:id="ch8-eq-920">\int\frac{(F'\cdot f - F\cdot f')\,dx}{F^2 + f^2} = \tan^{-1}\left(\frac{F}{f}\right). \tag{920}</md>
+        </p>
+
+        <!-- Original: formula 921 -->
+        <p>
+            <md xml:id="ch8-eq-921">\int\frac{(F'\cdot f - F\cdot f')\,dx}{F^2 - f^2} = \frac{1}{2}\log\left(\frac{F - f}{F + f}\right). \tag{921}</md>
+        </p>
+    </section>
+
+    <!-- Original: J. Integrals Useful in the Theory of Alternating Currents -->
+    <section xml:id="ch8-section-j">
+        <title>Integrals Useful in the Theory of Alternating Currents</title>
+
+        <!-- Original: formula 922 -->
+        <p>
+            <md xml:id="ch8-eq-922">\int\sin(\omega t + \phi)\,dt = -\frac{1}{\omega}\cdot\cos(\omega t + \phi). \tag{922}</md>
+        </p>
+
+        <!-- Original: formula 923 -->
+        <!-- The omega of the denominator is broken in the print. -->
+        <p>
+            <md xml:id="ch8-eq-923">\int\cos(\omega t + \phi)\,dt = \frac{1}{\omega}\cdot\sin(\omega t + \phi). \tag{923}</md>
+        </p>
+
+        <!-- Original: formula 924 -->
+        <p>
+            <md xml:id="ch8-eq-924">\int\sin^2(\omega t + \phi)\,dt = \frac{1}{2}t - \frac{1}{4\omega}\sin 2(\omega t + \phi). \tag{924}</md>
+        </p>
+
+        <!-- page 112 (PDF 116) -->
+        <!-- Original: formula 925 -->
+        <p>
+            <md xml:id="ch8-eq-925">\int\sin(\omega t + \phi)\cdot\cos(\omega t + \phi)\,dt = \frac{1}{2\omega}\cdot\sin^2(\omega t + \phi). \tag{925}</md>
+        </p>
+
+        <!-- Original: formula 926 -->
+        <p>
+            <md xml:id="ch8-eq-926">\int\cos^2(\omega t + \phi)\,dt = \frac{1}{2}t + \frac{1}{4\omega}\sin 2(\omega t + \phi). \tag{926}</md>
+        </p>
+
+        <!-- Original: formula 927 -->
+        <!-- No final period on the page. -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-927">\int\sin(\omega t + \lambda)\cdot\sin(\omega t + \mu)\,dt \amp = \frac{\cos(\mu - \lambda)}{2\omega}(\omega t) \tag{927}</mrow>
+                <mrow>\amp \qquad - \frac{\sin(\omega t + \lambda)\cdot\cos(\omega t + \mu)}{2\omega}</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 928 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-928">\int\sin(\omega t + \lambda)\cdot\cos(\omega t + \mu)\,dt \amp = \frac{\sin(\omega t + \lambda)\cdot\sin(\omega t + \mu)}{2\omega} \tag{928}</mrow>
+                <mrow>\amp \qquad - \frac{\sin(\mu - \lambda)}{2\omega}(\omega t).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 929 -->
+        <!-- As printed: the second numerator ends "cos(\omega t + \lambda)" (zoom p116b). No final period. -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-929">\int\cos(\omega t + \lambda)\cdot\cos(\omega t + \mu)\,dt \amp = \frac{\cos(\mu - \lambda)}{2\omega}(\omega t) \tag{929}</mrow>
+                <mrow>\amp \qquad + \frac{\sin(\omega t + \lambda)\cdot\cos(\omega t + \lambda)}{2\omega}</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 930 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-930">\int\sin(mt + \lambda)\cdot\sin(nt + \mu)\,dt \amp = \frac{\sin[mt - nt + \lambda - \mu]}{2(m - n)} \tag{930}</mrow>
+                <mrow>\amp \qquad - \frac{\sin[mt + nt + \lambda + \mu]}{2(m + n)}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 931 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-931">\int\cos(mt + \lambda)\cdot\cos(nt + \mu)\,dt \amp = \frac{\sin[mt + nt + \lambda + \mu]}{2(m + n)} \tag{931}</mrow>
+                <mrow>\amp \qquad + \frac{\sin[mt - nt + \lambda - \mu]}{2(m - n)}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 932 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-932">\int\sin(mt + \lambda)\cdot\cos(nt + \mu)\,dt \amp = -\frac{\cos[mt + nt + \lambda + \mu]}{2(m + n)} \tag{932}</mrow>
+                <mrow>\amp \qquad - \frac{\cos[mt - nt + \lambda - \mu]}{2(m - n)}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 113 (PDF 117) -->
+        <!-- Original: formula 933, with the bracketed identities set below it -->
+        <!-- The angle in the bracketed identities is printed with the partial-derivative glyph
+             (conventions: transcribe as \partial; formula 934 uses \delta). -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-933">\int\cos(\omega t + \lambda + mx)\cdot\cos(\omega t + \lambda - mx)\,dx \amp \tag{933}</mrow>
+                <mrow>\amp = \cos^2(\omega t + \lambda)\left[\frac{mx + \sin mx\cdot\cos mx}{2m}\right]</mrow>
+                <mrow>\amp \quad - \sin^2(\omega t + \lambda)\left[\frac{mx - \sin mx\cdot\cos mx}{2m}\right].</mrow>
+                <mrow>\left\{\begin{array}{l} m\cdot\sin(\omega t + \phi) + n\cdot\cos(\omega t + \phi) = \sqrt{m^2 + n^2}\cdot\sin(\omega t + \phi + \partial) \\ \text{where } \tan\partial = n/m. \\ m\cdot\sin(\omega t + \phi) - n\cdot\cos(\omega t + \phi) = \sqrt{m^2 + n^2}\cdot\sin(\omega t + \phi - \partial). \end{array}\right\}</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 934 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-934">\int e^{(-b \pm ci)t}dt \amp = \frac{-b \mp ci}{b^2 + c^2}e^{(-b \pm ci)t} \tag{934}</mrow>
+                <mrow>\amp = \frac{e^{-bt}}{b^2 + c^2}[(c\cdot\sin ct - b\cdot\cos ct) \mp i(b\cdot\sin ct + c\cdot\cos ct)]</mrow>
+                <mrow>\amp = \frac{e^{-bt}}{\sqrt{b^2 + c^2}}[\sin(ct - \delta) \mp i\cdot\cos(ct - \delta)],</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \text{where } \tan\delta = b/c.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 935 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-935">\int e^{\alpha t}\cdot\cos(\omega t + \phi)\,dt \amp \tag{935}</mrow>
+                <mrow>\amp = \frac{e^{\alpha t}}{\alpha^2 + \omega^2}[\omega\sin(\omega t + \phi) + \alpha\cdot\cos(\omega t + \phi)]</mrow>
+                <mrow>\amp = \frac{e^{\alpha t}}{\sqrt{\alpha^2 + \omega^2}}\cos[\omega t + \phi - \tan^{-1}(\omega/\alpha)].</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 936 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-936">\int e^{\alpha t}\cdot\sin(\omega t + \phi)\,dt \amp \tag{936}</mrow>
+                <mrow>\amp = \frac{e^{\alpha t}}{\alpha^2 + \omega^2}[\alpha\cdot\sin(\omega t + \phi) - \omega\cdot\cos(\omega t + \phi)]</mrow>
+                <mrow>\amp = \frac{e^{\alpha t}}{\sqrt{\alpha^2 + \omega^2}}\sin[\omega t + \phi - \tan^{-1}(\omega/\alpha)].</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 937 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-937">\int[e^{\alpha t}\cdot\sin(\omega t + \phi)]^2dt \amp \tag{937}</mrow>
+                <mrow>\amp = \frac{e^{2\alpha t}}{4}\left[\frac{1}{\alpha} - \frac{\omega\cdot\sin 2(\omega t + \phi) + \alpha\cdot\cos 2(\omega t + \phi)}{\alpha^2 + \omega^2}\right]</mrow>
+                <mrow>\amp = \frac{e^{2\alpha t}}{4}\left[\frac{1}{\alpha} - \frac{\cos[2\omega t + 2\phi - \tan^{-1}(\omega/\alpha)]}{\sqrt{\alpha^2 + \omega^2}}\right].</mrow>
+            </md>
+        </p>
+
+        <!-- page 114 (PDF 118) -->
+        <!-- Original: formula 938 -->
+        <p>
+            <md>
+                <mrow xml:id="ch8-eq-938">\int[e^{\alpha t}\cdot\cos(\omega t + \phi)]^2dt \amp \tag{938}</mrow>
+                <mrow>\amp = \frac{e^{2\alpha t}}{4}\left[\frac{1}{\alpha} + \frac{\omega\cdot\sin 2(\omega t + \phi) + \alpha\cdot\cos 2(\omega t + \phi)}{\alpha^2 + \omega^2}\right]</mrow>
+                <mrow>\amp = \frac{e^{2\alpha t}}{4}\left[\frac{1}{\alpha} + \frac{\cos[2\omega t + 2\phi - \tan^{-1}(\omega/\alpha)]}{\sqrt{\alpha^2 + \omega^2}}\right].</mrow>
+            </md>
+        </p>
+
+        <!-- A short rule is printed here. -->
+        <p>
+            In the case of a direct trigonometric function of <m>(\omega t + \phi)</m>,
+            <m>T = 2\pi/\omega</m> is called the <em>period</em> or the <em>cycle</em>.
+            The mean value for any whole number of periods, reckoned from any epoch,
+            of <m>\sin(\omega t + \phi)</m>, <m>\cos(\omega t + \phi)</m>, or
+            <m>\sin(\omega t + \phi)\cdot\cos(\omega t + \phi)</m>, is zero,
+            whereas the mean value for any whole number of half periods, reckoned from any epoch,
+            of either <m>\sin^2(\omega t + \phi)</m> or <m>\cos^2(\omega t + \phi)</m> is one half.
+            The mean value of <m>\sin(\omega t)</m> from <m>t = 0</m> to <m>t = \frac{1}{2}T</m>,
+            or of <m>\cos(\omega t)</m> from <m>-\frac{1}{4}T</m> to <m>+\frac{1}{4}T</m>, is <m>2/\pi</m> or 0.6366.
+        </p>
+
+        <p>
+            The mean value, for any number of whole periods, of either
+            <m>\sin(\omega t + \lambda)\cdot\sin(\omega t + \mu)</m> or
+            <m>\cos(\omega t + \lambda)\cdot\cos(\omega t + \mu)</m> is <m>\frac{1}{2}\cdot\cos(\lambda - \mu)</m>,
+            while the mean value of <m>\sin(\omega t + \lambda)\cdot\cos(\omega t + \mu)</m>
+            is <m>\frac{1}{2}\sin(\lambda - \mu)</m>.
+        </p>
+    </section>
 </chapter>

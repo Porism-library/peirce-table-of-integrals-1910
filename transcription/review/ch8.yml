@@ -1,0 +1,18 @@
+entry: ch8
+decisions:
+  - pdf_page: 100
+    where: "E. Series and Products, formula 815, lines 'where b_m = ...' and 'a_m = ...'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["a", "\\alpha"]
+    note: "The integration variable in f(·), mπ·/c and d· is the heavy, round, upright α, the same as the α in 'a = b sin α' (formula 299, PDF 45). The coefficient letters a_1, a_2 and a_m are the thin, slanted italic a. It is now set as \\alpha in both lines."
+  - pdf_page: 111
+    where: "G. Miscellaneous Formulas, formula 884, first line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The page prints 'w cos (z, u)', a misprint for (z, n). The transcription had silently corrected it. It is restored as printed, with an XML comment saying so."
+summary: "Both findings were confirmed on the scan. The integration variable of 815 is α, not a. The misprint (z, u) in 884 is now kept as printed, with a comment."
