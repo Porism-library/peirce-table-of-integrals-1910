@@ -12,6 +12,8 @@
             \newcommand{\versin}{\operatorname{versin}}
             \newcommand{\coversin}{\operatorname{coversin}}
             \newcommand{\ctnh}{\operatorname{ctnh}}
+            \newcommand{\sech}{\operatorname{sech}}
+            \newcommand{\csch}{\operatorname{csch}}
         </macros>
     </docinfo>
 

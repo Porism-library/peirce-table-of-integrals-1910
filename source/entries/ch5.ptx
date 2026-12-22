@@ -1,8 +1,1607 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: V. Transcendental functions -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 35 (PDF 39) -->
     <title>Transcendental functions</title>
+
+    <!-- Original: formula 236 -->
     <p>
-        Not yet transcribed (printed pages 35-61).
+        <md xml:id="ch5-eq-236">\int \sin x\cdot f(\cos x)\, dx = -\int f(\cos x)\, d\cos x. \tag{236}</md>
     </p>
+
+    <!-- Original: formula 237 -->
+    <p>
+        <md xml:id="ch5-eq-237">\int \cos x\cdot f(\sin x)\, dx = \int f(\sin x)\, d\sin x. \tag{237}</md>
+    </p>
+
+    <!-- Original: formula 238 -->
+    <p>
+        <md xml:id="ch5-eq-238">\int \sin x\cdot f(\sin x, \cos x)\, dx = -\int f(\sqrt{1 - z^2}, z)\, dz, \tag{238}</md>
+        where <m>z = \cos x</m>.
+    </p>
+
+    <!-- Original: formula 239 -->
+    <p>
+        <md xml:id="ch5-eq-239">\int \frac{dx}{a + b\cos x} = \frac{1}{c(b - a)}\left\{\int \frac{dz}{z + c} - \int \frac{dz}{z - c}\right\}, \tag{239}</md>
+        where <m>z = \tan \tfrac{1}{2}x</m>, and <m>c^2 = (b + a)/(b - a)</m>.
+        [See 651.]<!-- XREF: formula 651, chapter VIII (ch8) -->
+    </p>
+
+    <!-- Original: formula 240 -->
+    <p>
+        <md xml:id="ch5-eq-240">\int \frac{dx}{a \pm b\sin x} = \int \frac{2\, dz}{a \pm 2bz + az^2}, \text{ where } z = \tan \tfrac{1}{2}x. \tag{240}</md>
+    </p>
+
+    <!-- Original: formula 241 -->
+    <p>
+        <md xml:id="ch5-eq-241">\int f(\sin x)\, dx = -\int f\left(\cos\left(\frac{\pi}{2} - x\right)\right) d\left(\frac{\pi}{2} - x\right). \tag{241}</md>
+    </p>
+
+    <!-- Original: formula 242 -->
+    <p>
+        <md xml:id="ch5-eq-242">\int f(\tan x)\, dx = -\int f\ctn\left(\frac{\pi}{2} - x\right) d\left(\frac{\pi}{2} - x\right). \tag{242}</md>
+    </p>
+
+    <!-- Original: formula 243 -->
+    <p>
+        <md xml:id="ch5-eq-243">\int f(\sec x)\, dx = -\int f\csc\left(\frac{\pi}{2} - x\right) d\left(\frac{\pi}{2} - x\right). \tag{243}</md>
+    </p>
+
+    <!-- Original: formula 244 -->
+    <p>
+        <md xml:id="ch5-eq-244">\int \frac{\sin x\cdot f(\sin^2 x)\, dx}{\sqrt{1 - k^2\sin^2 x}} = \int \frac{f(z)\, dz}{2\sqrt{(1 - z)(1 - k^2z)}}, \tag{244}</md>
+        where <m>z = \sin^2 x</m>.
+    </p>
+
+    <!-- Original: formula 245 -->
+    <p>
+        <md xml:id="ch5-eq-245">\int \frac{\cos x\cdot f(\cos^2 x)\, dx}{\sqrt{1 - k^2\sin^2 x}} = \int \frac{f(1 - z)\, dz}{2\sqrt{z(1 - k^2z)}}, \text{ where } z = \sin^2 x. \tag{245}</md>
+    </p>
+
+    <!-- page 36 (PDF 40) -->
+    <!-- Original: formula 246 -->
+    <p>
+        <md xml:id="ch5-eq-246">\int \frac{\tan x\cdot f(\tan^2 x)\, dx}{\sqrt{1 - k^2\sin^2 x}} = \int f\left(\frac{z}{1 - z}\right)\frac{dz}{2(1 - z)\sqrt{1 - k^2z}}, \tag{246}</md>
+        where <m>z = \sin^2 x</m>.
+    </p>
+
+    <!-- Original: formula 247 -->
+    <p>
+        <md xml:id="ch5-eq-247">\int f(ax + b)\, dx = \frac{1}{a}\int f(ax + b)\, d(ax + b). \tag{247}</md>
+    </p>
+
+    <!-- Original: formula 248 -->
+    <p>
+        <md xml:id="ch5-eq-248">\int \sec^{n+2} x\cdot f(\tan x)\, dx = \int (1 + z^2)^{\frac{n}{2}}f(z)\, dz;\ z = \tan x. \tag{248}</md>
+    </p>
+
+    <!-- Original: formula 249 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-249">\int f(\sin x, \cos x)\, dx \amp \tag{249}</mrow>
+            <mrow>\amp = -\int f\left(\cos\left(\frac{\pi}{2} - x\right), \sin\left(\frac{\pi}{2} - x\right)\right) d\left(\frac{\pi}{2} - x\right).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 250 -->
+    <!-- As printed: ", dx," follows the last fraction (zoom p40b). -->
+    <p>
+        <md xml:id="ch5-eq-250">\int f(x)\cdot\sin^{-1} x\cdot dx = \sin^{-1} x\cdot\phi(x) - \int \frac{\phi(x)\, dx}{\sqrt{1 - x^2}},\ dx, \tag{250}</md>
+        where <m>\phi(x) = \int f(x)\, dx</m>.
+    </p>
+
+    <!-- Original: formula 251 -->
+    <p>
+        <md xml:id="ch5-eq-251">\int f(x)\cdot\cos^{-1} x\, dx = \cos^{-1} x\cdot\phi(x) + \int \frac{\phi(x)\, dx}{\sqrt{1 - x^2}}. \tag{251}</md>
+    </p>
+
+    <!-- Original: formula 252 -->
+    <p>
+        <md xml:id="ch5-eq-252">\int f(x)\cdot\tan^{-1} x\, dx = \tan^{-1} x\cdot\phi(x) - \int \frac{\phi(x)\, dx}{1 + x^2}. \tag{252}</md>
+    </p>
+
+    <!-- Original: formula 253 -->
+    <p>
+        <md xml:id="ch5-eq-253">\int f(x)\cdot\ctn^{-1} x\, dx = \ctn^{-1} x\cdot\phi(x) + \int \frac{\phi(x)\, dx}{1 + x^2}. \tag{253}</md>
+    </p>
+
+    <!-- Original: formula 254 -->
+    <p>
+        <md xml:id="ch5-eq-254">\int f(x, \cos x)\, dx = -\int f\left(\frac{\pi}{2} - z, \sin z\right) dz, \tag{254}</md>
+        where <m>z = \frac{\pi}{2} - x</m>.
+    </p>
+
+    <!-- Original: formula 255 -->
+    <p>
+        <md xml:id="ch5-eq-255">\int \frac{\sin x\cdot f(\cos x)\, dx}{a + b\cos x} = -\frac{1}{b}\int f\left(\frac{z - a}{b}\right)\frac{dz}{z}, \tag{255}</md>
+        where <m>z = a + b\cos x</m>.
+    </p>
+
+    <!-- page 37 (PDF 41) -->
+    <!-- Original: formula 256 -->
+    <p>
+        <md xml:id="ch5-eq-256">\int f(x, \log x)\, dx = \int f(e^z, z)\, e^z\, dz, \text{ where } z = \log x. \tag{256}</md>
+    </p>
+
+    <!-- Original: formula 257 -->
+    <p>
+        <md xml:id="ch5-eq-257">\int \frac{f(\log x)\, dx}{x} = \int f(z)\, dz, \text{ where } z = \log x. \tag{257}</md>
+    </p>
+
+    <!-- Original: formula 258 -->
+    <p>
+        <md xml:id="ch5-eq-258">\int x^m f(\log x)\, dx = \int e^{(m+1)z}f(z)\, dz. \tag{258}</md>
+    </p>
+
+    <!-- Original: formula 259 -->
+    <!-- The differentials and the "where" clauses begin at the left margin on the page, under the lines that begin with "=". -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-259">\int f(\sin x, \cos x, \tan x, \ctn x, \sec x, \csc x)\, dx \amp \tag{259}</mrow>
+            <mrow>\amp = \int f\left(\frac{2z}{1 + z^2}, \frac{1 - z^2}{1 + z^2}, \frac{2z}{1 - z^2}, \frac{1 - z^2}{2z}, \frac{1 + z^2}{1 - z^2}, \frac{1 + z^2}{2z}\right)</mrow>
+            <mrow>\amp \frac{2\, dz}{1 + z^2}, \text{ where } z = \tan \frac{x}{2};</mrow>
+            <mrow>\amp = \int f\left(z, \sqrt{1 - z^2}, \frac{z}{\sqrt{1 - z^2}}, \frac{\sqrt{1 - z^2}}{z}, \frac{1}{\sqrt{1 - z^2}}, \frac{1}{z}\right)</mrow>
+            <mrow>\amp \frac{dz}{\sqrt{1 - z^2}}, \text{ where } z = \sin x;</mrow>
+            <mrow>\amp = \int f\left(\frac{z}{\sqrt{1 + z^2}}, \frac{1}{\sqrt{1 + z^2}}, z, \frac{1}{z}, \sqrt{1 + z^2}, \frac{\sqrt{1 + z^2}}{z}\right)</mrow>
+            <mrow>\amp \frac{dz}{1 + z^2}, \text{ where } z = \tan x;</mrow>
+            <mrow>\amp = \int f\left(\sqrt{z}, \sqrt{1 - z}, \sqrt{\frac{z}{1 - z}}, \sqrt{\frac{1 - z}{z}}, \frac{1}{\sqrt{1 - z}}, \frac{1}{\sqrt{z}}\right)</mrow>
+            <mrow>\amp \frac{dz}{2\sqrt{z(1 - z)}}, \text{ where } z = \sin^2 x;</mrow>
+            <mrow>\amp = \int f\left(\sqrt{\frac{z}{1 + z}}, \frac{1}{\sqrt{1 + z}}, \sqrt{z}, \frac{1}{\sqrt{z}}, \sqrt{1 + z}, \sqrt{\frac{1 + z}{z}}\right)</mrow>
+            <mrow>\amp \frac{dz}{2\sqrt{z(1 + z)}}, \text{ where } z = \tan^2 x.</mrow>
+        </md>
+    </p>
+
+    <!-- A short centred rule is printed here, after formula 259; PreTeXt has no element for it. -->
+
+    <!-- page 38 (PDF 42) -->
+    <!-- Original: formula 260 -->
+    <!-- "[See 247.]" is printed on the formula's line, at its right. -->
+    <p>
+        <md xml:id="ch5-eq-260">\int \sin x\, dx = -\cos x. \tag{260}</md>
+        [See <xref ref="ch5-eq-247" text="custom">247</xref>.]
+    </p>
+
+    <!-- Original: formula 261 -->
+    <p>
+        <md xml:id="ch5-eq-261">\int \sin^2 x\, dx = -\tfrac{1}{2}\cos x\sin x + \tfrac{1}{2}x = \tfrac{1}{2}x - \tfrac{1}{4}\sin 2x. \tag{261}</md>
+    </p>
+
+    <!-- Original: formula 262 -->
+    <p>
+        <md xml:id="ch5-eq-262">\int \sin^3 x\, dx = -\tfrac{1}{3}\cos x(\sin^2 x + 2). \tag{262}</md>
+    </p>
+
+    <!-- Original: formula 263 -->
+    <p>
+        <md xml:id="ch5-eq-263">\int \sin^n x\, dx = -\frac{\sin^{n-1} x\cos x}{n} + \frac{n - 1}{n}\int \sin^{n-2} x\, dx. \tag{263}</md>
+    </p>
+
+    <!-- Original: formula 264 -->
+    <!-- "[See 247.]" is printed on the formula's line, at its right. -->
+    <p>
+        <md xml:id="ch5-eq-264">\int \cos x\, dx = \sin x. \tag{264}</md>
+        [See <xref ref="ch5-eq-247" text="custom">247</xref>.]
+    </p>
+
+    <!-- Original: formula 265 -->
+    <p>
+        <md xml:id="ch5-eq-265">\int \cos^2 x\, dx = \tfrac{1}{2}\sin x\cos x + \tfrac{1}{2}x = \tfrac{1}{2}x + \tfrac{1}{4}\sin 2x. \tag{265}</md>
+    </p>
+
+    <!-- Original: formula 266 -->
+    <p>
+        <md xml:id="ch5-eq-266">\int \cos^3 x\, dx = \tfrac{1}{3}\sin x(\cos^2 x + 2). \tag{266}</md>
+    </p>
+
+    <!-- Original: formula 267 -->
+    <p>
+        <md xml:id="ch5-eq-267">\int \cos^n x\, dx = \frac{1}{n}\cos^{n-1} x\sin x + \frac{n - 1}{n}\int \cos^{n-2} x\, dx. \tag{267}</md>
+    </p>
+
+    <!-- Original: formula 268 -->
+    <p>
+        <md xml:id="ch5-eq-268">\int \sin x\cos x\, dx = \tfrac{1}{2}\sin^2 x. \tag{268}</md>
+    </p>
+
+    <!-- Original: formula 269 -->
+    <p>
+        <md xml:id="ch5-eq-269">\int \sin^2 x\cos^2 x\, dx = -\tfrac{1}{8}\left(\tfrac{1}{4}\sin 4x - x\right). \tag{269}</md>
+    </p>
+
+    <!-- Original: formula 270 -->
+    <p>
+        <md xml:id="ch5-eq-270">\int \sin x\cos^m x\, dx = -\frac{\cos^{m+1} x}{m + 1}. \tag{270}</md>
+    </p>
+
+    <!-- Original: formula 271 -->
+    <p>
+        <md xml:id="ch5-eq-271">\int \sin^m x\cos x\, dx = \frac{\sin^{m+1} x}{m + 1}. \tag{271}</md>
+    </p>
+
+    <!-- Original: formula 272 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-272">\int \cos^m x\sin^n x\, dx \amp = \frac{\cos^{m-1} x\sin^{n+1} x}{m + n} \tag{272}</mrow>
+            <mrow>\amp \quad + \frac{m - 1}{m + n}\int \cos^{m-2} x\sin^n x\, dx.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 273 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-273">\int \cos^m x\sin^n x\, dx \amp = -\frac{\sin^{n-1} x\cos^{m+1} x}{m + n} \tag{273}</mrow>
+            <mrow>\amp \quad + \frac{n - 1}{m + n}\int \cos^m x\sin^{n-2} x\, dx.</mrow>
+        </md>
+    </p>
+
+    <!-- page 39 (PDF 43) -->
+    <!-- Original: formula 274 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-274">\int \frac{\sin^n x\, dx}{\cos^m x} \amp = \frac{1}{n - m}\left(-\frac{\sin^{n-1} x}{\cos^{m-1} x} + (n - 1)\int \frac{\sin^{n-2} x\, dx}{\cos^m x}\right) \tag{274}</mrow>
+            <mrow>\amp = \frac{1}{m - 1}\left(\frac{\sin^{n+1} x}{\cos^{m-1} x} - (n - m + 2)\int \frac{\sin^n x\, dx}{\cos^{m-2} x}\right)</mrow>
+            <mrow>\amp = \frac{1}{m - 1}\left(\frac{\sin^{n-1} x}{\cos^{m-1} x} - (n - 1)\int \frac{\sin^{n-2} x\, dx}{\cos^{m-2} x}\right).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 275 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-275">\int \frac{\cos^m x\, dx}{\sin^n x} \amp = -\frac{\cos^{m+1} x}{(n - 1)\sin^{n-1} x} - \frac{m - n + 2}{n - 1}\int \frac{\cos^m x\, dx}{\sin^{n-2} x} \tag{275}</mrow>
+            <mrow>\amp = \frac{\cos^{m-1} x}{(m - n)\sin^{n-1} x} + \frac{m - 1}{m - n}\int \frac{\cos^{m-2} x\, dx}{\sin^n x}</mrow>
+            <mrow>\amp = -\frac{1}{n - 1}\cdot\frac{\cos^{m-1} x}{\sin^{n-1} x} - \frac{m - 1}{n - 1}\int \frac{\cos^{m-2} x\, dx}{\sin^{n-2} x}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 276 -->
+    <p>
+        <md xml:id="ch5-eq-276">\int \frac{\sin^m x\, dx}{\cos^n x} = -\int \frac{\cos^m\left(\frac{\pi}{2} - x\right) d\left(\frac{\pi}{2} - x\right)}{\sin^n\left(\frac{\pi}{2} - x\right)}. \tag{276}</md>
+    </p>
+
+    <!-- Original: formula 277 -->
+    <p>
+        <md xml:id="ch5-eq-277">\int \frac{dx}{\sin x\cos x} = \log\tan x. \tag{277}</md>
+    </p>
+
+    <!-- Original: formula 278 -->
+    <p>
+        <md xml:id="ch5-eq-278">\int \frac{dx}{\cos x\sin^2 x} = \log\tan\left(\frac{\pi}{4} + \frac{x}{2}\right) - \csc x. \tag{278}</md>
+    </p>
+
+    <!-- Original: formula 279 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-279">\int \frac{dx}{\sin^m x\cos^n x} \amp \tag{279}</mrow>
+            <mrow>\amp = \frac{1}{n - 1}\cdot\frac{1}{\sin^{m-1} x\cdot\cos^{n-1} x} + \frac{m + n - 2}{n - 1}\int \frac{dx}{\sin^m x\cdot\cos^{n-2} x}</mrow>
+            <mrow>\amp = -\frac{1}{m - 1}\cdot\frac{1}{\sin^{m-1} x\cdot\cos^{n-1} x} + \frac{m + n - 2}{m - 1}\int \frac{dx}{\sin^{m-2} x\cdot\cos^n x}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 280 -->
+    <p>
+        <md xml:id="ch5-eq-280">\int \frac{dx}{\sin^m x} = -\frac{1}{m - 1}\cdot\frac{\cos x}{\sin^{m-1} x} + \frac{m - 2}{m - 1}\int \frac{dx}{\sin^{m-2} x}. \tag{280}</md>
+    </p>
+
+    <!-- page 40 (PDF 44) -->
+    <!-- Original: formula 281 (the number is printed "281" with no period, zoom p44-281) -->
+    <p>
+        <md xml:id="ch5-eq-281">\int \frac{dx}{\cos^n x} = \frac{1}{n - 1}\cdot\frac{\sin x}{\cos^{n-1} x} + \frac{n - 2}{n - 1}\int \frac{dx}{\cos^{n-2} x}. \tag{281}</md>
+    </p>
+
+    <!-- Original: formula 282 -->
+    <p>
+        <md xml:id="ch5-eq-282">\int \tan x\, dx = -\log\cos x. \tag{282}</md>
+        [See <xref ref="ch5-eq-247" text="custom">247</xref>.]
+    </p>
+
+    <!-- Original: formula 283 -->
+    <p>
+        <md xml:id="ch5-eq-283">\int \tan^2 x\, dx = \tan x - x. \tag{283}</md>
+    </p>
+
+    <!-- Original: formula 284 -->
+    <p>
+        <md xml:id="ch5-eq-284">\int \tan^n x\, dx = \frac{\tan^{n-1} x}{n - 1} - \int \tan^{n-2} x\, dx. \tag{284}</md>
+    </p>
+
+    <!-- Original: formula 285 -->
+    <p>
+        <md xml:id="ch5-eq-285">\int \ctn x\, dx = \log\sin x. \tag{285}</md>
+        [See <xref ref="ch5-eq-247" text="custom">247</xref>.]
+    </p>
+
+    <!-- Original: formula 286 -->
+    <p>
+        <md xml:id="ch5-eq-286">\int \ctn^2 x\, dx = -\ctn x - x. \tag{286}</md>
+    </p>
+
+    <!-- Original: formula 287 -->
+    <p>
+        <md xml:id="ch5-eq-287">\int \ctn^n x\, dx = -\frac{\ctn^{n-1} x}{n - 1} - \int \ctn^{n-2} x\, dx. \tag{287}</md>
+    </p>
+
+    <!-- Original: formula 288 -->
+    <p>
+        <md xml:id="ch5-eq-288">\int \sec x\, dx = \log\tan\left(\frac{\pi}{4} + \frac{x}{2}\right) = \tfrac{1}{2}\log\frac{1 + \sin x}{1 - \sin x}. \tag{288}</md>
+    </p>
+
+    <!-- Original: formula 289 -->
+    <p>
+        <md xml:id="ch5-eq-289">\int \sec^2 x\, dx = \tan x. \tag{289}</md>
+    </p>
+
+    <!-- Original: formula 290 -->
+    <!-- UNREADABLE: PDF page 44, formula 290, the digit of the exponent in the last denominator of the first line is broken in the print, and the fraction bar above it is bent (zooms p44-290, p44-290b, 600 dpi): only "cos^{n-" and a fragment are legible.  Supplied as 2, which the mathematics forces and which the second line confirms (sec^{n-2}). -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-290">\int \sec^n x\, dx = \int \frac{dx}{\cos^n x} \amp = \frac{\sin x}{(n - 1)\cos^{n-1} x} + \frac{n - 2}{n - 1}\int \frac{dx}{\cos^{n-2} x} \tag{290}</mrow>
+            <mrow>\amp = \frac{\sin x}{(n - 1)\cos^{n-1} x} + \frac{n - 2}{n - 1}\int \sec^{n-2} x\, dx.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 291 -->
+    <p>
+        <md xml:id="ch5-eq-291">\int \csc x\, dx = \log\tan \tfrac{1}{2}x. \tag{291}</md>
+    </p>
+
+    <!-- Original: formula 292 -->
+    <p>
+        <md xml:id="ch5-eq-292">\int \csc^2 x\, dx = -\ctn x. \tag{292}</md>
+    </p>
+
+    <!-- page 41 (PDF 45) -->
+    <!-- Original: formula 293 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-293">\int \csc^n x\, dx \amp = \int \frac{dx}{\sin^n x} \tag{293}</mrow>
+            <mrow>\amp = -\frac{\cos x}{(n - 1)\sin^{n-1} x} + \frac{n - 2}{n - 1}\int \frac{dx}{\sin^{n-2} x}</mrow>
+            <mrow>\amp = -\frac{\cos x}{(n - 1)\sin^{n-1} x} + \frac{n - 2}{n - 1}\int \csc^{n-2} x\, dx.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 294 -->
+    <p>
+        <md xml:id="ch5-eq-294">\int \frac{dx}{1 + \sin x} = -\tan\left(\tfrac{1}{4}\pi - \tfrac{1}{2}x\right). \tag{294}</md>
+        [See <xref ref="ch5-eq-241" text="custom">241</xref>.]
+    </p>
+
+    <!-- Original: formula 295 -->
+    <p>
+        <md xml:id="ch5-eq-295">\int \frac{dx}{1 - \sin x} = \ctn\left(\tfrac{1}{4}\pi - \tfrac{1}{2}x\right) = \tan\left(\tfrac{1}{4}\pi + \tfrac{1}{2}x\right). \tag{295}</md>
+    </p>
+
+    <!-- Original: formula 296 -->
+    <p>
+        <md xml:id="ch5-eq-296">\int \frac{dx}{1 + \cos x} = \tan \tfrac{1}{2}x, \text{ or } \csc x - \ctn x. \tag{296}</md>
+    </p>
+
+    <!-- Original: formula 297 -->
+    <p>
+        <md xml:id="ch5-eq-297">\int \frac{dx}{1 - \cos x} = -\ctn \tfrac{1}{2}x, \text{ or } -\ctn x - \csc x. \tag{297}</md>
+    </p>
+
+    <!-- Original: formula 298 -->
+    <!-- The mark after the closing parenthesis is a comma (zoom p45-298end). -->
+    <p>
+        <md xml:id="ch5-eq-298">\int \frac{dx}{a \pm b\sin x} = \frac{2\sec\theta}{a}\cdot\tan^{-1}\left(\sec\theta\cdot\tan \tfrac{1}{2}x \pm \tan\theta\right), \tag{298}</md>
+        if <m>a \gt b</m>, and <m>b = a\sin\theta</m>.
+    </p>
+
+    <!-- Original: formula 299 -->
+    <!-- alpha and a as the conventions read them from this formula. -->
+    <p>
+        <md xml:id="ch5-eq-299">\int \frac{dx}{a \pm b\sin x} = \frac{\pm\sec\alpha}{b}\log\frac{\sin \frac{1}{2}(\alpha \pm x)}{\cos \frac{1}{2}(x \mp \alpha)}, \tag{299}</md>
+        if <m>b \gt a</m>, and <m>a = b\sin\alpha</m>.
+        [See <xref ref="ch5-eq-241" text="custom">241</xref>.]
+    </p>
+
+    <!-- Original: formula 300 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-300">\int \frac{dx}{a + b\cos x} \amp = \frac{-1}{\sqrt{a^2 - b^2}}\cdot\sin^{-1}\left[\frac{b + a\cos x}{a + b\cos x}\right], \tag{300}</mrow>
+            <mrow>\amp \text{or } \frac{1}{\sqrt{a^2 - b^2}}\sin^{-1}\left[\frac{\sqrt{a^2 - b^2}\cdot\sin x}{a + b\cos x}\right],</mrow>
+            <mrow>\amp \text{or } \frac{2}{\sqrt{a^2 - b^2}}\tan^{-1}\left[\sqrt{\frac{a - b}{a + b}}\tan \tfrac{1}{2}x\right],</mrow>
+            <mrow>\amp \text{or } \frac{1}{\sqrt{a^2 - b^2}}\tan^{-1}\left[\frac{\sqrt{a^2 - b^2}\cdot\sin x}{b + a\cos x}\right],</mrow>
+            <!-- page 42 (PDF 46) -->
+            <mrow>\amp \text{or } \frac{1}{\sqrt{b^2 - a^2}}\log\left[\frac{b + a\cos x + \sqrt{b^2 - a^2}\cdot\sin x}{a + b\cos x}\right],</mrow>
+            <mrow>\amp \text{or } \frac{1}{\sqrt{b^2 - a^2}}\log\left[\frac{\sqrt{b + a} + \sqrt{b - a}\cdot\tan \frac{1}{2}x}{\sqrt{b + a} - \sqrt{b - a}\cdot\tan \frac{1}{2}x}\right],</mrow>
+            <mrow>\amp \text{or } \frac{1}{\sqrt{b^2 - a^2}}\tanh^{-1}\left[\frac{\sqrt{b^2 - a^2}\cdot\sin x}{b + a\cos x}\right].</mrow>
+        </md>
+        <!-- The following note is printed vertically in the left margin of p. 41 (PDF 45), beside the second to fourth lines of formula 300 (zooms p45-margin2, p45-margin4). -->
+        [For the interpretation of these antitrigonometric functions in any doubtful case, see <xref ref="ch5-eq-239" text="custom">239</xref>.]
+    </p>
+
+    <!-- Original: formula 301 -->
+    <p>
+        <md xml:id="ch5-eq-301">\int \frac{dx}{a + b\tan x} = \frac{1}{a^2 + b^2}[b\log(a\cos x + b\sin x) + ax]. \tag{301}</md>
+    </p>
+
+    <!-- Original: formula 302 -->
+    <p>
+        <md xml:id="ch5-eq-302">\int \frac{dx}{\sin x + \cos x} = \frac{1}{\sqrt{2}}\log\tan\left(\tfrac{1}{2}x + \tfrac{1}{8}\pi\right). \tag{302}</md>
+    </p>
+
+    <!-- Original: formula 303 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-303">\int \frac{\sin x\, dx}{a + b\cos x} \amp = -\int \frac{\cos\left(\frac{1}{2}\pi - x\right) d\left(\frac{1}{2}\pi - x\right)}{a + b\sin\left(\frac{1}{2}\pi - x\right)} \tag{303}</mrow>
+            <mrow>\amp = -\frac{1}{b}\log(a + b\cos x).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 304 -->
+    <p>
+        <md xml:id="ch5-eq-304">\int \frac{(a' + b'\cos x)\, dx}{a + b\cos x} = \frac{b'x}{b} + \frac{a'b - ab'}{b}\int \frac{dx}{a + b\cos x}. \tag{304}</md>
+    </p>
+
+    <!-- Original: formula 305 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-305">\int \frac{(a' + b'\cos x)\, dx}{(a + b\cos x)^2} \amp = \frac{ab' - a'b}{a^2 - b^2}\,\frac{\sin x}{a + b\cos x} \tag{305}</mrow>
+            <mrow>\amp \quad + \frac{aa' - bb'}{a^2 - b^2}\int \frac{dx}{a + b\cos x}.</mrow>
+        </md>
+        [See <xref ref="ch5-eq-241" text="custom">241</xref>.]
+    </p>
+
+    <!-- Original: formula 306 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-306">\int \frac{(a' + b'\cos x)\, dx}{(a + b\cos x)^n} \amp = \frac{1}{(n - 1)(a^2 - b^2)}\left[\frac{(ab' - a'b)\sin x}{(a + b\cos x)^{n-1}}\right. \tag{306}</mrow>
+            <mrow>\amp \quad \left. + \int \frac{[(aa' - bb')(n - 1) + (n - 2)(ab' - a'b)\cos x]\, dx}{(a + b\cos x)^{n-1}}\right].</mrow>
+        </md>
+    </p>
+
+    <!-- page 43 (PDF 47) -->
+    <!-- Original: formula 307 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-307">\int \frac{(a' + b'\cos x)\, dx}{(1 + \cos x)^n} \amp = \frac{(a' - b')\tan \frac{1}{2}x}{(2n - 1)(1 + \cos x)^{n-1}} \tag{307}</mrow>
+            <mrow>\amp \quad + \frac{n(a' + b') - a'}{2n - 1}\int \frac{dx}{(1 + \cos x)^{n-1}}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 308 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-308">\int \frac{dx}{(a + b\cos x)^n} \amp = \frac{1}{(n - 1)(a^2 - b^2)}\left[\frac{-b\sin x}{(a + b\cos x)^{n-1}}\right. \tag{308}</mrow>
+            <mrow>\amp \quad \left. + (2n - 3)a\int \frac{dx}{(a + b\cos x)^{n-1}} - (n - 2)\int \frac{dx}{(a + b\cos x)^{n-2}}\right].</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 309 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-309">\int \frac{dx}{(1 + \cos x)^n} \amp = \frac{\tan \frac{1}{2}x}{(2n - 1)(1 + \cos x)^{n-1}} \tag{309}</mrow>
+            <mrow>\amp \quad + \frac{n - 1}{2n - 1}\int \frac{dx}{(1 + \cos x)^{n-1}}.</mrow>
+        </md>
+        [See <xref ref="ch5-eq-241" text="custom">241</xref>.]
+    </p>
+
+    <!-- Original: formula 310 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-310">\int \frac{(a' + b'\cos x)\, dx}{\sin x(a + b\cos x)} \amp = \frac{a'b - ab'}{a^2 - b^2}\log(a + b\cos x) \tag{310}</mrow>
+            <mrow>\amp \quad + \frac{a' + b'}{a + b}\log\sin \tfrac{1}{2}x - \frac{a' - b'}{a - b}\log\cos \tfrac{1}{2}x.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 311 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-311">\int \frac{(a' + b'\cos x)\, dx}{\cos x(a + b\cos x)} \amp = \frac{a'}{a}\log\tan \tfrac{1}{2}\left(\tfrac{1}{2}\pi + x\right) \tag{311}</mrow>
+            <mrow>\amp \quad + \frac{(ab' - a'b)}{a}\int \frac{dx}{a + b\cos x}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 312 -->
+    <p>
+        <md xml:id="ch5-eq-312">\int \frac{(a' + b'\cos x)\, dx}{\sin x(1 \pm \cos x)} = \pm\frac{\frac{1}{2}(a' \mp b')}{1 \pm \cos x} + \tfrac{1}{2}(a' \pm b')\log\tan \tfrac{1}{2}x. \tag{312}</md>
+    </p>
+
+    <!-- Original: formula 313 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-313">\int \frac{dx}{(1 - \cos x)^n} \amp = \frac{-\ctn \frac{1}{2}x}{(2n - 1)(1 - \cos x)^{n-1}} \tag{313}</mrow>
+            <mrow>\amp \quad + \frac{n - 1}{2n - 1}\int \frac{dx}{(1 - \cos x)^{n-1}}.</mrow>
+        </md>
+        [See <xref ref="ch5-eq-241" text="custom">241</xref>.]
+    </p>
+
+    <!-- page 44 (PDF 48) -->
+    <!-- Original: formula 314 -->
+    <!-- alpha (heavy, round) in "sin alpha", "sin(alpha - x)", "sin(alpha + x)", "cos alpha"; Latin a in "2ab", "a^2", "a/b" (zooms p48-314b, p48-314c, 600 dpi). -->
+    <!-- A small curved mark stands before the fraction 1/(a^2 sin beta) on the third line, below the level of the fraction bar (zoom p48-314or, 800 dpi); it does not look like a minus sign and is not transcribed. -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-314">\int \frac{dx}{a^2 - b^2\cos^2 x} \amp = \int \frac{dx}{(a^2 - b^2) + b^2\sin^2 x} \tag{314}</mrow>
+            <mrow>\amp = \frac{1}{2ab\sin\alpha}\log\frac{\sin(\alpha - x)}{\sin(\alpha + x)},</mrow>
+            <mrow>\amp \text{or } \frac{1}{a^2\sin\beta}\tan^{-1}\left(\frac{\tan x}{\sin\beta}\right), \text{ where } \cos\alpha = \frac{1}{\cos\beta} = \frac{a}{b}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 315 -->
+    <p>
+        <md xml:id="ch5-eq-315">\int \frac{dx}{a^2\cos^2 x + b^2\sin^2 x} = \frac{1}{ab}\tan^{-1}\left(\frac{b\tan x}{a}\right). \tag{315}</md>
+    </p>
+
+    <!-- Original: formula 316 -->
+    <p>
+        <md xml:id="ch5-eq-316">\int \frac{\sin^2 x\, dx}{a + b\cos^2 x} = \frac{\sqrt{a + b}}{b\sqrt{a}}\tan^{-1}\left(\tan x\cdot\sqrt{\frac{a}{a + b}}\right) - \frac{x}{b}. \tag{316}</md>
+    </p>
+
+    <!-- Original: formula 317 -->
+    <p>
+        <md xml:id="ch5-eq-317">\int \frac{\sin x\cos x\, dx}{a\cos^2 x + b\sin^2 x} = \frac{1}{2(b - a)}\log(a\cos^2 x + b\sin^2 x). \tag{317}</md>
+    </p>
+
+    <!-- Original: formula 318 -->
+    <!-- alpha in "d(x - alpha)", "cos(x - alpha)", "r cos alpha", "r sin alpha"; the first letter in the bracket is Latin a (zooms p48-318a, p48-318b, 600 dpi). -->
+    <p>
+        <md xml:id="ch5-eq-318">\int \frac{dx}{(a + b\cos x + c\sin x)^n} = \int \frac{d(x - \alpha)}{[a + r\cos(x - \alpha)]^n}, \tag{318}</md>
+        where <m>b = r\cos\alpha</m> and <m>c = r\sin\alpha</m>.
+    </p>
+
+    <!-- Original: formula 319 -->
+    <!-- "[See page 61.]" is printed in small type to the right of the first line. -->
+    <!-- The radicals over (b^2 + c^2) in the denominators have no vinculum (zooms p48-319d1, p48-319d2); read as covering (b^2 + c^2) only. -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-319">\int \frac{dx}{a + b\cos x + c\sin x} \amp \tag{319}</mrow>
+            <mrow>\amp = \frac{-1}{\sqrt{a^2 - b^2 - c^2}}\cdot\sin^{-1}\left[\frac{b^2 + c^2 + a(b\cos x + c\sin x)}{\sqrt{(b^2 + c^2)}(a + b\cos x + c\sin x)}\right]</mrow>
+            <mrow>\amp = \frac{1}{\sqrt{b^2 + c^2 - a^2}}\cdot\log</mrow>
+            <mrow>\amp \quad \left[\frac{b^2 + c^2 + a(b\cos x + c\sin x) + \sqrt{b^2 + c^2 - a^2}(b\sin x - c\cos x)}{\sqrt{(b^2 + c^2)}(a + b\cos x + c\sin x)}\right]</mrow>
+            <mrow>\amp = \frac{1}{\sqrt{b^2 + c^2 - a^2}}\cdot\log\frac{\sqrt{b^2 + c^2 - a^2} - c + (b - a)\tan \frac{1}{2}x}{\sqrt{b^2 + c^2 - a^2} + c - (b - a)\tan \frac{1}{2}x}</mrow>
+            <mrow>\amp = \frac{2}{\sqrt{a^2 - b^2 - c^2}}\tan^{-1}\left[\frac{(a - b)\tan \frac{1}{2}x + c}{\sqrt{a^2 - b^2 - c^2}}\right].</mrow>
+        </md>
+        [See <xref ref="ch5-eq-p61-linear" text="custom">page 61</xref>.]
+    </p>
+
+    <!-- page 45 (PDF 49) -->
+    <!-- Original: formula 320 -->
+    <!-- No period at the end; a speck before the c of the denominator is not transcribed (zoom p49-320end). -->
+    <p>
+        <md xml:id="ch5-eq-320">\int \frac{dx}{a(1 + \cos x) + c\sin x} = \frac{1}{c}\log\left(a + c\tan \tfrac{1}{2}x\right) \tag{320}</md>
+    </p>
+
+    <!-- Original: formula 321 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-321">\int \frac{dx}{(a[1 + \cos x] + c\sin x)^2} \amp \tag{321}</mrow>
+            <mrow>\amp = \frac{1}{c^3}\left[\frac{c(a\sin x - c\cos x)}{a(1 + \cos x) + c\sin x} - a\log\left(a + c\tan \tfrac{1}{2}x\right)\right].</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 322 -->
+    <p>
+        <md xml:id="ch5-eq-322">\int \frac{(x + \sin x)\, dx}{1 + \cos x} = x\tan \tfrac{1}{2}x. \tag{322}</md>
+    </p>
+
+    <!-- Original: formula 323 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-323">\int \cos x\sqrt{1 - k^2\sin^2 x}\, dx \amp \tag{323}</mrow>
+            <mrow>\amp = \tfrac{1}{2}\sin x\sqrt{1 - k^2\sin^2 x} + \frac{1}{2k}\sin^{-1}(k\sin x).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 324 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-324">\int \sin x\sqrt{1 - k^2\sin^2 x}\, dx \amp \tag{324}</mrow>
+            <mrow>\amp = -\tfrac{1}{2}\cos x\sqrt{1 - k^2\sin^2 x} - \frac{1 - k^2}{2k}\log\left(k\cos x + \sqrt{1 - k^2\sin^2 x}\right).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 325 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-325">\int \sin x(1 - k^2\sin^2 x)^{\frac{3}{2}}\, dx \amp = -\tfrac{1}{4}\cos x(1 - k^2\sin^2 x)^{\frac{3}{2}} \tag{325}</mrow>
+            <mrow>\amp \quad + \tfrac{3}{4}(1 - k^2)\int \sin x\sqrt{1 - k^2\sin^2 x}\, dx.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 326 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-326">\int \frac{\cos x\, dx}{\sqrt{1 - k^2\sin^2 x}} \amp = \frac{1}{k}\sin^{-1}(k\sin x), \tag{326}</mrow>
+            <mrow>\amp \text{or } \frac{1}{b}\log\left(b\sin x + \sqrt{1 + b^2\sin^2 x}\right), \text{ where } b^2 = -k^2.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 327 -->
+    <!-- No period at the end; a speck after b^2 is not transcribed. -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-327">\int \frac{\sin x\, dx}{\sqrt{1 - k^2\sin^2 x}} \amp = -\frac{1}{k}\log\left(k\cos x + \sqrt{1 - k^2\sin^2 x}\right), \tag{327}</mrow>
+            <mrow>\amp \text{or } -\frac{1}{b}\sin^{-1}\frac{b\cos x}{\sqrt{1 + b^2}}, \text{ where } b^2 = -k^2</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 328 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-328">\int \frac{\tan x\, dx}{\sqrt{1 - k^2\sin^2 x}} \amp \tag{328}</mrow>
+            <mrow>\amp = \frac{1}{2\sqrt{1 - k^2}}\log\left(\frac{\sqrt{1 - k^2\sin^2 x} + \sqrt{1 - k^2}}{\sqrt{1 - k^2\sin^2 x} - \sqrt{1 - k^2}}\right).</mrow>
+        </md>
+    </p>
+
+    <!-- page 46 (PDF 50) -->
+    <!-- Original: formula 329 -->
+    <p>
+        <md xml:id="ch5-eq-329">\int \frac{x\, dx}{1 + \sin x} = -x\tan \tfrac{1}{2}\left(\tfrac{1}{2}\pi - x\right) + 2\log\cos \tfrac{1}{2}\left(\tfrac{1}{2}\pi - x\right). \tag{329}</md>
+    </p>
+
+    <!-- Original: formula 330 -->
+    <p>
+        <md xml:id="ch5-eq-330">\int \frac{x\, dx}{1 - \sin x} = x\ctn \tfrac{1}{2}\left(\tfrac{1}{2}\pi - x\right) + 2\log\sin \tfrac{1}{2}\left(\tfrac{1}{2}\pi - x\right). \tag{330}</md>
+    </p>
+
+    <!-- Original: formula 331 -->
+    <p>
+        <md xml:id="ch5-eq-331">\int \frac{x\, dx}{1 + \cos x} = x\tan \tfrac{1}{2}x + 2\log\cos \tfrac{1}{2}x. \tag{331}</md>
+    </p>
+
+    <!-- Original: formula 332 -->
+    <p>
+        <md xml:id="ch5-eq-332">\int \frac{x\, dx}{1 - \cos x} = -x\ctn \tfrac{1}{2}x + 2\log\sin \tfrac{1}{2}x. \tag{332}</md>
+    </p>
+
+    <!-- Original: formula 333 -->
+    <p>
+        <md xml:id="ch5-eq-333">\int \frac{\tan x\, dx}{\sqrt{a + b\tan^2 x}} = \frac{1}{\sqrt{b - a}}\cos^{-1}\left(\frac{\sqrt{b - a}}{\sqrt{b}}\cdot\cos x\right). \tag{333}</md>
+    </p>
+
+    <!-- Original: formula 334 -->
+    <p>
+        <md xml:id="ch5-eq-334">\int \frac{dx}{a + b\tan^2 x} = \frac{1}{a - b}\left[x - \sqrt{\frac{b}{a}}\cdot\tan^{-1}\left(\sqrt{\frac{b}{a}}\cdot\tan x\right)\right]. \tag{334}</md>
+    </p>
+
+    <!-- Original: formula 335 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-335">\int \frac{\tan x\, dx}{a + b\tan x} \amp \tag{335}</mrow>
+            <mrow>\amp = \frac{1}{a^2 + b^2}\left\{bx - a\log(a + b\tan x) + a\log\sec x\right\}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 336 -->
+    <p>
+        <md xml:id="ch5-eq-336">\int x\sin x\, dx = \sin x - x\cos x. \tag{336}</md>
+    </p>
+
+    <!-- Original: formula 337 -->
+    <p>
+        <md xml:id="ch5-eq-337">\int x^2\sin x\, dx = 2x\sin x - (x^2 - 2)\cos x. \tag{337}</md>
+    </p>
+
+    <!-- Original: formula 338 -->
+    <p>
+        <md xml:id="ch5-eq-338">\int x^3\sin x\, dx = (3x^2 - 6)\sin x - (x^3 - 6x)\cos x. \tag{338}</md>
+    </p>
+
+    <!-- Original: formula 339 -->
+    <p>
+        <md xml:id="ch5-eq-339">\int x^m\sin x\, dx = -x^m\cos x + m\int x^{m-1}\cos x\, dx. \tag{339}</md>
+    </p>
+
+    <!-- Original: formula 340 -->
+    <p>
+        <md xml:id="ch5-eq-340">\int x\cos x\, dx = \cos x + x\sin x. \tag{340}</md>
+    </p>
+
+    <!-- Original: formula 341 -->
+    <p>
+        <md xml:id="ch5-eq-341">\int x^2\cos x\, dx = 2x\cos x + (x^2 - 2)\sin x. \tag{341}</md>
+    </p>
+
+    <!-- Original: formula 342 -->
+    <p>
+        <md xml:id="ch5-eq-342">\int x^3\cos x\, dx = (3x^2 - 6)\cos x + (x^3 - 6x)\sin x. \tag{342}</md>
+    </p>
+
+    <!-- page 47 (PDF 51) -->
+    <!-- Original: formula 343 -->
+    <p>
+        <md xml:id="ch5-eq-343">\int x^m\cos x\, dx = x^m\sin x - m\int x^{m-1}\sin x\, dx. \tag{343}</md>
+    </p>
+
+    <!-- Original: formula 344 -->
+    <p>
+        <md xml:id="ch5-eq-344">\int \frac{\sin x}{x^m}\, dx = -\frac{1}{m - 1}\cdot\frac{\sin x}{x^{m-1}} + \frac{1}{m - 1}\int \frac{\cos x}{x^{m-1}}\, dx. \tag{344}</md>
+    </p>
+
+    <!-- Original: formula 345 -->
+    <p>
+        <md xml:id="ch5-eq-345">\int \frac{\cos x}{x^m}\, dx = -\frac{1}{m - 1}\cdot\frac{\cos x}{x^{m-1}} - \frac{1}{m - 1}\int \frac{\sin x}{x^{m-1}}\, dx. \tag{345}</md>
+    </p>
+
+    <!-- Original: formula 346 -->
+    <p>
+        <md xml:id="ch5-eq-346">\int \frac{\sin x}{x}\, dx = x - \frac{x^3}{3\cdot 3!} + \frac{x^5}{5\cdot 5!} - \frac{x^7}{7\cdot 7!} + \frac{x^9}{9\cdot 9!}\cdots. \tag{346}</md>
+    </p>
+
+    <!-- Original: formula 347 -->
+    <p>
+        <md xml:id="ch5-eq-347">\int \frac{\cos x}{x}\, dx = \log x - \frac{x^2}{2\cdot 2!} + \frac{x^4}{4\cdot 4!} - \frac{x^6}{6\cdot 6!} + \frac{x^8}{8\cdot 8!}\cdots. \tag{347}</md>
+    </p>
+
+    <!-- Original: formula 348 -->
+    <p>
+        <md xml:id="ch5-eq-348">\int \frac{x\, dx}{\sin x} = x + \frac{x^3}{3\cdot 3!} + \frac{7x^5}{3\cdot 5\cdot 5!} + \frac{31x^7}{3\cdot 7\cdot 7!} + \frac{127x^9}{3\cdot 5\cdot 9!} + \cdots \tag{348}</md>
+    </p>
+
+    <!-- Original: formula 349 -->
+    <p>
+        <md xml:id="ch5-eq-349">\int \frac{x\, dx}{\cos x} = \frac{x^2}{2} + \frac{x^4}{4\cdot 2!} + \frac{5x^6}{6\cdot 4!} + \frac{61x^8}{8\cdot 6!} + \frac{1385x^{10}}{10\cdot 8!} + \cdots. \tag{349}</md>
+    </p>
+
+    <!-- Original: formula 350 -->
+    <p>
+        <md xml:id="ch5-eq-350">\int \frac{x\, dx}{\sin^2 x} = -x\ctn x + \log\sin x. \tag{350}</md>
+    </p>
+
+    <!-- Original: formula 351 -->
+    <p>
+        <md xml:id="ch5-eq-351">\int \frac{x\, dx}{\cos^2 x} = x\tan x + \log\cos x. \tag{351}</md>
+    </p>
+
+    <!-- Original: formula 352 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-352">n^2\int x^m\sin^n x\, dx \amp \tag{352}</mrow>
+            <mrow>\amp = x^{m-1}\sin^{n-1} x(m\sin x - nx\cos x)</mrow>
+            <mrow>\amp + n(n - 1)\int x^m\sin^{n-2} x\, dx - m(m - 1)\int x^{m-2}\sin^n x\, dx.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 353 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-353">n^2\int x^m\cos^n x\, dx \amp \tag{353}</mrow>
+            <mrow>\amp = x^{m-1}\cos^{n-1} x(m\cos x + nx\sin x)</mrow>
+            <mrow>\amp + n(n - 1)\int x^m\cos^{n-2} x\, dx - m(m - 1)\int x^{m-2}\cos^n x\, dx.</mrow>
+        </md>
+    </p>
+
+    <!-- page 48 (PDF 52) -->
+    <!-- Original: formula 354 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-354">\int \frac{x^m\, dx}{\sin^n x} \amp \tag{354}</mrow>
+            <mrow>\amp = \frac{1}{(n - 1)(n - 2)}\left[-\frac{x^{m-1}(m\sin x + (n - 2)x\cos x)}{\sin^{n-1} x}\right.</mrow>
+            <mrow>\amp \left. + (n - 2)^2\int \frac{x^m\, dx}{\sin^{n-2} x} + m(m - 1)\int \frac{x^{m-2}\, dx}{\sin^{n-2} x}\right].</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 355 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-355">\int \frac{x^m\, dx}{\cos^n x} \amp \tag{355}</mrow>
+            <mrow>\amp = \frac{1}{(n - 1)(n - 2)}\left[-\frac{x^{m-1}(m\cos x - (n - 2)x\sin x)}{\cos^{n-1} x}\right.</mrow>
+            <mrow>\amp \left. + (n - 2)^2\int \frac{x^m\, dx}{\cos^{n-2} x} + m(m - 1)\int \frac{x^{m-2}\, dx}{\cos^{n-2} x}\right].</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 356 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-356">\int \frac{\sin^n x\, dx}{x^m} \amp \tag{356}</mrow>
+            <mrow>\amp = \frac{1}{(m - 1)(m - 2)}\left[-\frac{\sin^{n-1} x((m - 2)\sin x + nx\cos x)}{x^{m-1}}\right.</mrow>
+            <mrow>\amp \left. - n^2\int \frac{\sin^n x\, dx}{x^{m-2}} + n(n - 1)\int \frac{\sin^{n-2} x\, dx}{x^{m-2}}\right].</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 357 -->
+    <!-- As printed: "nx cos x" in the numerator (zoom p52-357, 600 dpi), where 356 has "nx cos x" against sin x. -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-357">\int \frac{\cos^n x\, dx}{x^m} \amp \tag{357}</mrow>
+            <mrow>\amp = \frac{1}{(m - 1)(m - 2)}\left[\frac{\cos^{n-1} x(nx\cos x - (m - 2)\cos x)}{x^{m-1}}\right.</mrow>
+            <mrow>\amp \left. - n^2\int \frac{\cos^n x\, dx}{x^{m-2}} + n(n - 1)\int \frac{\cos^{n-2} x\, dx}{x^{m-2}}\right].</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 358 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-358">\int x^p\sin^m x\cos^n x\, dx \amp \tag{358}</mrow>
+            <mrow>\amp = \frac{1}{(m + n)^2}\left[x^{p-1}\sin^m x\cos^{n-1} x(p\cos x + (m + n)x\sin x)\right.</mrow>
+            <mrow>\amp \quad + (n - 1)(m + n)\int x^p\sin^m x\cos^{n-2} x\, dx</mrow>
+            <!-- page 49 (PDF 53) -->
+            <mrow>\amp \quad - mp\int x^{p-1}\sin^{m-1} x\cos^{n-1} x\, dx</mrow>
+            <mrow>\amp \quad \left. - p(p - 1)\int x^{p-2}\sin^m x\cos^n x\, dx\right].</mrow>
+            <mrow>\amp = \frac{1}{(m + n)^2}\left[x^{p-1}\sin^{m-1} x\cos^n x(p\sin x - (m + n)x\cos x)\right.</mrow>
+            <mrow>\amp \quad + (m - 1)(m + n)\int x^p\sin^{m-2} x\cos^n x\, dx</mrow>
+            <mrow>\amp \quad + np\int x^{p-1}\sin^{m-1} x\cos^{n-1} x\, dx</mrow>
+            <mrow>\amp \quad \left. - p(p - 1)\int x^{p-2}\sin^m x\cos^n x\, dx\right].</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 359 -->
+    <p>
+        <md xml:id="ch5-eq-359">\int \sin mx\sin nx\, dx = \frac{\sin(m - n)x}{2(m - n)} - \frac{\sin(m + n)x}{2(m + n)}. \tag{359}</md>
+    </p>
+
+    <!-- Original: formula 360 -->
+    <p>
+        <md xml:id="ch5-eq-360">\int \sin mx\cos nx\, dx = -\frac{\cos(m - n)x}{2(m - n)} - \frac{\cos(m + n)x}{2(m + n)}. \tag{360}</md>
+    </p>
+
+    <!-- Original: formula 361 -->
+    <p>
+        <md xml:id="ch5-eq-361">\int \cos mx\cos nx\, dx = \frac{\sin(m - n)x}{2(m - n)} + \frac{\sin(m + n)x}{2(m + n)}. \tag{361}</md>
+        <!-- The following reference is printed vertically in the right margin, beside formulas 359-361 (zoom p53c). -->
+        [See <xref ref="ch5-eq-p61-sin-sin" text="custom">page 61</xref>.]
+    </p>
+
+    <!-- Original: formula 362 -->
+    <!-- The minus sign is faint (zoom p53d); read as minus. -->
+    <p>
+        <md xml:id="ch5-eq-362">\int \sin^2 mx\, dx = \frac{1}{2m}(mx - \sin mx\cos mx). \tag{362}</md>
+    </p>
+
+    <!-- Original: formula 363 -->
+    <p>
+        <md xml:id="ch5-eq-363">\int \cos^2 mx\, dx = \frac{1}{2m}(mx + \sin mx\cos mx). \tag{363}</md>
+    </p>
+
+    <!-- Original: formula 364 -->
+    <p>
+        <md xml:id="ch5-eq-364">\int \sin mx\cos mx\, dx = -\frac{1}{4m}\cos 2mx. \tag{364}</md>
+    </p>
+
+    <!-- Original: formula 365 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-365">\int \sin nx\sin^m x\, dx \amp = \frac{1}{m + n}\left[-\cos nx\sin^m x\right. \tag{365}</mrow>
+            <mrow>\amp \quad \left. + m\int \cos(n - 1)x\cdot\sin^{m-1} x\, dx\right].</mrow>
+        </md>
+    </p>
+
+    <!-- page 50 (PDF 54) -->
+    <!-- Original: formula 366 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-366">\int \sin nx\cos^m x\, dx \amp = \frac{1}{m + n}\left[-\cos nx\cos^m x\right. \tag{366}</mrow>
+            <mrow>\amp \quad \left. + m\int \sin(n - 1)x\cdot\cos^{m-1} x\, dx\right].</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 367 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-367">\int \cos nx\sin^m x\, dx \amp = \frac{1}{m + n}\left[\sin nx\sin^m x\right. \tag{367}</mrow>
+            <mrow>\amp \quad \left. - m\int \sin(n - 1)x\cdot\sin^{m-1} x\, dx\right].</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 368 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-368">\int \cos nx\cos^m x\, dx \amp = \frac{1}{m + n}\left[\sin nx\cos^m x\right. \tag{368}</mrow>
+            <mrow>\amp \quad \left. + m\int \cos(n - 1)x\cdot\cos^{m-1} x\, dx\right].</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 369 -->
+    <p>
+        <md xml:id="ch5-eq-369">\int \frac{\cos nx\, dx}{\cos^m x} = 2\int \frac{\cos(n - 1)x\, dx}{\cos^{m-1} x} - \int \frac{\cos(n - 2)x\, dx}{\cos^m x}. \tag{369}</md>
+    </p>
+
+    <!-- Original: formula 370 -->
+    <p>
+        <md xml:id="ch5-eq-370">\int \frac{\cos nx\, dx}{\sin^m x} = -2\int \frac{\sin(n - 1)x\, dx}{\sin^{m-1} x} + \int \frac{\cos(n - 2)x\, dx}{\sin^m x}. \tag{370}</md>
+    </p>
+
+    <!-- Original: formula 371 -->
+    <p>
+        <md xml:id="ch5-eq-371">\int \frac{\sin nx\, dx}{\sin^m x} = 2\int \frac{\cos(n - 1)x\, dx}{\sin^{m-1} x} + \int \frac{\sin(n - 2)x\, dx}{\sin^m x}. \tag{371}</md>
+    </p>
+
+    <!-- Original: formula 372 -->
+    <p>
+        <md xml:id="ch5-eq-372">\int \frac{\sin nx\, dx}{\cos^m x} = 2\int \frac{\sin(n - 1)x\, dx}{\cos^{m-1} x} - \int \frac{\sin(n - 2)x\, dx}{\cos^m x}. \tag{372}</md>
+    </p>
+
+    <!-- Original: formula 373 -->
+    <p>
+        <md xml:id="ch5-eq-373">\int \frac{(\cos px + i\sin px)\, dx}{\cos nx} = -2i\int \frac{z^{p+n-1}\, dz}{1 + z^{2n}}, \tag{373}</md>
+        where <m>z = \cos x + i\sin x</m>. This yields two real integrals.
+    </p>
+
+    <!-- Original: formula 374 -->
+    <p>
+        <md xml:id="ch5-eq-374">\int \frac{(\cos px + i\sin px)\, dx}{\sin nx} = -2\int \frac{z^{p+n-1}\, dz}{1 - z^{2n}}, \tag{374}</md>
+        where <m>z = \cos x + i\sin x</m>. This yields two real integrals.
+    </p>
+
+    <!-- page 51 (PDF 55) -->
+    <!-- Original: formula 375 -->
+    <p>
+        <md xml:id="ch5-eq-375">\int \frac{(i\cos x - \sin x)\, dx}{\sqrt[n]{\cos nx}} = \int \frac{dy}{2 - y^n}, \tag{375}</md>
+        where <m>y = \dfrac{\cos x + i\sin x}{\sqrt[n]{\cos nx}}</m>. This yields two real integrals.
+    </p>
+
+    <!-- Original: formula 376 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-376">\int \sin ax\sin bx\sin cx\, dx \amp = -\tfrac{1}{4}\left\{\frac{\cos(a - b + c)x}{a - b + c}\right. \tag{376}</mrow>
+            <mrow>\amp \left. + \frac{\cos(b + c - a)x}{b + c - a} + \frac{\cos(a + b - c)x}{a + b - c} - \frac{\cos(a + b + c)x}{a + b + c}\right\}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 377 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-377">\int \cos ax\cos bx\cos cx\, dx \amp = \tfrac{1}{4}\left\{\frac{\sin(a + b + c)x}{a + b + c}\right. \tag{377}</mrow>
+            <mrow>\amp \left. + \frac{\sin(b + c - a)x}{b + c - a} + \frac{\sin(a - b + c)x}{a - b + c} + \frac{\sin(a + b - c)x}{a + b - c}\right\}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 378 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-378">\int \sin ax\cos bx\cos cx\, dx \amp = -\tfrac{1}{4}\left\{\frac{\cos(a + b + c)x}{a + b + c}\right. \tag{378}</mrow>
+            <mrow>\amp \left. - \frac{\cos(b + c - a)x}{b + c - a} + \frac{\cos(a + b - c)x}{a + b - c} + \frac{\cos(a + c - b)x}{a + c - b}\right\}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 379 -->
+    <!-- No period at the end (zoom p55d). -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-379">\int \cos ax\sin bx\sin cx\, dx \amp = \tfrac{1}{4}\left\{\frac{\sin(a + b - c)x}{a + b - c}\right. \tag{379}</mrow>
+            <mrow>\amp \left. + \frac{\sin(a - b + c)x}{a - b + c} - \frac{\sin(a + b + c)x}{a + b + c} - \frac{\sin(b + c - a)x}{b + c - a}\right\}</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 380 -->
+    <p>
+        <md xml:id="ch5-eq-380">\int \sin^{-1} x\, dx = x\sin^{-1} x + \sqrt{1 - x^2}. \tag{380}</md>
+    </p>
+
+    <!-- Original: formula 381 -->
+    <p>
+        <md xml:id="ch5-eq-381">\int \cos^{-1} x\, dx = x\cos^{-1} x - \sqrt{1 - x^2}. \tag{381}</md>
+    </p>
+
+    <!-- Original: formula 382 -->
+    <p>
+        <md xml:id="ch5-eq-382">\int \tan^{-1} x\, dx = x\tan^{-1} x - \tfrac{1}{2}\log(1 + x^2). \tag{382}</md>
+    </p>
+
+    <!-- Original: formula 383 -->
+    <p>
+        <md xml:id="ch5-eq-383">\int \ctn^{-1} x\, dx = x\ctn^{-1} x + \tfrac{1}{2}\log(1 + x^2). \tag{383}</md>
+    </p>
+
+    <!-- page 52 (PDF 56) -->
+    <!-- Original: formula 384 -->
+    <p>
+        <md xml:id="ch5-eq-384">\int \sec^{-1} x\, dx = x\sec^{-1} x - \log(x + \sqrt{x^2 - 1}). \tag{384}</md>
+    </p>
+
+    <!-- Original: formula 385 -->
+    <p>
+        <md xml:id="ch5-eq-385">\int \csc^{-1} x\, dx = x\csc^{-1} x + \log(x + \sqrt{x^2 - 1}). \tag{385}</md>
+    </p>
+
+    <!-- Original: formula 386 -->
+    <p>
+        <md xml:id="ch5-eq-386">\int \versin^{-1} x\, dx = (x - 1)\versin^{-1} x + \sqrt{2x - x^2}. \tag{386}</md>
+    </p>
+
+    <!-- Original: formula 387 -->
+    <p>
+        <md xml:id="ch5-eq-387">\int (\sin^{-1} x)^2\, dx = x(\sin^{-1} x)^2 - 2x + 2\sqrt{1 - x^2}\sin^{-1} x. \tag{387}</md>
+    </p>
+
+    <!-- Original: formula 388 -->
+    <p>
+        <md xml:id="ch5-eq-388">\int (\cos^{-1} x)^2\, dx = x(\cos^{-1} x)^2 - 2x - 2\sqrt{1 - x^2}\cos^{-1} x. \tag{388}</md>
+    </p>
+
+    <!-- Original: formula 389 -->
+    <p>
+        <md xml:id="ch5-eq-389">\int x\sin^{-1} x\, dx = \tfrac{1}{4}[(2x^2 - 1)\sin^{-1} x + x\sqrt{1 - x^2}]. \tag{389}</md>
+    </p>
+
+    <!-- Original: formula 390 -->
+    <p>
+        <md xml:id="ch5-eq-390">\int x\cos^{-1} x\, dx = \tfrac{1}{4}[(2x^2 - 1)\cos^{-1} x - x\sqrt{1 - x^2}]. \tag{390}</md>
+    </p>
+
+    <!-- Original: formula 391 -->
+    <p>
+        <md xml:id="ch5-eq-391">\int x\tan^{-1} x\, dx = \tfrac{1}{2}[(x^2 + 1)\tan^{-1} x - x]. \tag{391}</md>
+    </p>
+
+    <!-- Original: formula 392 -->
+    <p>
+        <md xml:id="ch5-eq-392">\int x\ctn^{-1} x\, dx = \tfrac{1}{2}[(x^2 + 1)\ctn^{-1} x + x]. \tag{392}</md>
+    </p>
+
+    <!-- Original: formula 393 -->
+    <p>
+        <md xml:id="ch5-eq-393">\int x\sec^{-1} x\, dx = \tfrac{1}{2}[x^2\sec^{-1} x - \sqrt{x^2 - 1}]. \tag{393}</md>
+    </p>
+
+    <!-- Original: formula 394 -->
+    <p>
+        <md xml:id="ch5-eq-394">\int x\csc^{-1} x\, dx = \tfrac{1}{2}[x^2\csc^{-1} x + \sqrt{x^2 - 1}]. \tag{394}</md>
+    </p>
+
+    <!-- Original: formula 395 -->
+    <p>
+        <md xml:id="ch5-eq-395">\int x^n\sin^{-1} x\, dx = \frac{1}{n + 1}\left(x^{n+1}\sin^{-1} x - \int \frac{x^{n+1}\, dx}{\sqrt{1 - x^2}}\right). \tag{395}</md>
+    </p>
+
+    <!-- Original: formula 396 -->
+    <p>
+        <md xml:id="ch5-eq-396">\int x^n\cos^{-1} x\, dx = \frac{1}{n + 1}\left(x^{n+1}\cos^{-1} x + \int \frac{x^{n+1}\, dx}{\sqrt{1 - x^2}}\right). \tag{396}</md>
+    </p>
+
+    <!-- page 53 (PDF 57) -->
+    <!-- A reader's pencilled integral above the running head is not the book's and is not transcribed. -->
+    <!-- Original: formula 397 -->
+    <p>
+        <md xml:id="ch5-eq-397">\int x^n\tan^{-1} x\, dx = \frac{1}{n + 1}\left(x^{n+1}\tan^{-1} x - \int \frac{x^{n+1}\, dx}{1 + x^2}\right). \tag{397}</md>
+    </p>
+
+    <!-- Original: formula 398 -->
+    <p>
+        <md xml:id="ch5-eq-398">\int x^n\ctn^{-1} x\, dx = \frac{1}{n + 1}\left(x^{n+1}\ctn^{-1} x + \int \frac{x^{n+1}\, dx}{1 + x^2}\right). \tag{398}</md>
+    </p>
+
+    <!-- Original: formula 399 -->
+    <p>
+        <md xml:id="ch5-eq-399">\int \frac{\sin^{-1} x\, dx}{x^2} = \log\left(\frac{1 - \sqrt{1 - x^2}}{x}\right) - \frac{\sin^{-1} x}{x}. \tag{399}</md>
+    </p>
+
+    <!-- Original: formula 400 -->
+    <p>
+        <md xml:id="ch5-eq-400">\int \frac{\tan^{-1} x\, dx}{x^2} = \log x - \tfrac{1}{2}\log(1 + x^2) - \frac{\tan^{-1} x}{x}. \tag{400}</md>
+    </p>
+
+    <!-- Original: formula 401 -->
+    <p>
+        <md xml:id="ch5-eq-401">\int e^{ax}\, dx = \frac{e^{ax}}{a}. \qquad \int f(e^{ax})\, dx = \int \frac{f(y)\, dy}{ay},\ y = e^{ax}. \tag{401}</md>
+    </p>
+
+    <!-- Original: formula 402 -->
+    <p>
+        <md xml:id="ch5-eq-402">\int xe^{ax}\, dx = \frac{e^{ax}}{a^2}(ax - 1). \tag{402}</md>
+    </p>
+
+    <!-- Original: formula 403 -->
+    <p>
+        <md xml:id="ch5-eq-403">\int x^m e^{ax}\, dx = \frac{x^m e^{ax}}{a} - \frac{m}{a}\int x^{m-1}e^{ax}\, dx. \tag{403}</md>
+    </p>
+
+    <!-- Original: formula 404 -->
+    <p>
+        <md xml:id="ch5-eq-404">\int \frac{e^{ax}}{x^m}\, dx = \frac{1}{m - 1}\left[-\frac{e^{ax}}{x^{m-1}} + a\int \frac{e^{ax}\, dx}{x^{m-1}}\right]. \tag{404}</md>
+    </p>
+
+    <!-- Original: formula 405 -->
+    <p>
+        <md xml:id="ch5-eq-405">\int a^{bx}\, dx = \frac{a^{bx}}{b\log a}. \qquad \int f(a^{bx})\, dx = \int \frac{f(y)\, dy}{b\cdot\log a\cdot y},\ y = a^{bx}. \tag{405}</md>
+    </p>
+
+    <!-- Original: formula 406 -->
+    <!-- "2.1" with a period on the line, as printed (zoom p57-407); likewise in 407. -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-406">\int x^n a^x\, dx \amp = \frac{a^x x^n}{\log a} - \frac{na^x x^{n-1}}{(\log a)^2} + \frac{n(n - 1)a^x x^{n-2}}{(\log a)^3}\cdots \tag{406}</mrow>
+            <mrow>\amp \quad \pm \frac{n(n - 1)(n - 2)\cdots 2.1\, a^x}{(\log a)^{n+1}}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 407 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-407">\int \frac{a^x\, dx}{x^n} \amp = \frac{1}{n - 1}\left[-\frac{a^x}{x^{n-1}} - \frac{a^x\cdot\log a}{(n - 2)x^{n-2}}\right. \tag{407}</mrow>
+            <mrow>\amp \left. - \frac{a^x\cdot(\log a)^2}{(n - 2)(n - 3)x^{n-3}} - \cdots + \frac{(\log a)^{n-1}}{(n - 2)(n - 3)\cdots 2.1}\int \frac{a^x\, dx}{x}\right].</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 408 -->
+    <p>
+        <md xml:id="ch5-eq-408">\int \frac{a^x\, dx}{x} = \log x + x\log a + \frac{(x\log a)^2}{2\cdot 2!} + \frac{(x\log a)^3}{3\cdot 3!} + \cdots. \tag{408}</md>
+    </p>
+
+    <!-- page 54 (PDF 58) -->
+    <!-- A reader's pencilled formulas above the running head and beside 409 are not the book's and are not transcribed. -->
+    <!-- Original: formula 409 -->
+    <p>
+        <md xml:id="ch5-eq-409">\int \frac{dx}{1 + e^x} = \log\frac{e^x}{1 + e^x}. \tag{409}</md>
+    </p>
+
+    <!-- Original: formula 410 -->
+    <p>
+        <md xml:id="ch5-eq-410">\int \frac{dx}{a + be^{mx}} = \frac{1}{am}[mx - \log(a + be^{mx})]. \tag{410}</md>
+    </p>
+
+    <!-- Original: formula 411 -->
+    <p>
+        <md xml:id="ch5-eq-411">\int \frac{dx}{ae^{mx} + be^{-mx}} = \frac{1}{m\sqrt{ab}}\tan^{-1}\left(e^{mx}\sqrt{\frac{a}{b}}\right). \tag{411}</md>
+    </p>
+
+    <!-- Original: formula 412 (the period after the number is broken, zoom p58-412n) -->
+    <!-- The final period is faint (zoom p58-412end). -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-412">\int \frac{dx}{\sqrt{a + be^{mx}}} \amp = \frac{1}{m\sqrt{a}}\{\log(\sqrt{a + be^{mx}} - \sqrt{a}) \tag{412}</mrow>
+            <mrow>\amp - \log(\sqrt{a + be^{mx}} + \sqrt{a})\}, \text{ or } \frac{2}{m\sqrt{-a}}\tan^{-1}\frac{\sqrt{a + be^{mx}}}{\sqrt{-a}}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 413 -->
+    <p>
+        <md xml:id="ch5-eq-413">\int \frac{xe^x\, dx}{(1 + x)^2} = \frac{e^x}{1 + x},\ \int x^n\cdot e^{ax^{n+1}}\, dx = \frac{e^{ax^{n+1}}}{a(n + 1)}. \tag{413}</md>
+    </p>
+
+    <!-- Original: formula 414 -->
+    <p>
+        <md xml:id="ch5-eq-414">\int e^{ax}\sin px\, dx = \frac{e^{ax}(a\sin px - p\cos px)}{a^2 + p^2}. \tag{414}</md>
+    </p>
+
+    <!-- Original: formula 415 -->
+    <p>
+        <md xml:id="ch5-eq-415">\int e^{ax}\cos px\, dx = \frac{e^{ax}(a\cos px + p\sin px)}{a^2 + p^2}. \tag{415}</md>
+    </p>
+
+    <!-- Original: formula 416 -->
+    <p>
+        <md xml:id="ch5-eq-416">\int e^{ax}\log x\, dx = \frac{e^{ax}\log x}{a} - \frac{1}{a}\int \frac{e^{ax}\, dx}{x}. \tag{416}</md>
+    </p>
+
+    <!-- Original: formula 417 -->
+    <!-- The mark after the closing parenthesis is faint and broken (zoom p58-417end); read as a period, as in 418. -->
+    <p>
+        <md xml:id="ch5-eq-417">\int e^{ax}\sin^2 x\, dx = \frac{e^{ax}}{4 + a^2}\left(\sin x(a\sin x - 2\cos x) + \frac{2}{a}\right). \tag{417}</md>
+    </p>
+
+    <!-- Original: formula 418 -->
+    <p>
+        <md xml:id="ch5-eq-418">\int e^{ax}\cos^2 x\, dx = \frac{e^{ax}}{4 + a^2}\left(\cos x(2\sin x + a\cos x) + \frac{2}{a}\right). \tag{418}</md>
+    </p>
+
+    <!-- Original: formula 419 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-419">\int e^{ax}\sin^n bx\, dx \amp = \frac{1}{a^2 + n^2b^2}\left((a\sin bx\right. \tag{419}</mrow>
+            <mrow>\amp \left. - nb\cos bx)e^{ax}\sin^{n-1} bx + n(n - 1)b^2\int e^{ax}\sin^{n-2} bx\cdot dx\right).</mrow>
+        </md>
+    </p>
+
+    <!-- page 55 (PDF 59) -->
+    <!-- Original: formula 420 -->
+    <!-- A speck under "a cos bx" is not transcribed. -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-420">\int e^{ax}\cos^n bx\, dx \amp = \frac{1}{a^2 + n^2b^2}\left((a\cos bx\right. \tag{420}</mrow>
+            <mrow>\amp \left. + nb\sin bx)e^{ax}\cos^{n-1} bx + n(n - 1)b^2\int e^{ax}\cos^{n-2} bx\, dx\right).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 421 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-421">\int e^{ax}\tan^n x\, dx \amp \tag{421}</mrow>
+            <mrow>\amp = \frac{e^{ax}\tan^{n-1} x}{n - 1} - \frac{a}{n - 1}\int e^{ax}\tan^{n-1} x\, dx - \int e^{ax}\tan^{n-2} x\, dx.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 422 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-422">\int e^{ax}\ctn^n x\, dx \amp \tag{422}</mrow>
+            <mrow>\amp = -\frac{e^{ax}\ctn^{n-1} x}{n - 1} + \frac{a}{n - 1}\int e^{ax}\ctn^{n-1} x\, dx - \int e^{ax}\ctn^{n-2} x\, dx.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 423 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-423">\int \frac{e^{ax}\, dx}{\sin^n x} \amp = -e^{ax}\frac{a\sin x + (n - 2)\cos x}{(n - 1)(n - 2)\sin^{n-1} x} \tag{423}</mrow>
+            <mrow>\amp \quad + \frac{a^2 + (n - 2)^2}{(n - 1)(n - 2)}\int \frac{e^{ax}\, dx}{\sin^{n-2} x}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 424 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-424">\int \frac{e^{ax}\, dx}{\cos^n x} \amp = -e^{ax}\frac{a\cos x - (n - 2)\sin x}{(n - 1)(n - 2)\cos^{n-1} x} \tag{424}</mrow>
+            <mrow>\amp \quad + \frac{a^2 + (n - 2)^2}{(n - 1)(n - 2)}\int \frac{e^{ax}\, dx}{\cos^{n-2} x}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 425 -->
+    <!-- As printed: "sin^{mx} x" in the first line of the right side (zoom p59-425a) and "cos^{m-1} x" in the second (zoom p59-425c), both at 600 dpi.  No period at the end. -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-425">\int e^{ax}\sin^m x\cos^n x\, dx \amp \tag{425}</mrow>
+            <mrow>\amp = \frac{1}{(m + n)^2 + a^2}\left\{e^{ax}\sin^{mx} x\cos^{n-1} x(a\cos x + (m + n)\sin x)\right.</mrow>
+            <mrow>\amp \qquad - ma\int e^{ax}\sin^{m-1} x\cos^{m-1} x\, dx</mrow>
+            <mrow>\amp \qquad \left. + (n - 1)(m + n)\int e^{ax}\sin^m x\cos^{n-2} x\, dx\right\}</mrow>
+            <!-- page 56 (PDF 60) -->
+            <mrow>\amp = \frac{1}{(m + n)^2 + a^2}\left\{e^{ax}\sin^{m-1} x\cos^n x(a\sin x - (m + n)\cos x)\right.</mrow>
+            <mrow>\amp \qquad + na\int e^{ax}\sin^{m-1} x\cos^{n-1} x\, dx</mrow>
+            <mrow>\amp \qquad \left. + (m - 1)(m + n)\int e^{ax}\sin^{m-2} x\cos^n x\, dx\right\}</mrow>
+            <mrow>\amp = \frac{1}{(m + n)^2 + a^2}\left\{[e^{ax}\cos^{n-1} x\sin^{m-1} x(a\sin x\cos x + n\sin^2 x\right.</mrow>
+            <mrow>\amp \qquad - m\cos^2 x)] + n(n - 1)\int e^{ax}\sin^m x\cos^{n-2} x\, dx</mrow>
+            <mrow>\amp \qquad \left. + m(m - 1)\int e^{ax}\sin^{m-2} x\cos^n x\, dx\right\}</mrow>
+            <mrow>\amp = \frac{1}{(m + n)^2 + a^2}\left\{[e^{ax}\sin^{m-1} x\cos^{n-1} x(a\sin x\cos x + n\sin^2 x\right.</mrow>
+            <mrow>\amp \qquad - m\cos^2 x)] + n(n - 1)\int e^{ax}\sin^{m-2} x\cos^{n-2} x\, dx</mrow>
+            <mrow>\amp \qquad \left. + (m - n)(m + n - 1)\int e^{ax}\sin^{m-2} x\cos^n x\, dx\right\}</mrow>
+            <mrow>\amp = \frac{1}{(m + n)^2 + a^2}\left\{[e^{ax}\sin^{m-1} x\cos^{n-1} x(a\sin x\cos x + n\sin^2 x\right.</mrow>
+            <mrow>\amp \qquad - m\cos^2 x)] + m(m - 1)\int e^{ax}\sin^{m-2} x\cos^{n-2} x\, dx</mrow>
+            <mrow>\amp \qquad \left. - (m - n)(m + n - 1)\int e^{ax}\sin^m x\cos^{n-1} x\, dx\right\}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 426 -->
+    <p>
+        <md xml:id="ch5-eq-426">\int \log x\, dx = x\log x - x. \tag{426}</md>
+    </p>
+
+    <!-- Original: formula 427 -->
+    <p>
+        <md xml:id="ch5-eq-427">\int x^m\log x\, dx = x^{m+1}\left[\frac{\log x}{m + 1} - \frac{1}{(m + 1)^2}\right]. \tag{427}</md>
+    </p>
+
+    <!-- Original: formula 428 -->
+    <p>
+        <md xml:id="ch5-eq-428">\int (\log x)^n\, dx = x(\log x)^n - n\int (\log x)^{n-1}\, dx. \tag{428}</md>
+    </p>
+
+    <!-- Original: formula 429 -->
+    <p>
+        <md xml:id="ch5-eq-429">\int x^m(\log x)^n\, dx = \frac{x^{m+1}(\log x)^n}{m + 1} - \frac{n}{m + 1}\int x^m(\log x)^{n-1}\, dx. \tag{429}</md>
+    </p>
+
+    <!-- page 57 (PDF 61) -->
+    <!-- Original: formula 430 -->
+    <p>
+        <md xml:id="ch5-eq-430">\int \frac{(\log x)^n\, dx}{x} = \frac{(\log x)^{n+1}}{n + 1}. \tag{430}</md>
+    </p>
+
+    <!-- Original: formula 431 -->
+    <p>
+        <md xml:id="ch5-eq-431">\int \frac{dx}{\log x} = \log(\log x) + \log x + \frac{(\log x)^2}{2\cdot 2!} + \frac{(\log x)^3}{3\cdot 3!} + \cdots. \tag{431}</md>
+    </p>
+
+    <!-- Original: formula 432 -->
+    <p>
+        <md xml:id="ch5-eq-432">\int \frac{dx}{(\log x)^n} = -\frac{x}{(n - 1)(\log x)^{n-1}} + \frac{1}{n - 1}\int \frac{dx}{(\log x)^{n-1}}. \tag{432}</md>
+    </p>
+
+    <!-- Original: formula 433 -->
+    <p>
+        <md xml:id="ch5-eq-433">\int \frac{x^m\, dx}{(\log x)^n} = -\frac{x^{m+1}}{(n - 1)(\log x)^{n-1}} + \frac{m + 1}{n - 1}\int \frac{x^m\, dx}{(\log x)^{n-1}}. \tag{433}</md>
+    </p>
+
+    <!-- Original: formula 434 -->
+    <p>
+        <md xml:id="ch5-eq-434">\int \frac{x^m\, dx}{\log x} = \int \frac{e^{-y}}{y}\, dy, \text{ where } y = -(m + 1)\log x. \tag{434}</md>
+    </p>
+
+    <!-- Original: formula 435 -->
+    <p>
+        <md xml:id="ch5-eq-435">\int \frac{dx}{x\log x} = \log(\log x), \text{ and } \int \frac{(n - 1)\, dx}{x(\log x)^n} = \frac{-1}{(\log x)^{n-1}}. \tag{435}</md>
+    </p>
+
+    <!-- Original: formula 436 -->
+    <!-- No period at the end. -->
+    <p>
+        <md xml:id="ch5-eq-436">\int \log(a^2 + x^2)\, dx = x\cdot\log(a^2 + x^2) - 2x + 2a\cdot\tan^{-1}\left(\frac{x}{a}\right) \tag{436}</md>
+    </p>
+
+    <!-- Original: formula 437 -->
+    <!-- The plus sign in the exponent m + 1 of the first term is broken (zoom p61-437b, 900 dpi); read as plus. -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-437">\int (a + bx)^m\log x\, dx \amp \tag{437}</mrow>
+            <mrow>\amp = \frac{1}{b(m + 1)}\left[(a + bx)^{m+1}\log x - \int \frac{(a + bx)^{m+1}\, dx}{x}\right].</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 438 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-438">\int x^m\log(a + bx)\, dx \amp \tag{438}</mrow>
+            <mrow>\amp = \frac{1}{m + 1}\left[x^{m+1}\log(a + bx) - b\int \frac{x^{m+1}\, dx}{a + bx}\right].</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 439 -->
+    <!-- As printed: the exponent of the last term is 5, with a flat top, unlike the round-topped 3 of 3^2 beside it (zoom p61-439, 800 dpi). -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-439">\int \frac{\log(a + bx)\, dx}{x} \amp \tag{439}</mrow>
+            <mrow>\amp = \log a\cdot\log x + \frac{bx}{a} - \frac{1}{2^2}\left(\frac{bx}{a}\right)^2 + \frac{1}{3^2}\left(\frac{bx}{a}\right)^3 - \cdots</mrow>
+            <mrow>\amp = \tfrac{1}{2}(\log bx)^2 - \frac{a}{bx} + \frac{1}{2^2}\left(\frac{a}{bx}\right)^2 - \frac{1}{3^2}\left(\frac{a}{bx}\right)^5 + \cdots.</mrow>
+        </md>
+    </p>
+
+    <!-- page 58 (PDF 62) -->
+    <!-- Original: formula 440 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-440">\int \frac{\log x\, dx}{(a + bx)^m} \amp \tag{440}</mrow>
+            <mrow>\amp = \frac{1}{b(m - 1)}\left[-\frac{\log x}{(a + bx)^{m-1}} + \int \frac{dx}{x(a + bx)^{m-1}}\right].</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 441 -->
+    <p>
+        <md xml:id="ch5-eq-441">\int \frac{\log x\, dx}{a + bx} = \frac{1}{b}\log x\cdot\log(a + bx) - \frac{1}{b}\int \frac{\log(a + bx)\, dx}{x}. \tag{441}</md>
+    </p>
+
+    <!-- Original: formula 442 -->
+    <p>
+        <md xml:id="ch5-eq-442">\int (a + bx)\log x\, dx = \frac{(a + bx)^2}{2b}\log x - \frac{a^2\log x}{2b} - ax - \tfrac{1}{4}bx^2. \tag{442}</md>
+    </p>
+
+    <!-- Original: formula 443 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-443">\int \frac{\log x\, dx}{\sqrt{a + bx}} \amp \tag{443}</mrow>
+            <mrow>\amp = \frac{2}{b}\left[(\log x - 2)\sqrt{a + bx} + \sqrt{a}\log(\sqrt{a + bx} + \sqrt{a})\right.</mrow>
+            <mrow>\amp \qquad \left. - \sqrt{a}\log(\sqrt{a + bx} - \sqrt{a})\right], \text{ if } a \gt 0</mrow>
+            <mrow>\amp = \frac{2}{b}\left[(\log x - 2)\sqrt{a + bx} + 2\sqrt{-a}\tan^{-1}\sqrt{\frac{a + bx}{-a}}\right], \text{ if } a \lt 0.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 444 -->
+    <p>
+        <md xml:id="ch5-eq-444">\int \sin\log x\, dx = \tfrac{1}{2}x[\sin\log x - \cos\log x]. \tag{444}</md>
+    </p>
+
+    <!-- Original: formula 445 -->
+    <p>
+        <md xml:id="ch5-eq-445">\int \cos\log x\, dx = \tfrac{1}{2}x[\sin\log x + \cos\log x]. \tag{445}</md>
+    </p>
+
+    <!-- Original: formula 446 -->
+    <p>
+        <md xml:id="ch5-eq-446">\int \sinh x\, dx = \cosh x. \tag{446}</md>
+    </p>
+
+    <!-- Original: formula 447 -->
+    <p>
+        <md xml:id="ch5-eq-447">\int \cosh x\, dx = \sinh x. \tag{447}</md>
+    </p>
+
+    <!-- Original: formula 448 -->
+    <p>
+        <md xml:id="ch5-eq-448">\int \tanh x\, dx = \log\cosh x. \tag{448}</md>
+    </p>
+
+    <!-- Original: formula 449 -->
+    <p>
+        <md xml:id="ch5-eq-449">\int \ctnh x\, dx = \log\sinh x. \tag{449}</md>
+    </p>
+
+    <!-- page 59 (PDF 63) -->
+    <!-- Original: formula 450 -->
+    <p>
+        <md xml:id="ch5-eq-450">\int \sech x\, dx = 2\tan^{-1} e^x. \tag{450}</md>
+    </p>
+
+    <!-- Original: formula 451 -->
+    <p>
+        <md xml:id="ch5-eq-451">\int \csch x\, dx = \log\tanh \frac{x}{2}. \tag{451}</md>
+    </p>
+
+    <!-- Original: formula 452 -->
+    <!-- The minus sign before (n - 1)/n is faint (zoom p63a); read as minus. -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-452">\int \sinh^n x\, dx \amp = \frac{1}{n}\sinh^{n-1} x\cdot\cosh x - \frac{n - 1}{n}\int \sinh^{n-2} x\, dx \tag{452}</mrow>
+            <mrow>\amp = \frac{1}{n + 1}\sinh^{n+1} x\cosh x - \frac{n + 2}{n + 1}\int \sinh^{n+2} x\, dx.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 453 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-453">\int \cosh^n x\, dx \amp = \frac{1}{n}\sinh x\cdot\cosh^{n-1} x + \frac{n - 1}{n}\int \cosh^{n-2} x\, dx \tag{453}</mrow>
+            <mrow>\amp = -\frac{1}{n + 1}\sinh x\cosh^{n+1} x + \frac{n + 2}{n + 1}\int \cosh^{n+2} x\, dx.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 454 -->
+    <p>
+        <md xml:id="ch5-eq-454">\int x\sinh x\, dx = x\cosh x - \sinh x. \tag{454}</md>
+    </p>
+
+    <!-- Original: formula 455 -->
+    <p>
+        <md xml:id="ch5-eq-455">\int x\cosh x\, dx = x\sinh x - \cosh x. \tag{455}</md>
+    </p>
+
+    <!-- Original: formula 456 -->
+    <p>
+        <md xml:id="ch5-eq-456">\int x^2\sinh x\, dx = (x^2 + 2)\cosh x - 2x\sinh x. \tag{456}</md>
+    </p>
+
+    <!-- Original: formula 457 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-457">\int x^n\sinh x\, dx \amp = x^n\cosh x - nx^{n-1}\sinh x \tag{457}</mrow>
+            <mrow>\amp \quad + n(n - 1)\int x^{n-2}\sinh x\, dx.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 458 -->
+    <p>
+        <md xml:id="ch5-eq-458">\int \sinh^2 x\, dx = \tfrac{1}{2}(\sinh x\cosh x - x). \tag{458}</md>
+    </p>
+
+    <!-- Original: formula 459 -->
+    <p>
+        <md xml:id="ch5-eq-459">\int \sinh x\cdot\cosh x\, dx = \tfrac{1}{4}\cosh(2x). \tag{459}</md>
+    </p>
+
+    <!-- Original: formula 460 -->
+    <p>
+        <md xml:id="ch5-eq-460">\int \cosh^2 x\, dx = \tfrac{1}{2}(\sinh x\cosh x + x). \tag{460}</md>
+    </p>
+
+    <!-- Original: formula 461 -->
+    <p>
+        <md xml:id="ch5-eq-461">\int \tanh^2 x\, dx = x - \tanh x. \tag{461}</md>
+    </p>
+
+    <!-- page 60 (PDF 64) -->
+    <!-- Original: formula 462 -->
+    <p>
+        <md xml:id="ch5-eq-462">\int \ctnh^2 x\, dx = x - \ctnh x. \tag{462}</md>
+    </p>
+
+    <!-- Original: formula 463 -->
+    <p>
+        <md xml:id="ch5-eq-463">\int \sech^2 x\, dx = \tanh x. \tag{463}</md>
+    </p>
+
+    <!-- Original: formula 464 -->
+    <p>
+        <md xml:id="ch5-eq-464">\int \csch^2 x\, dx = -\ctnh x. \tag{464}</md>
+    </p>
+
+    <!-- Original: formula 465 -->
+    <p>
+        <md xml:id="ch5-eq-465">\int \sinh^{-1} x\, dx = x\sinh^{-1} x - \sqrt{1 + x^2}. \tag{465}</md>
+    </p>
+
+    <!-- Original: formula 466 -->
+    <p>
+        <md xml:id="ch5-eq-466">\int \cosh^{-1} x\, dx = x\cosh^{-1} x - \sqrt{x^2 - 1}. \tag{466}</md>
+    </p>
+
+    <!-- Original: formula 467 -->
+    <p>
+        <md xml:id="ch5-eq-467">\int \tanh^{-1} x\, dx = x\tanh^{-1} x + \tfrac{1}{2}\log(1 - x^2). \tag{467}</md>
+    </p>
+
+    <!-- Original: formula 468 -->
+    <p>
+        <md xml:id="ch5-eq-468">\int x\sinh^{-1} x\, dx = \tfrac{1}{4}[(2x^2 + 1)\sinh^{-1} x - x\sqrt{1 + x^2}]. \tag{468}</md>
+    </p>
+
+    <!-- Original: formula 469 -->
+    <p>
+        <md xml:id="ch5-eq-469">\int x\cosh^{-1} x\, dx = \tfrac{1}{4}[(2x^2 - 1)\cosh^{-1} x - x\sqrt{x^2 - 1}]. \tag{469}</md>
+    </p>
+
+    <!-- Original: formula 470 -->
+    <!-- In 470-472 the letter after cosh, csch, cos, csc, tanh, tan and in (x + alpha), (x - alpha) is the heavy, round, upright alpha of 299 (zooms p64-470a, p64-471, p64-472, 600 dpi). -->
+    <!-- The mark after the bracket at the end of the first line is a semicolon with a faint upper dot (zoom p64-470end3, 900 dpi). -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-470">\int \frac{dx}{\cosh\alpha + \cosh x} \amp \tag{470}</mrow>
+            <mrow>\amp = \csch\alpha\left[\log\cosh \tfrac{1}{2}(x + \alpha) - \log\cosh \tfrac{1}{2}(x - \alpha)\right];</mrow>
+            <mrow>\amp = 2\csch\alpha\cdot\tanh^{-1}\left(\tanh \tfrac{1}{2}x\cdot\tanh \tfrac{1}{2}\alpha\right).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 471 -->
+    <p>
+        <md xml:id="ch5-eq-471">\int \frac{dx}{\cos\alpha + \cosh x} = 2\csc\alpha\cdot\tan^{-1}\left(\tanh \tfrac{1}{2}x\cdot\tan \tfrac{1}{2}\alpha\right). \tag{471}</md>
+    </p>
+
+    <!-- Original: formula 472 -->
+    <p>
+        <md xml:id="ch5-eq-472">\int \frac{dx}{1 + \cos\alpha\cdot\cosh x} = 2\csc\alpha\cdot\tanh^{-1}\left(\tanh \tfrac{1}{2}x\cdot\tan \tfrac{1}{2}\alpha\right). \tag{472}</md>
+    </p>
+
+    <!-- Original: formula 473 -->
+    <p>
+        <md xml:id="ch5-eq-473">\int \sinh x\cdot\cos x\, dx = \tfrac{1}{2}(\cosh x\cdot\cos x + \sinh x\cdot\sin x). \tag{473}</md>
+    </p>
+
+    <!-- Original: formula 474 -->
+    <p>
+        <md xml:id="ch5-eq-474">\int \cosh x\cdot\cos x\, dx = \tfrac{1}{2}(\sinh x\cdot\cos x + \cosh x\cdot\sin x). \tag{474}</md>
+    </p>
+
+    <!-- Original: formula 475 -->
+    <p>
+        <md xml:id="ch5-eq-475">\int \sinh x\cdot\sin x\, dx = \tfrac{1}{2}(\cosh x\cdot\sin x - \sinh x\cdot\cos x). \tag{475}</md>
+    </p>
+
+    <!-- page 61 (PDF 65) -->
+    <!-- Original: formula 476 -->
+    <p>
+        <md xml:id="ch5-eq-476">\int \cosh x\cdot\sin x\, dx = \tfrac{1}{2}(\sinh x\cdot\sin x - \cosh x\cdot\cos x). \tag{476}</md>
+    </p>
+
+    <!-- Original: formula 477 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-477">\int \sinh(mx)\sinh(nx)\, dx \amp \tag{477}</mrow>
+            <mrow>\amp = \frac{1}{m^2 - n^2}\left[m\sinh(nx)\cosh(mx) - n\cosh(nx)\sinh(mx)\right].</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 478 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-478">\int \cosh(mx)\sinh(nx)\, dx \amp \tag{478}</mrow>
+            <mrow>\amp = \frac{1}{m^2 - n^2}\left[m\sinh(nx)\sinh(mx) - n\cosh(nx)\cosh(mx)\right].</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 479 -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-479">\int \cosh(mx)\cosh(nx)\, dx \amp \tag{479}</mrow>
+            <mrow>\amp = \frac{1}{m^2 - n^2}\left[m\sinh(mx)\cosh(nx) - n\sinh(nx)\cosh(mx)\right].</mrow>
+        </md>
+    </p>
+
+    <!-- A short centred rule is printed here, before the unnumbered formulas that end the chapter; PreTeXt has no element for it. -->
+    <!-- Original: unnumbered formula -->
+    <p>
+        <md xml:id="ch5-eq-p61-quadratic">\int \frac{dx}{a\cos^2 x + c\sin x\cdot\cos x + b\sin^2 x} = \int \frac{d(\tan x)}{a + c\tan x + b\tan^2 x}.</md>
+    </p>
+
+    <!-- Original: unnumbered formula -->
+    <!-- delta here is the upright delta glyph (zoom p65-delta, 600 dpi). -->
+    <!-- "[See 303 and 304.]" is printed at the right margin, on the line below the "where" clause, beside the first line of the next formula; it is placed here, after the formula whose integrals 303 and 304 complete. -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-p61-linear">\int \frac{(l + m\cos x + n\sin x)\, dx}{a + b\cos x + c\sin x} \amp = \int \frac{(m\cos\delta + n\sin\delta)\cos z\cdot dz}{Z}</mrow>
+            <mrow>\amp \quad + \int \frac{l\cdot dz}{Z} - \int \frac{(m\sin\delta - n\cos\delta)\sin z\cdot dz}{Z},</mrow>
+        </md>
+        where <m>b = q\cdot\cos\delta</m>, <m>c = q\cdot\sin\delta</m>, <m>z = x - \delta</m>, <m>Z = a + q\cdot\cos z</m>.
+        [See <xref ref="ch5-eq-303" text="custom">303</xref> and <xref ref="ch5-eq-304" text="custom">304</xref>.]
+    </p>
+
+    <!-- Original: unnumbered formula -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-p61-sin-sin">\int \sin(mx + a)\cdot\sin(nx + b)\, dx \amp</mrow>
+            <mrow>\amp = \frac{\sin[mx - nx + a - b]}{2(m - n)} - \frac{\sin[mx + nx + a + b]}{2(m + n)}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: unnumbered formula -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-p61-cos-cos">\int \cos(mx + a)\cdot\cos(nx + b)\, dx \amp</mrow>
+            <mrow>\amp = \frac{\sin[mx + nx + a + b]}{2(m + n)} + \frac{\sin[mx - nx + a - b]}{2(m - n)}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: unnumbered formula -->
+    <p>
+        <md>
+            <mrow xml:id="ch5-eq-p61-sin-cos">\int \sin(mx + a)\cdot\cos(nx + b)\, dx \amp</mrow>
+            <mrow>\amp = -\frac{\cos[mx + nx + a + b]}{2(m + n)} - \frac{\cos[mx - nx + a - b]}{2(m - n)}.</mrow>
+        </md>
+    </p>
+
 </chapter>
