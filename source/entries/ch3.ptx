@@ -1,8 +1,846 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: III. Irrational algebraic functions -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 16 (PDF 20) -->
     <title>Irrational algebraic functions</title>
-    <p>
-        Not yet transcribed (printed pages 16-30).
-    </p>
+
+    <!-- Original: A. Expressions Involving sqrt(a + bx) -->
+    <section xml:id="ch3-section-a">
+        <title>Expressions Involving <m>\sqrt{a + bx}</m></title>
+
+        <p>
+            The substitution of a new variable of integration, <m>y = \sqrt{a + bx}</m>, gives
+        </p>
+
+        <!-- Original: formula 91 -->
+        <p>
+            <md xml:id="ch3-eq-91">\int \sqrt{a + bx}\, dx = \frac{2}{3b}\sqrt{(a + bx)^3}. \tag{91}</md>
+        </p>
+
+        <!-- Original: formula 92 -->
+        <p>
+            <md xml:id="ch3-eq-92">\int x\sqrt{a + bx}\, dx = -\frac{2(2a - 3bx)\sqrt{(a + bx)^3}}{15b^2}. \tag{92}</md>
+        </p>
+
+        <!-- Original: formula 93 -->
+        <!-- As printed: the exponent under the radical on the right prints as 8, with two closed loops, where 91 and 92 have 3 (zoom p20-93exp, 600 dpi).  No period at the end. -->
+        <p>
+            <md xml:id="ch3-eq-93">\int x^2\sqrt{a + bx}\, dx = \frac{2(8a^2 - 12abx + 15b^2x^2)\sqrt{(a + bx)^8}}{105b^3} \tag{93}</md>
+        </p>
+
+        <!-- Original: formula 94 -->
+        <p>
+            <md xml:id="ch3-eq-94">\int \frac{\sqrt{a + bx}}{x}\, dx = 2\sqrt{a + bx} + a\int \frac{dx}{x\sqrt{a + bx}}. \tag{94}</md>
+        </p>
+
+        <!-- Original: formula 95 -->
+        <p>
+            <md xml:id="ch3-eq-95">\int \frac{dx}{\sqrt{a + bx}} = \frac{2\sqrt{a + bx}}{b}. \tag{95}</md>
+        </p>
+
+        <!-- Original: formula 96 -->
+        <p>
+            <md xml:id="ch3-eq-96">\int \frac{x\, dx}{\sqrt{a + bx}} = -\frac{2(2a - bx)}{3b^2}\sqrt{a + bx}. \tag{96}</md>
+        </p>
+
+        <!-- Original: formula 97 -->
+        <p>
+            <md xml:id="ch3-eq-97">\int \frac{x^2\, dx}{\sqrt{a + bx}} = \frac{2(8a^2 - 4abx + 3b^2x^2)}{15b^3}\sqrt{a + bx}. \tag{97}</md>
+        </p>
+
+        <!-- Original: formula 98 -->
+        <p>
+            <md xml:id="ch3-eq-98">\int \frac{dx}{x\sqrt{a + bx}} = \frac{1}{\sqrt{a}}\log \left(\frac{\sqrt{a + bx} - \sqrt{a}}{\sqrt{a + bx} + \sqrt{a}}\right), \text{ for } a \gt 0. \tag{98}</md>
+        </p>
+
+        <!-- Original: formula 99 -->
+        <p>
+            <md xml:id="ch3-eq-99">\int \frac{dx}{x\sqrt{a + bx}} = \frac{2}{\sqrt{-a}}\tan^{-1}\sqrt{\frac{a + bx}{-a}}, \text{ or } \frac{-2}{\sqrt{a}}\cdot\tanh^{-1}\sqrt{\frac{a + bx}{a}}. \tag{99}</md>
+        </p>
+
+        <!-- page 17 (PDF 21) -->
+        <!-- Original: formula 100 -->
+        <p>
+            <md xml:id="ch3-eq-100">\int \frac{dx}{x^2\sqrt{a + bx}} = -\frac{\sqrt{a + bx}}{ax} - \frac{b}{2a}\int \frac{dx}{x\sqrt{a + bx}}. \tag{100}</md>
+        </p>
+
+        <!-- Original: formula 101 -->
+        <p>
+            <md xml:id="ch3-eq-101">\int (a + bx)^{\pm\frac{n}{2}}\, dx = \frac{2}{b}\int y^{1 \pm n}\, dy = \frac{2(a + bx)^{\frac{2 \pm n}{2}}}{b(2 \pm n)}. \tag{101}</md>
+        </p>
+
+        <!-- Original: formula 102 -->
+        <p>
+            <md xml:id="ch3-eq-102">\int x(a + bx)^{\pm\frac{n}{2}}\, dx = \frac{2}{b^2}\left[\frac{(a + bx)^{\frac{4 \pm n}{2}}}{4 \pm n} - \frac{a(a + bx)^{\frac{2 \pm n}{2}}}{2 \pm n}\right]. \tag{102}</md>
+        </p>
+
+        <!-- Original: formula 103 -->
+        <p>
+            <md xml:id="ch3-eq-103">\int \frac{x^m\, dx}{\sqrt{a + bx}} = \frac{2x^m\sqrt{a + bx}}{(2m + 1)b} - \frac{2ma}{(2m + 1)b}\int \frac{x^{m-1}\, dx}{\sqrt{a + bx}}. \tag{103}</md>
+        </p>
+
+        <!-- Original: formula 104 -->
+        <!-- No period at the end on the page. -->
+        <p>
+            <md xml:id="ch3-eq-104">\int \frac{dx}{x^n\sqrt{a + bx}} = -\frac{\sqrt{a + bx}}{(n - 1)ax^{n-1}} - \frac{(2n - 3)b}{(2n - 2)a}\int \frac{dx}{x^{n-1}\sqrt{a + bx}} \tag{104}</md>
+        </p>
+
+        <!-- Original: formula 105 -->
+        <p>
+            <md xml:id="ch3-eq-105">\int \frac{(a + bx)^{\frac{n}{2}}\, dx}{x} = b\int (a + bx)^{\frac{n-2}{2}}\, dx + a\int \frac{(a + bx)^{\frac{n-2}{2}}}{x}\, dx. \tag{105}</md>
+        </p>
+
+        <!-- Original: formula 106 -->
+        <!-- The m of the last exponent is worn (zoom p21-106end); read as m. -->
+        <p>
+            <md xml:id="ch3-eq-106">\int \frac{dx}{x(a + bx)^{\frac{m}{2}}} = \frac{1}{a}\int \frac{dx}{x(a + bx)^{\frac{m-2}{2}}} - \frac{b}{a}\int \frac{dx}{(a + bx)^{\frac{m}{2}}}. \tag{106}</md>
+        </p>
+
+        <!-- Original: formula 107 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-107">\int f(x, \sqrt[n]{a + bx})\, dx = \frac{n}{b}\int f\left(\frac{z^n - a}{b}, z\right) z^{n-1}\, dz, \tag{107}</mrow>
+                <mrow>\text{where } z^n = a + bx.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 108 -->
+        <p>
+            <md xml:id="ch3-eq-108">\int (a + bx)^{\frac{m}{n}}\, dx = \frac{n(a + bx)^{\frac{m+n}{n}}}{b(m + n)}. \tag{108}</md>
+        </p>
+
+        <!-- Original: formula 109 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-109">\int f(x, (a + bx)^{\frac{m}{n}}, (a + bx)^{\frac{p}{q}}, \cdots)\, dx \amp \tag{109}</mrow>
+                <mrow>\amp = \frac{s}{b}\int f\left(\frac{y^s - a}{b}, y^{\frac{ms}{n}}, y^{\frac{ps}{q}}, \cdots\right) y^{s-1}\, dy,</mrow>
+            </md>
+            where <m>y^s = a + bx</m>, and <m>s</m> is the least common multiple of <m>n</m>, <m>q</m>, etc.
+        </p>
+    </section>
+
+    <!-- page 18 (PDF 22) -->
+    <!-- Original: B. Expressions Involving Both sqrt(a + bx) and sqrt(a' + b'x) -->
+    <section xml:id="ch3-section-b">
+        <title>Expressions Involving Both <m>\sqrt{a + bx}</m> and <m>\sqrt{a' + b'x}</m></title>
+
+        <p>
+            Let <m>u = a + bx</m>, <m>v = a' + b'x</m>, and <m>k = ab' - a'b</m>, then
+        </p>
+
+        <!-- Original: formula 110 -->
+        <p>
+            <md xml:id="ch3-eq-110">\int \sqrt{uv}\, dx = \frac{k + 2bv}{4bb'}\sqrt{uv} - \frac{k^2}{8bb'}\int \frac{dx}{\sqrt{uv}}. \tag{110}</md>
+        </p>
+
+        <!-- Original: formula 111 -->
+        <p>
+            <md xml:id="ch3-eq-111">\int \frac{\sqrt{v}\, dx}{\sqrt{u}} = \frac{1}{b}\sqrt{uv} - \frac{k}{2b}\int \frac{dx}{\sqrt{uv}}. \tag{111}</md>
+        </p>
+
+        <!-- Original: formula 112 -->
+        <p>
+            <md xml:id="ch3-eq-112">\int \frac{x\, dx}{\sqrt{uv}} = \frac{\sqrt{uv}}{bb'} - \frac{ab' + a'b}{2bb'}\int \frac{dx}{\sqrt{uv}}. \tag{112}</md>
+        </p>
+
+        <!-- Original: formula 113 -->
+        <!-- The first radical covers bb'u (zoom p22-113log). -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-113">\int \frac{dx}{\sqrt{uv}} \amp = \frac{2}{\sqrt{bb'}}\log (\sqrt{bb'u} + b\sqrt{v}) \tag{113}</mrow>
+                <mrow>\amp = \frac{2}{\sqrt{-bb'}}\tan^{-1}\sqrt{\frac{-b'u}{bv}}, \text{ or } \frac{2}{\sqrt{bb'}}\tanh^{-1}\sqrt{\frac{b'u}{bv}}</mrow>
+                <mrow>\amp = \frac{1}{\sqrt{-bb'}}\sin^{-1}\frac{2bb'x + a'b + ab'}{k}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 114 -->
+        <p>
+            <md xml:id="ch3-eq-114">\int \frac{dx}{v\sqrt{u}} = \frac{1}{\sqrt{kb'}}\log \frac{b'\sqrt{u} - \sqrt{kb'}}{b'\sqrt{u} + \sqrt{kb'}} = \frac{2}{\sqrt{-kb'}}\tan^{-1}\frac{b'\sqrt{u}}{\sqrt{-kb'}}. \tag{114}</md>
+        </p>
+
+        <!-- Original: formula 115 -->
+        <p>
+            <md xml:id="ch3-eq-115">\int \frac{dx}{v\sqrt{uv}} = -\frac{2\sqrt{u}}{k\sqrt{v}}. \tag{115}</md>
+        </p>
+
+        <!-- Original: formula 116 -->
+        <p>
+            <md xml:id="ch3-eq-116">\int v^m\sqrt{u}\, dx = \frac{1}{(2m + 3)b'}\left(2v^{m+1}\sqrt{u} + k\int \frac{v^m\, dx}{\sqrt{u}}\right). \tag{116}</md>
+        </p>
+
+        <!-- Original: formula 117 -->
+        <!-- The v of v^{m-1} in the last denominator is worn (looks like r); read as v. -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-117">\int \frac{\sqrt{u}\, dx}{v^m} \amp = -\frac{1}{(2m - 3)b'}\left(\frac{2\sqrt{u}}{v^{m-1}} + k\int \frac{dx}{v^m\sqrt{u}}\right) \tag{117}</mrow>
+                <mrow>\amp = \frac{1}{(m - 1)b'}\left(-\frac{\sqrt{u}}{v^{m-1}} + \tfrac{1}{2}b\int \frac{dx}{v^{m-1}\sqrt{u}}\right).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 118 -->
+        <!-- As printed: the denominator is (2m + 1)b, with no prime on the b (zoom p22-118d, 600 dpi). -->
+        <p>
+            <md xml:id="ch3-eq-118">\int \frac{v^m\, dx}{\sqrt{u}} = \frac{2}{(2m + 1)b}\left(v^m\sqrt{u} - mk\int \frac{v^{m-1}\, dx}{\sqrt{u}}\right). \tag{118}</md>
+        </p>
+
+        <!-- page 19 (PDF 23) -->
+        <!-- Original: formula 119 -->
+        <p>
+            <md xml:id="ch3-eq-119">\int \frac{dx}{v^m\sqrt{u}} = -\frac{1}{(m - 1)k}\left(\frac{\sqrt{u}}{v^{m-1}} + (m - \tfrac{3}{2})b\int \frac{dx}{v^{m-1}\sqrt{u}}\right). \tag{119}</md>
+        </p>
+
+        <!-- Original: formula 120 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-120">\int v^m u^{n-\frac{1}{2}}\, dx \amp = \frac{1}{(2m + 2n + 1)b'}\biggl(2v^{m+1}u^{n-\frac{1}{2}} \tag{120}</mrow>
+                <mrow>\amp \qquad + (2n - 1)k\int v^m u^{n-\frac{3}{2}}\, dx\biggr).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 121 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-121">\int v^m u^{-(n+\frac{1}{2})}\, dx \amp = \frac{1}{(2n - 1)k}\biggl(2v^{m+1}u^{-(n-\frac{1}{2})} \tag{121}</mrow>
+                <mrow>\amp \qquad - (2m - 2n + 3)b'\int v^m u^{-(n-\frac{1}{2})}\, dx\biggr)</mrow>
+                <mrow>\amp = \frac{2}{(2n - 1)b}\biggl(-v^m u^{-(n-\frac{1}{2})}</mrow>
+                <mrow>\amp \qquad + mb'\int v^{m-1}u^{-(n-\frac{1}{2})}\, dx\biggr).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 122 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-122">\int v^{-m}u^{(n-\frac{1}{2})}\, dx \amp = \frac{-1}{(2m - 2n - 1)b'}\biggl(2u^{n-\frac{1}{2}}v^{-(m-1)} \tag{122}</mrow>
+                <mrow>\amp \qquad + (2n - 1)k\int u^{n-\frac{3}{2}}v^{-m}\, dx\biggr)</mrow>
+                <mrow>\amp = \frac{1}{(m - 1)b'}\biggl(-u^{n-\frac{1}{2}}v^{-(m-1)}</mrow>
+                <mrow>\amp \qquad + (n - \tfrac{1}{2})b\int u^{n-\frac{3}{2}}v^{-(m-1)}\, dx\biggr).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 123 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-123">\int v^{-m}u^{-(n+\frac{1}{2})}\, dx \amp = \frac{1}{(2n - 1)k}\biggl(2v^{-(m-1)}u^{-(n-\frac{1}{2})} \tag{123}</mrow>
+                <mrow>\amp \qquad + (2m + 2n - 3)b'\int v^{-m}u^{-(n-\frac{1}{2})}\, dx\biggr).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 20 (PDF 24) -->
+    <!-- Original: C. Expressions Involving sqrt(x^2 +- a^2) and sqrt(a^2 - x^2) -->
+    <section xml:id="ch3-section-c">
+        <title>Expressions Involving <m>\sqrt{x^2 \pm a^2}</m> and <m>\sqrt{a^2 - x^2}</m></title>
+
+        <!-- Original: formula 124, with a footnote marked * after the formula -->
+        <!-- The note is printed once, at the foot of p. 20, and continued at the foot of p. 21; the same mark * also follows 126, 129 and 130 on this page. -->
+        <p>
+            <md xml:id="ch3-eq-124">\int \sqrt{x^2 \pm a^2}\, dx = \tfrac{1}{2}[x\sqrt{x^2 \pm a^2} \pm a^2\log (x + \sqrt{x^2 \pm a^2})]. \tag{124}</md>
+            <!-- Original: footnote * on pages 20-21 (the "Note on pages 20-21") --><fn xml:id="ch3-fn-note"><m>\displaystyle\log \left(\frac{x + \sqrt{x^2 + a^2}}{a}\right) = \sinh^{-1}\left(\frac{x}{a}\right)</m>; <m>\displaystyle\log \left(\frac{x + \sqrt{x^2 - a^2}}{a}\right) = \cosh^{-1}\left(\frac{x}{a}\right)</m>; <m>\displaystyle\log \left(\frac{a + \sqrt{a^2 - x^2}}{x}\right) = \operatorname{sech}^{-1}\left(\frac{x}{a}\right)</m>; <m>\displaystyle\log \left(\frac{a + \sqrt{a^2 + x^2}}{x}\right) = \operatorname{csch}^{-1}\left(\frac{x}{a}\right).</m> <!-- page 21 (PDF 25): the note continues at the foot of this page --><m>\displaystyle\log z = \sinh^{-1}\left(\frac{z^2 - 1}{2z}\right) = \cosh^{-1}\left(\frac{z^2 + 1}{2z}\right)</m>; <m>\tanh^{-1} z = -i\cdot\tan^{-1}(zi).</m></fn>
+        </p>
+
+        <!-- Original: formula 125 -->
+        <p>
+            <md xml:id="ch3-eq-125">\int \sqrt{a^2 - x^2}\, dx = \tfrac{1}{2}\left(x\sqrt{a^2 - x^2} + a^2\sin^{-1}\frac{x}{a}\right). \tag{125}</md>
+        </p>
+
+        <!-- Original: formula 126, with the footnote mark * of the Note on pages 20-21 after it (the note is attached at 124) -->
+        <p>
+            <md xml:id="ch3-eq-126">\int \frac{dx}{\sqrt{x^2 \pm a^2}} = \log (x + \sqrt{x^2 \pm a^2}). \tag{126}</md>
+        </p>
+
+        <!-- Original: formula 127 -->
+        <p>
+            <md xml:id="ch3-eq-127">\int \frac{dx}{\sqrt{a^2 - x^2}} = \sin^{-1}\frac{x}{a}, \text{ or } -\cos^{-1}\frac{x}{a}. \tag{127}</md>
+        </p>
+
+        <!-- Original: formula 128 -->
+        <p>
+            <md xml:id="ch3-eq-128">\int \frac{dx}{x\sqrt{x^2 - a^2}} = \frac{1}{a}\cos^{-1}\frac{a}{x}, \text{ or } \frac{1}{a}\sec^{-1}\frac{x}{a}. \tag{128}</md>
+        </p>
+
+        <!-- Original: formula 129, with the footnote mark * of the Note on pages 20-21 after it (the note is attached at 124) -->
+        <p>
+            <md xml:id="ch3-eq-129">\int \frac{dx}{x\sqrt{a^2 \pm x^2}} = -\frac{1}{a}\log \left(\frac{a + \sqrt{a^2 \pm x^2}}{x}\right). \tag{129}</md>
+        </p>
+
+        <!-- Original: formula 130, with the footnote mark * of the Note on pages 20-21 after it (the note is attached at 124) -->
+        <p>
+            <md xml:id="ch3-eq-130">\int \frac{\sqrt{a^2 \pm x^2}}{x}\, dx = \sqrt{a^2 \pm x^2} - a\log \frac{a + \sqrt{a^2 \pm x^2}}{x}. \tag{130}</md>
+        </p>
+
+        <!-- Original: formula 131 -->
+        <p>
+            <md xml:id="ch3-eq-131">\int \frac{\sqrt{x^2 - a^2}}{x}\, dx = \sqrt{x^2 - a^2} - a\cos^{-1}\frac{a}{x}. \tag{131}</md>
+        </p>
+
+        <!-- Original: formula 132 -->
+        <p>
+            <md xml:id="ch3-eq-132">\int \frac{x\, dx}{\sqrt{a^2 \pm x^2}} = \pm\sqrt{a^2 \pm x^2}. \tag{132}</md>
+        </p>
+
+        <!-- Original: formula 133 -->
+        <p>
+            <md xml:id="ch3-eq-133">\int \frac{x\, dx}{\sqrt{x^2 - a^2}} = \sqrt{x^2 - a^2}. \tag{133}</md>
+        </p>
+
+        <!-- Original: formula 134 -->
+        <p>
+            <md xml:id="ch3-eq-134">\int x\sqrt{x^2 \pm a^2}\, dx = \tfrac{1}{3}\sqrt{(x^2 \pm a^2)^3}. \tag{134}</md>
+        </p>
+
+        <!-- Original: formula 135 -->
+        <!-- As printed: the coefficient is 1/8, its denominator a closed 8, where 134 prints 1/3 with an open 3 (zooms p24-135h, p24-134h, 1200 dpi). -->
+        <p>
+            <md xml:id="ch3-eq-135">\int x\sqrt{a^2 - x^2}\, dx = -\tfrac{1}{8}\sqrt{(a^2 - x^2)^3}. \tag{135}</md>
+        </p>
+
+        <!-- page 21 (PDF 25) -->
+        <!-- Original: formula 136, with a footnote marked * after the formula -->
+        <!-- As printed: the exponent under the radical on the left prints as 8, with two closed loops (zoom p25-136e1, 1200 dpi); the one in the first term on the right is 3. -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-136">\int \sqrt{(x^2 \pm a^2)^8}\, dx \amp \tag{136}</mrow>
+                <mrow>\amp = \tfrac{1}{4}\left[x\sqrt{(x^2 \pm a^2)^3} \pm \frac{3a^2x}{2}\sqrt{x^2 \pm a^2} + \frac{3a^4}{2}\log (x + \sqrt{x^2 \pm a^2})\right].</mrow>
+            </md>
+            <!-- Original: footnote * to formula 136 --><fn xml:id="ch3-fn-136">(See Note on <xref ref="ch3-fn-note" text="custom">pages 20<ndash/>21</xref>.)</fn>
+        </p>
+
+        <!-- Original: formula 137 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-137">\int \sqrt{(a^2 - x^2)^3}\, dx \amp \tag{137}</mrow>
+                <mrow>\amp = \tfrac{1}{4}\left[x\sqrt{(a^2 - x^2)^3} + \frac{3a^2x}{2}\sqrt{a^2 - x^2} + \frac{3a^4}{2}\sin^{-1}\frac{x}{a}\right].</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 138 -->
+        <!-- As printed: the exponent in the denominator prints as 8, with two closed loops, where 140 has an open 3 (zooms p25-138exp, p25-140exp, 1200 dpi). -->
+        <p>
+            <md xml:id="ch3-eq-138">\int \frac{dx}{\sqrt{(x^2 \pm a^2)^8}} = \frac{\pm x}{a^2\sqrt{x^2 \pm a^2}}. \tag{138}</md>
+        </p>
+
+        <!-- Original: formula 139 -->
+        <!-- No period visible at the end on the page. -->
+        <p>
+            <md xml:id="ch3-eq-139">\int \frac{dx}{\sqrt{(a^2 - x^2)^3}} = \frac{x}{a^2\sqrt{a^2 - x^2}} \tag{139}</md>
+        </p>
+
+        <!-- Original: formula 140 -->
+        <p>
+            <md xml:id="ch3-eq-140">\int \frac{x\, dx}{\sqrt{(x^2 \pm a^2)^3}} = \frac{-1}{\sqrt{x^2 \pm a^2}}. \tag{140}</md>
+        </p>
+
+        <!-- Original: formula 141 -->
+        <p>
+            <md xml:id="ch3-eq-141">\int \frac{x\, dx}{\sqrt{(a^2 - x^2)^3}} = \frac{1}{\sqrt{a^2 - x^2}}. \tag{141}</md>
+        </p>
+
+        <!-- Original: formula 142 -->
+        <p>
+            <md xml:id="ch3-eq-142">\int x\sqrt{(x^2 \pm a^2)^3}\, dx = \tfrac{1}{5}\sqrt{(x^2 \pm a^2)^5}. \tag{142}</md>
+        </p>
+
+        <!-- Original: formula 143 -->
+        <!-- As printed: the exponent under the radical on the left prints as 8, with two closed loops (zoom p25-143e, 1200 dpi). -->
+        <p>
+            <md xml:id="ch3-eq-143">\int x\sqrt{(a^2 - x^2)^8}\, dx = -\tfrac{1}{5}\sqrt{(a^2 - x^2)^5}. \tag{143}</md>
+        </p>
+
+        <!-- Original: formula 144 -->
+        <!-- The final period is a faint dot after the parenthesis (zoom p25-144end). -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-144">\int x^2\sqrt{x^2 \pm a^2}\, dx \amp \tag{144}</mrow>
+                <mrow>\amp = \frac{x}{4}\sqrt{(x^2 \pm a^2)^3} \mp \frac{a^2}{8}x\sqrt{x^2 \pm a^2} - \frac{a^4}{8}\log (x + \sqrt{x^2 \pm a^2}).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 145 -->
+        <!-- As printed: the exponent of the first radical on the right prints as 8, with two closed loops (zoom p25-145exp, 1200 dpi). -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-145">\int x^2\sqrt{a^2 - x^2}\, dx \amp \tag{145}</mrow>
+                <mrow>\amp = -\frac{x}{4}\sqrt{(a^2 - x^2)^8} + \frac{a^2}{8}\left(x\sqrt{a^2 - x^2} + a^2\sin^{-1}\frac{x}{a}\right).</mrow>
+            </md>
+        </p>
+
+        <!-- page 22 (PDF 26) -->
+        <!-- Original: formula 146 -->
+        <!-- As printed: the coefficient of the integral is 1/2, with no a in the denominator (zoom p26-146b, 600 dpi). -->
+        <p>
+            <md xml:id="ch3-eq-146">\int \frac{\sqrt{a^2 \pm x^2}\, dx}{x^3} = -\frac{\sqrt{a^2 \pm x^2}}{2x^2} \pm \frac{1}{2}\int \frac{dx}{x\sqrt{a^2 \pm x^2}}. \tag{146}</md>
+        </p>
+
+        <!-- Original: formula 147 -->
+        <p>
+            <md xml:id="ch3-eq-147">\int x^3\sqrt{a^2 \pm x^2}\, dx = (\pm\tfrac{1}{5}x^2 - \tfrac{2}{15}a^2)\sqrt{(a^2 \pm x^2)^3}. \tag{147}</md>
+        </p>
+
+        <!-- Original: formula 148 -->
+        <p>
+            <md xml:id="ch3-eq-148">\int \frac{dx}{x^3\sqrt{a^2 \pm x^2}} = -\frac{\sqrt{a^2 \pm x^2}}{2a^2x^2} \mp \frac{1}{2a^2}\int \frac{dx}{x\sqrt{a^2 \pm x^2}}. \tag{148}</md>
+        </p>
+
+        <!-- Original: formula 149 -->
+        <p>
+            <md xml:id="ch3-eq-149">\int \frac{dx}{x^3\sqrt{x^2 - a^2}} = \frac{\sqrt{x^2 - a^2}}{2a^2x^2} + \frac{1}{2a^3}\sec^{-1}\left(\frac{x}{a}\right). \tag{149}</md>
+        </p>
+
+        <!-- Original: formula 150, with a footnote marked * after the formula -->
+        <!-- The same mark * also follows 154 and 156 on this page, with one footnote at its foot. -->
+        <p>
+            <md xml:id="ch3-eq-150">\int \frac{x^2\, dx}{\sqrt{x^2 \pm a^2}} = \frac{x}{2}\sqrt{x^2 \pm a^2} \mp \frac{a^2}{2}\log (x + \sqrt{x^2 \pm a^2}). \tag{150}</md>
+            <!-- Original: footnote * to formulas 150, 154 and 156 --><fn xml:id="ch3-fn-150">(See Note on <xref ref="ch3-fn-note" text="custom">pages 20<ndash/>21</xref>.)</fn>
+        </p>
+
+        <!-- Original: formula 151 -->
+        <p>
+            <md xml:id="ch3-eq-151">\int \frac{x^2\, dx}{\sqrt{a^2 - x^2}} = -\frac{x}{2}\sqrt{a^2 - x^2} + \frac{a^2}{2}\sin^{-1}\frac{x}{a}. \tag{151}</md>
+        </p>
+
+        <!-- Original: formula 152 -->
+        <p>
+            <md xml:id="ch3-eq-152">\int \frac{dx}{x^2\sqrt{x^2 \pm a^2}} = \mp\frac{\sqrt{x^2 \pm a^2}}{a^2x}. \tag{152}</md>
+        </p>
+
+        <!-- Original: formula 153 -->
+        <p>
+            <md xml:id="ch3-eq-153">\int \frac{dx}{x^2\sqrt{a^2 - x^2}} = -\frac{\sqrt{a^2 - x^2}}{a^2x}. \tag{153}</md>
+        </p>
+
+        <!-- Original: formula 154, with the footnote mark * of this page after it (the footnote is attached at 150) -->
+        <p>
+            <md xml:id="ch3-eq-154">\int \frac{\sqrt{x^2 \pm a^2}\, dx}{x^2} = -\frac{\sqrt{x^2 \pm a^2}}{x} + \log (x + \sqrt{x^2 \pm a^2}). \tag{154}</md>
+        </p>
+
+        <!-- Original: formula 155 -->
+        <p>
+            <md xml:id="ch3-eq-155">\int \frac{\sqrt{a^2 - x^2}}{x^2}\, dx = -\frac{\sqrt{a^2 - x^2}}{x} - \sin^{-1}\frac{x}{a}. \tag{155}</md>
+        </p>
+
+        <!-- Original: formula 156, with the footnote mark * of this page after it (the footnote is attached at 150) -->
+        <p>
+            <md xml:id="ch3-eq-156">\int \frac{x^2\, dx}{\sqrt{(x^2 \pm a^2)^3}} = \frac{-x}{\sqrt{x^2 \pm a^2}} + \log (x + \sqrt{x^2 \pm a^2}). \tag{156}</md>
+        </p>
+
+        <!-- Original: formula 157 -->
+        <p>
+            <md xml:id="ch3-eq-157">\int \frac{x^2\, dx}{\sqrt{(a^2 - x^2)^3}} = \frac{x}{\sqrt{a^2 - x^2}} - \sin^{-1}\frac{x}{a}. \tag{157}</md>
+        </p>
+
+        <!-- page 23 (PDF 27) -->
+        <!-- Original: formula 158 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-158">\int \frac{f(x^2)\, dx}{\sqrt{a + cx^2}} = g\int f\left(\frac{au^2}{g^2 - cu^2}\right)\frac{du}{(g^2 - cu^2)}, \tag{158}</mrow>
+                <mrow>\text{where } u = \frac{gx}{\sqrt{a + cx^2}}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 159 -->
+        <p>
+            <md xml:id="ch3-eq-159">\int \frac{xf(x^2)\, dx}{\sqrt{a + cx^2}} = \frac{1}{c}\int f\left(\frac{u^2 - a}{c}\right) du, \text{ where } u^2 = a + cx^2. \tag{159}</md>
+        </p>
+    </section>
+
+    <!-- Original: D. Expressions Involving sqrt(a + bx + cx^2) -->
+    <section xml:id="ch3-section-d">
+        <title>Expressions Involving <m>\sqrt{a + bx + cx^2}</m></title>
+
+        <!-- The a of the radicand's denominator a - x is a slim slanted italic a; the letter in "where alpha and beta" is the heavier, rounder alpha, matching beta (zoom p27-alphaline, 600 dpi).  Each is transcribed by its shape. -->
+        <p>
+            Let <m>X = a + bx + cx^2</m>, <m>q = 4ac - b^2</m>, and <m>k = \dfrac{4c}{q}</m>. In order to rationalize the function <m>f(x, \sqrt{a + bx + cx^2})</m> we may put <m>\sqrt{a + bx + cx^2} = \sqrt{\pm c}\sqrt{A + Bx \pm x^2}</m>, according as <m>c</m> is positive or negative, and then substitute for <m>x</m> a new variable <m>z</m>, such that
+            <md>
+                <mrow>z = \sqrt{A + Bx + x^2} \pm x, \text{ if } c \gt 0.</mrow>
+                <mrow>z = \frac{\sqrt{A + Bx - x^2} - \sqrt{A}}{x}, \text{ if } c \lt 0 \text{ and } \frac{a}{-c} \gt 0.</mrow>
+                <mrow>z = \sqrt{\frac{x - \beta}{a - x}}, \text{ where } \alpha \text{ and } \beta \text{ are the roots of the equation}</mrow>
+                <mrow>A + Bx - x^2 = 0, \text{ if } c \lt 0 \text{ and } \frac{a}{-c} \lt 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            By rationalization, or by the aid of reduction formulas, may be obtained the values of the following integrals:
+        </p>
+
+        <!-- Original: formula 160 -->
+        <p>
+            <md xml:id="ch3-eq-160">\int \frac{dx}{\sqrt{X}} = \frac{1}{\sqrt{c}}\log \left(\sqrt{X} + x\sqrt{c} + \frac{b}{2\sqrt{c}}\right), \text{ if } c \gt 0. \tag{160}</md>
+        </p>
+
+        <!-- Original: formula 161 -->
+        <p>
+            <md xml:id="ch3-eq-161">\int \frac{dx}{\sqrt{X}} = \frac{-1}{\sqrt{-c}}\sin^{-1}\left(\frac{2cx + b}{\sqrt{-q}}\right), \text{ or } \frac{1}{\sqrt{c}}\sinh^{-1}\left(\frac{2cx + b}{\sqrt{q}}\right). \tag{161}</md>
+        </p>
+
+        <!-- page 24 (PDF 28) -->
+        <!-- Original: formula 162 -->
+        <p>
+            <md xml:id="ch3-eq-162">\int \frac{dx}{X\sqrt{X}} = \frac{2(2cx + b)}{q\sqrt{X}}. \tag{162}</md>
+        </p>
+
+        <!-- Original: formula 163 -->
+        <p>
+            <md xml:id="ch3-eq-163">\int \frac{dx}{X^2\sqrt{X}} = \frac{2(2cx + b)}{3q\sqrt{X}}\left(\frac{1}{X} + 2k\right). \tag{163}</md>
+        </p>
+
+        <!-- Original: formula 164 -->
+        <p>
+            <md xml:id="ch3-eq-164">\int \frac{dx}{X^n\sqrt{X}} = \frac{2(2cx + b)\sqrt{X}}{(2n - 1)qX^n} + \frac{2k(n - 1)}{2n - 1}\int \frac{dx}{X^{n-1}\sqrt{X}}. \tag{164}</md>
+        </p>
+
+        <!-- Original: formula 165 -->
+        <p>
+            <md xml:id="ch3-eq-165">\int \sqrt{X}\, dx = \frac{(2cx + b)\sqrt{X}}{4c} + \frac{1}{2k}\int \frac{dx}{\sqrt{X}}. \tag{165}</md>
+        </p>
+
+        <!-- Original: formula 166 -->
+        <p>
+            <md xml:id="ch3-eq-166">\int X\sqrt{X}\, dx = \frac{(2cx + b)\sqrt{X}}{8c}\left(X + \frac{3}{2k}\right) + \frac{3}{8k^2}\int \frac{dx}{\sqrt{X}}. \tag{166}</md>
+        </p>
+
+        <!-- Original: formula 167 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-167">\int X^2\sqrt{X}\, dx \amp \tag{167}</mrow>
+                <mrow>\amp = \frac{(2cx + b)\sqrt{X}}{12c}\left(X^2 + \frac{5X}{4k} + \frac{15}{8k^2}\right) + \frac{5}{16k^3}\int \frac{dx}{\sqrt{X}}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 168 -->
+        <p>
+            <md xml:id="ch3-eq-168">\int X^n\sqrt{X}\, dx = \frac{(2cx + b)X^n\sqrt{X}}{4(n + 1)c} + \frac{2n + 1}{2(n + 1)k}\int \frac{X^n\, dx}{\sqrt{X}}. \tag{168}</md>
+        </p>
+
+        <!-- Original: formula 169 -->
+        <p>
+            <md xml:id="ch3-eq-169">\int \frac{x\, dx}{\sqrt{X}} = \frac{\sqrt{X}}{c} - \frac{b}{2c}\int \frac{dx}{\sqrt{X}}. \tag{169}</md>
+        </p>
+
+        <!-- Original: formula 170 -->
+        <p>
+            <md xml:id="ch3-eq-170">\int \frac{x\, dx}{X\sqrt{X}} = -\frac{2(bx + 2a)}{q\sqrt{X}}. \tag{170}</md>
+        </p>
+
+        <!-- Original: formula 171 -->
+        <p>
+            <md xml:id="ch3-eq-171">\int \frac{x\, dx}{X^n\sqrt{X}} = -\frac{\sqrt{X}}{(2n - 1)cX^n} - \frac{b}{2c}\int \frac{dx}{X^n\sqrt{X}}. \tag{171}</md>
+        </p>
+
+        <!-- Original: formula 172 -->
+        <p>
+            <md xml:id="ch3-eq-172">\int \frac{x^2\, dx}{\sqrt{X}} = \left(\frac{x}{2c} - \frac{3b}{4c^2}\right)\sqrt{X} + \frac{3b^2 - 4ac}{8c^2}\int \frac{dx}{\sqrt{X}}. \tag{172}</md>
+        </p>
+
+        <!-- Original: formula 173 -->
+        <p>
+            <md xml:id="ch3-eq-173">\int \frac{x^2\, dx}{X\sqrt{X}} = \frac{(2b^2 - 4ac)x + 2ab}{cq\sqrt{X}} + \frac{1}{c}\int \frac{dx}{\sqrt{X}}. \tag{173}</md>
+        </p>
+
+        <!-- page 25 (PDF 29) -->
+        <!-- Original: formula 174 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-174">\int \frac{x^2\, dx}{X^n\sqrt{X}} \amp \tag{174}</mrow>
+                <mrow>\amp = \frac{(2b^2 - 4ac)x + 2ab}{(2n - 1)cqX^{n-1}\sqrt{X}} + \frac{4ac + (2n - 3)b^2}{(2n - 1)cq}\int \frac{dx}{X^{n-1}\sqrt{X}}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 175 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-175">\int \frac{x^3\, dx}{\sqrt{X}} \amp \tag{175}</mrow>
+                <mrow>\amp = \left(\frac{x^2}{3c} - \frac{5bx}{12c^2} + \frac{5b^2}{8c^3} - \frac{2a}{3c^2}\right)\sqrt{X} + \left(\frac{3ab}{4c^2} - \frac{5b^3}{16c^3}\right)\int \frac{dx}{\sqrt{X}}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 176 -->
+        <p>
+            <md xml:id="ch3-eq-176">\int x\sqrt{X}\, dx = \frac{X\sqrt{X}}{3c} - \frac{b}{2c}\int \sqrt{X}\, dx. \tag{176}</md>
+        </p>
+
+        <!-- Original: formula 177 -->
+        <p>
+            <md xml:id="ch3-eq-177">\int xX\sqrt{X}\, dx = \frac{X^2\sqrt{X}}{5c} - \frac{b}{2c}\int X\sqrt{X}\, dx. \tag{177}</md>
+        </p>
+
+        <!-- Original: formula 178 -->
+        <p>
+            <md xml:id="ch3-eq-178">\int \frac{xX^n\, dx}{\sqrt{X}} = \frac{X^n\sqrt{X}}{(2n + 1)c} - \frac{b}{2c}\int \frac{X^n\, dx}{\sqrt{X}}. \tag{178}</md>
+        </p>
+
+        <!-- Original: formula 179 -->
+        <p>
+            <md xml:id="ch3-eq-179">\int x^2\sqrt{X}\, dx = \left(x - \frac{5b}{6c}\right)\frac{X\sqrt{X}}{4c} + \frac{5b^2 - 4ac}{16c^2}\int \sqrt{X}\, dx. \tag{179}</md>
+        </p>
+
+        <!-- Original: formula 180 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-180">\int \frac{x^2X^n\, dx}{\sqrt{X}} \amp = \frac{xX^n\sqrt{X}}{2(n + 1)c} - \frac{(2n + 3)b}{4(n + 1)c}\int \frac{xX^n\, dx}{\sqrt{X}} \tag{180}</mrow>
+                <mrow>\amp \qquad - \frac{a}{2(n + 1)c}\int \frac{X^n\, dx}{\sqrt{X}}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 181 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-181">\int x^3\sqrt{X}\, dx \amp = \left(x^2 - \frac{7bx}{8c} + \frac{35b^2}{48c^2} - \frac{2a}{3c}\right)\frac{X\sqrt{X}}{5c} \tag{181}</mrow>
+                <mrow>\amp \qquad + \left(\frac{3ab}{8c^2} - \frac{7b^3}{32c^3}\right)\int \sqrt{X}\, dx.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 182 -->
+        <p>
+            <md xml:id="ch3-eq-182">\int \frac{dx}{x\sqrt{X}} = -\frac{1}{\sqrt{a}}\log \left(\frac{\sqrt{X} + \sqrt{a}}{x} + \frac{b}{2\sqrt{a}}\right), \text{ if } a \gt 0. \tag{182}</md>
+        </p>
+
+        <!-- page 26 (PDF 30) -->
+        <!-- Original: formula 183 -->
+        <p>
+            <md xml:id="ch3-eq-183">\int \frac{dx}{x\sqrt{X}} = \frac{1}{\sqrt{-a}}\sin^{-1}\left(\frac{bx + 2a}{x\sqrt{-q}}\right), \text{ or } \frac{-1}{\sqrt{a}}\sinh^{-1}\frac{2a + bx}{x\sqrt{q}}. \tag{183}</md>
+        </p>
+
+        <!-- Original: formula 184 -->
+        <!-- The b of the denominator bx is broken (zoom p30b); read as b. -->
+        <p>
+            <md xml:id="ch3-eq-184">\int \frac{dx}{x\sqrt{X}} = -\frac{2\sqrt{X}}{bx}, \text{ if } a = 0. \tag{184}</md>
+        </p>
+
+        <!-- Original: formula 185 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-185">\int \frac{dx}{xX^n\sqrt{X}} \amp \tag{185}</mrow>
+                <mrow>\amp = \frac{\sqrt{X}}{(2n - 1)aX^n} + \frac{1}{a}\int \frac{dx}{xX^{n-1}\sqrt{X}} - \frac{b}{2a}\int \frac{dx}{X^n\sqrt{X}}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 186 -->
+        <p>
+            <md xml:id="ch3-eq-186">\int \frac{dx}{x^2\sqrt{X}} = -\frac{\sqrt{X}}{ax} - \frac{b}{2a}\int \frac{dx}{x\sqrt{X}}. \tag{186}</md>
+        </p>
+
+        <!-- Original: formula 187 -->
+        <p>
+            <md xml:id="ch3-eq-187">\int \frac{\sqrt{X}\, dx}{x} = \sqrt{X} + \frac{b}{2}\int \frac{dx}{\sqrt{X}} + a\int \frac{dx}{x\sqrt{X}}. \tag{187}</md>
+        </p>
+
+        <!-- Original: formula 188 -->
+        <p>
+            <md xml:id="ch3-eq-188">\int \frac{X^n\, dx}{x\sqrt{X}} = \frac{X^n}{(2n - 1)\sqrt{X}} + a\int \frac{X^{n-1}\, dx}{x\sqrt{X}} + \frac{b}{2}\int \frac{X^{n-1}\, dx}{\sqrt{X}}. \tag{188}</md>
+        </p>
+
+        <!-- Original: formula 189 -->
+        <!-- A speck above the second integral sign is not a mark of the formula. -->
+        <p>
+            <md xml:id="ch3-eq-189">\int \frac{\sqrt{X}\, dx}{x^2} = -\frac{\sqrt{X}}{x} + \frac{b}{2}\int \frac{dx}{x\sqrt{X}} + c\int \frac{dx}{\sqrt{X}}. \tag{189}</md>
+        </p>
+
+        <!-- Original: formula 190 -->
+        <p>
+            <md xml:id="ch3-eq-190">\int \frac{x^m\, dx}{X^n\sqrt{X}} = \frac{1}{c}\int \frac{x^{m-2}\, dx}{X^{n-1}\sqrt{X}} - \frac{b}{c}\int \frac{x^{m-1}\, dx}{X^n\sqrt{X}} - \frac{a}{c}\int \frac{x^{m-2}\, dx}{X^n\sqrt{X}}. \tag{190}</md>
+        </p>
+
+        <!-- Original: formula 191 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-191">\int \frac{x^mX^n\, dx}{\sqrt{X}} \amp = \frac{x^{m-1}X^n\sqrt{X}}{(2n + m)c} - \frac{(2n + 2m - 1)b}{2c(2n + m)}\int \frac{x^{m-1}X^n\, dx}{\sqrt{X}} \tag{191}</mrow>
+                <mrow>\amp \qquad - \frac{(m - 1)a}{(2n + m)c}\int \frac{x^{m-2}X^n\, dx}{\sqrt{X}}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 192 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-192">\int \frac{dx}{x^mX^n\sqrt{X}} \amp \tag{192}</mrow>
+                <mrow>\amp = -\frac{\sqrt{X}}{(m - 1)ax^{m-1}X^n} - \frac{(2n + 2m - 3)b}{2a(m - 1)}\int \frac{dx}{x^{m-1}X^n\sqrt{X}}</mrow>
+                <mrow>\amp \qquad - \frac{(2n + m - 2)c}{(m - 1)a}\int \frac{dx}{x^{m-2}X^n\sqrt{X}}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 27 (PDF 31) -->
+        <!-- Original: formula 193 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-193">\int \frac{X^n\, dx}{x^m\sqrt{X}} \amp = -\frac{X^{n-1}\sqrt{X}}{(m - 1)x^{m-1}} + \frac{(2n - 1)b}{2(m - 1)}\int \frac{X^{n-1}\, dx}{x^{m-1}\sqrt{X}} \tag{193}</mrow>
+                <mrow>\amp \qquad + \frac{(2n - 1)c}{m - 1}\int \frac{X^{n-1}\, dx}{x^{m-2}\sqrt{X}}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 194 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-194">\int f(x, \sqrt{(x - a)(x - b)})\, dx \amp \tag{194}</mrow>
+                <mrow>\amp = 2(a - b)\int f\left\{\frac{bu^2 - a}{u^2 - 1}, \frac{u(b - a)}{u^2 - 1}\right\}\frac{u\, du}{(u^2 - 1)^2},</mrow>
+            </md>
+            where <m>u^2(x - b) = x - a</m>.
+        </p>
+    </section>
+
+    <!-- Original: E. Expressions Involving Products of Powers of (a' + b'x) and sqrt(a + bx + cx^2) -->
+    <section xml:id="ch3-section-e">
+        <title>Expressions Involving Products of Powers of <m>(a' + b'x)</m> and <m>\sqrt{a + bx + cx^2}</m></title>
+
+        <p>
+            Let <m>X = a + bx + cx^2</m>, <m>v = a' + b'x</m>, <m>q = 4ac - b^2</m>,
+            <md>\beta = bb' - 2a'c, \qquad k = ab'^2 - a'bb' + ca'^2, \text{ then}</md>
+        </p>
+
+        <!-- Original: formula 195 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-195">\int \frac{dx}{v\sqrt{X}} \amp = \frac{1}{\sqrt{k}}\log \frac{2k + \beta v - 2b'\sqrt{kX}}{v} \tag{195}</mrow>
+                <mrow>\amp = \frac{1}{\sqrt{-k}}\tan^{-1}\frac{2k + \beta v}{2b'\sqrt{-kX}}</mrow>
+                <mrow>\amp = \frac{1}{\sqrt{-k}}\sin^{-1}\frac{2k + \beta v}{b'v\sqrt{-q}}, \text{ if } k \neq 0.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 196 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-196">\int \frac{dx}{v\sqrt{X}} = -\frac{2b'\sqrt{X}}{\beta v}, \text{ if } k = 0: \tag{196}</mrow>
+                <mrow>\text{thus, } \int \frac{dx}{(x \pm 1)\sqrt{x^2 - 1}} = \pm\sqrt{\frac{x \mp 1}{x \pm 1}}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 197 -->
+        <p>
+            <md xml:id="ch3-eq-197">\int \frac{dx}{v^2\sqrt{X}} = -\frac{b'\sqrt{X}}{kv} - \frac{\beta}{2k}\int \frac{dx}{v\sqrt{X}}. \tag{197}</md>
+        </p>
+
+        <!-- Original: formula 198 -->
+        <p>
+            <md xml:id="ch3-eq-198">\int \frac{dx}{v^2\sqrt{X}} = -\frac{2b'\sqrt{X}}{3\beta v^2} - \frac{2c}{3\beta}\int \frac{dx}{v\sqrt{X}}, \text{ if } k = 0. \tag{198}</md>
+        </p>
+
+        <!-- page 28 (PDF 32) -->
+        <!-- Original: formula 199 -->
+        <p>
+            <md xml:id="ch3-eq-199">\int \frac{dx}{vX\sqrt{X}} = \frac{1}{k}\left(\frac{b'}{\sqrt{X}} - \tfrac{1}{2}\beta\int \frac{dx}{X\sqrt{X}} + b'^2\int \frac{dx}{v\sqrt{X}}\right). \tag{199}</md>
+        </p>
+
+        <!-- Original: formula 200 -->
+        <p>
+            <md xml:id="ch3-eq-200">\int \frac{v\, dx}{X\sqrt{X}} = -\frac{2(2k + \beta v)}{b'q\sqrt{X}}. \tag{200}</md>
+        </p>
+
+        <!-- Original: formula 201 -->
+        <p>
+            <md xml:id="ch3-eq-201">\int \frac{v\, dx}{\sqrt{X}} = \frac{b'\sqrt{X}}{c} - \frac{\beta}{2c}\int \frac{dx}{\sqrt{X}}. \tag{201}</md>
+        </p>
+
+        <!-- Original: formula 202 -->
+        <p>
+            <md xml:id="ch3-eq-202">\int v\sqrt{X}\, dx = \frac{b'X\sqrt{X}}{3c} - \frac{\beta}{2c}\int \sqrt{X}\, dx. \tag{202}</md>
+        </p>
+
+        <!-- Original: formula 203 -->
+        <p>
+            <md xml:id="ch3-eq-203">\int \frac{v\, dx}{X^n\sqrt{X}} = -\frac{b'\sqrt{X}}{(2n - 1)cX^n} - \frac{\beta}{2c}\int \frac{dx}{X^n\sqrt{X}}. \tag{203}</md>
+        </p>
+
+        <!-- Original: formula 204 -->
+        <p>
+            <md xml:id="ch3-eq-204">\int \frac{vX^n\, dx}{\sqrt{X}} = \frac{b'X^n\sqrt{X}}{(2n + 1)c} - \frac{\beta}{2c}\int \frac{X^n\, dx}{\sqrt{X}}. \tag{204}</md>
+        </p>
+
+        <!-- Original: formula 205 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-205">\int \frac{dx}{v^m\sqrt{X}} \amp = -\frac{b'\sqrt{X}}{(m - 1)kv^{m-1}} - \frac{(2m - 3)\beta}{2(m - 1)k}\int \frac{dx}{v^{m-1}\sqrt{X}} \tag{205}</mrow>
+                <mrow>\amp \qquad - \frac{(m - 2)c}{(m - 1)k}\int \frac{dx}{v^{m-2}\sqrt{X}}, \text{ if } k \neq 0.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 206 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-206">\int \frac{dx}{v^m\sqrt{X}} \amp = -\frac{2b'\sqrt{X}}{(2m - 1)\beta v^m} \tag{206}</mrow>
+                <mrow>\amp \qquad - \frac{2(m - 1)c}{(2m - 1)\beta}\int \frac{dx}{v^{m-1}\sqrt{X}}, \text{ if } k = 0.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 207 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-207">\int \frac{\sqrt{X}\, dx}{v^m} \amp = -\frac{b'X\sqrt{X}}{(m - 1)kv^{m-1}} - \frac{(2m - 5)\beta}{2(m - 1)k}\int \frac{\sqrt{X}\, dx}{v^{m-1}} \tag{207}</mrow>
+                <mrow>\amp \qquad - \frac{(m - 4)c}{(m - 1)k}\int \frac{\sqrt{X}\, dx}{v^{m-2}}</mrow>
+                <mrow>\amp = \frac{1}{(m - 1)b'^2}\left(-\frac{b'\sqrt{X}}{v^{m-1}} + \tfrac{1}{2}\beta\int \frac{dx}{v^{m-1}\sqrt{X}} + c\int \frac{dx}{v^{m-2}\sqrt{X}}\right)</mrow>
+                <mrow>\amp = \frac{1}{(m - 2)b'^2}\left(-\frac{b'\sqrt{X}}{v^{m-1}} - k\int \frac{dx}{v^m\sqrt{X}} - \tfrac{1}{2}\beta\int \frac{dx}{v^{m-1}\sqrt{X}}\right).</mrow>
+            </md>
+        </p>
+
+        <!-- page 29 (PDF 33) -->
+        <!-- Original: formula 208 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-208">\int v^m\sqrt{X}\, dx \amp = \frac{1}{(m + 2)c}\biggl(b'v^{m-1}X\sqrt{X} \tag{208}</mrow>
+                <mrow>\amp \qquad - (m + \tfrac{1}{2})\beta\int v^{m-1}\sqrt{X}\, dx - (m - 1)k\int v^{m-2}\sqrt{X}\, dx\biggr).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 209 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-209">\int \frac{dx}{v^mX^n\sqrt{X}} \amp \tag{209}</mrow>
+                <mrow>\amp = -\frac{1}{(m - 1)k}\biggl(\frac{b'\sqrt{X}}{v^{m-1}X^n} + (m + n - \tfrac{3}{2})\beta\int \frac{dx}{v^{m-1}X^n\sqrt{X}}</mrow>
+                <mrow>\amp \qquad + (m + 2n - 2)c\int \frac{dx}{v^{m-2}X^n\sqrt{X}}\biggr), \text{ if } k \neq 0.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 210 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-210">\int \frac{dx}{v^mX^n\sqrt{X}} \amp = \frac{-2}{(2m + 2n - 1)\beta}\biggl(\frac{b'\sqrt{X}}{v^mX^n} \tag{210}</mrow>
+                <mrow>\amp \qquad + (m + 2n - 1)c\int \frac{dx}{v^{m-1}X^n\sqrt{X}}\biggr), \text{ if } k = 0.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 211 -->
+        <!-- The minus of v^{m-1} in the second part is broken; read as m - 1. -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-211">\int \frac{X^n\, dx}{v^m\sqrt{X}} \amp \tag{211}</mrow>
+                <mrow>\amp = -\frac{1}{(m - 1)k}\biggl(\frac{b'X^n\sqrt{X}}{v^{m-1}} + (m - n - \tfrac{3}{2})\beta\int \frac{X^n\, dx}{v^{m-1}\sqrt{X}}</mrow>
+                <mrow>\amp \qquad + (m - 2n - 2)c\int \frac{X^n\, dx}{v^{m-2}\sqrt{X}}\biggr)</mrow>
+                <mrow>\amp = -\frac{1}{(m - 2n)b'^2}\biggl(\frac{b'X^{n-1}\sqrt{X}}{v^{m-1}} + (2n - 1)k\int \frac{X^{n-1}\, dx}{v^m\sqrt{X}}</mrow>
+                <mrow>\amp \qquad + (n - \tfrac{1}{2})\beta\int \frac{X^{n-1}\, dx}{v^{m-1}\sqrt{X}}\biggr)</mrow>
+                <mrow>\amp = \frac{1}{(m - 1)b'^2}\biggl(-\frac{b'X^{n-1}\sqrt{X}}{v^{m-1}} + (n - \tfrac{1}{2})\beta\int \frac{X^{n-1}\, dx}{v^{m-1}\sqrt{X}}</mrow>
+                <mrow>\amp \qquad + (2n - 1)c\int \frac{X^{n-1}\, dx}{v^{m-2}\sqrt{X}}\biggr).</mrow>
+            </md>
+        </p>
+
+        <!-- page 30 (PDF 34) -->
+        <!-- Original: formula 212 -->
+        <!-- No period at the end on the page. -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-212">\int \frac{v^mX^n\, dx}{\sqrt{X}} \amp = \frac{1}{(m + 2n)c}\biggl(b'v^{m-1}X^n\sqrt{X} \tag{212}</mrow>
+                <mrow>\amp \qquad - (m + n - \tfrac{1}{2})\beta\int \frac{v^{m-1}X^n\, dx}{\sqrt{X}} - (m - 1)k\int \frac{v^{m-2}X^n\, dx}{\sqrt{X}}\biggr)</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 213 -->
+        <p>
+            <md>
+                <mrow xml:id="ch3-eq-213">\int \frac{v^m\, dx}{X^n\sqrt{X}} \amp = \frac{1}{(m - 2n)c}\biggl(\frac{b'v^{m-1}\sqrt{X}}{X^n} \tag{213}</mrow>
+                <mrow>\amp \qquad - (m - n - \tfrac{1}{2})\beta\int \frac{v^{m-1}\, dx}{X^n\sqrt{X}} - (m - 1)k\int \frac{v^{m-2}\, dx}{X^n\sqrt{X}}\biggr).</mrow>
+            </md>
+        </p>
+
+        <!-- A short horizontal rule is printed here, separating formula 213 from the unnumbered identities that end the chapter. -->
+        <!-- No period at the end of the first identity on the page. -->
+        <p>
+            <md>\frac{1}{(x + a)(x + b)\sqrt{X}} = \frac{1}{(b - a)(x + a)\sqrt{X}} + \frac{1}{(a - b)(x + b)\sqrt{X}}</md>
+            <md>
+                <mrow>\frac{1}{\sqrt{a + bx + cx^2} \pm \sqrt{a' + b'x + c'x^2}} \amp </mrow>
+                <mrow>\amp = \frac{\sqrt{a + bx + cx^2} \mp \sqrt{a' + b'x + c'x^2}}{a - a' + (b - b')x + (c - c')x^2}.</mrow>
+            </md>
+            <md>\frac{\sqrt{X}}{(x + a)(x + b)} = \frac{\sqrt{X}}{(b - a)(x + a)} + \frac{\sqrt{X}}{(a - b)(x + b)}.</md>
+            <md>\frac{(x + a)\sqrt{X}}{x + b} = \sqrt{X} + \frac{(a - b)\sqrt{X}}{x + b}.</md>
+            <md>\int \sqrt{\frac{ax^2 + b}{a'x^2 + b'}}\, dx \text{ is an elliptic integral.}</md>
+            <md>\int \frac{x\sqrt{a + bx^2}}{\sqrt{a' + b'x^2}}\, dx = \frac{1}{b'\sqrt{b'}}\int \sqrt{ab' - a'b + by^2}\cdot dy,</md>
+            where
+            <md>y^2 = a' + b'x^2.</md>
+        </p>
+    </section>
 </chapter>
