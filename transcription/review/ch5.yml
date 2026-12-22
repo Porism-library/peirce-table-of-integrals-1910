@@ -1,0 +1,3 @@
+entry: ch5
+decisions: []
+summary: "The only reviewer findings file found (findings-claude.yml) reports no findings for pp. 39-65, so there was nothing to settle and the transcription is unchanged. findings-codex.yml and findings-checks.yml are not present. Bash was unavailable, so the folder could not be listed and no extra scan check was made."
