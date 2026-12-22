@@ -14,6 +14,12 @@
             \newcommand{\ctnh}{\operatorname{ctnh}}
             \newcommand{\sech}{\operatorname{sech}}
             \newcommand{\csch}{\operatorname{csch}}
+            \newcommand{\gd}{\operatorname{gd}}
+            \newcommand{\am}{\operatorname{am}}
+            \newcommand{\sn}{\operatorname{sn}}
+            \newcommand{\cn}{\operatorname{cn}}
+            \newcommand{\dn}{\operatorname{dn}}
+            \newcommand{\tn}{\operatorname{tn}}
         </macros>
     </docinfo>
 
