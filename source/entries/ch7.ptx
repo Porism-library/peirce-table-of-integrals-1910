@@ -1,8 +1,427 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VII. Elliptic integrals -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 66 (PDF 70) -->
     <title>Elliptic integrals</title>
+
+    <!-- Unnumbered definitions at the head of the chapter (p. 66). -->
     <p>
-        Not yet transcribed (printed pages 66-72).
+        <md>
+            <mrow>F(\phi,\, k) \equiv \int_0^\phi \frac{d\theta}{\sqrt{1 - k^2\sin^2\theta}} \equiv \int_0^x \frac{dz}{\sqrt{1 - z^2}\,\sqrt{1 - k^2z^2}} \equiv u,</mrow>
+            <mrow>\text{where } k^2 \lt 1,\ x = \sin\phi.</mrow>
+        </md>
+        <md>
+            <mrow>E(\phi,\, k) \equiv \int_0^\phi \sqrt{1 - k^2\sin^2\theta}\cdot d\theta.</mrow>
+        </md>
+        <md>
+            <mrow>\Pi\,(\phi,\, n,\, k) \equiv \int_0^\phi \frac{d\theta}{(1 + n\sin^2\theta)\,\sqrt{1 - k^2\sin^2\theta}}.</mrow>
+        </md>
+        <md>
+            <mrow>\phi \equiv \operatorname{am} u,\ \sin\phi \equiv x \equiv \operatorname{sn} u,\ \cos\phi \equiv \sqrt{1 - x^2} \equiv \operatorname{cn} u,\ \tan\phi \equiv \operatorname{tn} u,</mrow>
+            <mrow>\Delta\phi \equiv \sqrt{1 - k^2\sin^2\phi} \equiv \sqrt{1 - k^2x^2} \equiv \operatorname{dn} u,\ k'^2 \equiv 1 - k^2.</mrow>
+        </md>
+        <md>
+            <mrow>u \amp\equiv \operatorname{am}^{-1}(\phi,\, k) \equiv \operatorname{sn}^{-1}(x,\, k) \equiv \operatorname{cn}^{-1}(\sqrt{1 - x^2},\, k)</mrow>
+            <mrow>\amp\equiv \operatorname{dn}^{-1}(\sqrt{1 - k^2x^2},\, k).</mrow>
+        </md>
+        <md>
+            <mrow>K \equiv F(\tfrac{1}{2}\pi,\, k),\ K' \equiv F(\tfrac{1}{2}\pi,\, k'),\ E \equiv E(\tfrac{1}{2}\pi,\, k),\ E' \equiv E(\tfrac{1}{2}\pi,\, k').</mrow>
+        </md>
+        <md>
+            <mrow>\text{If } k_0 = \frac{2\,k^{\frac{1}{2}}}{1 + k} \text{ and } \tan\phi \equiv \frac{\sin 2\,\omega}{k + \cos 2\,\omega},</mrow>
+        </md>
+        <md>
+            <mrow>F(\phi,\, k) \equiv \frac{2}{1 + k}\,F(\omega,\, k_0).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 524 -->
+    <!-- The mark after "if k^2 < 1" is a comma, perhaps with a speck above it (zoom p70f, 600 dpi); read as the comma of 525. -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-524">\int_0^{\frac{\pi}{2}} \frac{d\theta}{\sqrt{1 - k^2\sin^2\theta}} \tag{524}</mrow>
+            <mrow>= \frac{\pi}{2}\left[1 + (\tfrac{1}{2})^2k^2 + \left(\frac{1\cdot 3}{2\cdot 4}\right)^2 k^4 + \left(\frac{1\cdot 3\cdot 5}{2\cdot 4\cdot 6}\right)^2 k^6 + \cdots\right], \text{ if } k^2 \lt 1,</mrow>
+            <mrow>= K.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 525 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-525">\int_0^{\frac{\pi}{2}} \sqrt{1 - k^2\sin^2\theta}\cdot d\theta \tag{525}</mrow>
+            <mrow>= \frac{\pi}{2}\left[1 - (\tfrac{1}{2})^2k^2 - \left(\frac{1\cdot 3}{2\cdot 4}\right)^2 \frac{k^4}{3} - \left(\frac{1\cdot 3\cdot 5}{2\cdot 4\cdot 6}\right)^2 \frac{k^6}{5} - \cdots\right], \text{ if } k^2 \lt 1,</mrow>
+            <mrow>= E.</mrow>
+        </md>
+    </p>
+
+    <!-- page 67 (PDF 71) -->
+    <!-- Original: formula 526 -->
+    <!-- A speck stands at the left of the second line (zoom p71a): not transcribed. -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-526">\int_0^\phi \frac{d\theta}{\sqrt{1 - k^2\sin^2\theta}} \amp = \frac{2}{\pi}\,\phi\cdot K - \sin\phi\cos\phi\left[\frac{1\cdot 1}{2\cdot 2}\,k^2\right. \tag{526}</mrow>
+            <mrow>\amp \qquad \left. + \frac{1\cdot 3}{2\cdot 4}\,A_4k^4 + \frac{1\cdot 3\cdot 5}{2\cdot 4\cdot 6}\,A_6k^6 + \cdots\right]</mrow>
+            <mrow>\amp = F(\phi,\, k),</mrow>
+        </md>
+        <md>
+            <mrow>\text{where } A_4 \equiv \tfrac{1}{4}\sin^2\phi + \frac{3}{2\cdot 4},\ A_6 \equiv \tfrac{1}{6}\sin^4\phi + \frac{5}{6\cdot 4}\sin^2\phi + \frac{5\cdot 3}{6\cdot 4\cdot 2},</mrow>
+            <mrow>A_8 \equiv \tfrac{1}{8}\sin^6\phi + \frac{7}{8\cdot 6}\sin^4\phi + \frac{7\cdot 5}{8\cdot 6\cdot 4}\sin^2\phi + \frac{7\cdot 5\cdot 3}{8\cdot 6\cdot 4\cdot 2}, \text{ etc.}</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 527 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-527">\int_0^\phi \sqrt{1 - k^2\sin^2\theta}\cdot d\theta \amp = \frac{2}{\pi}\,\phi\cdot E + \sin\phi\cos\phi\left[\frac{1\cdot 1}{2\cdot 2}\,k^2\right. \tag{527}</mrow>
+            <mrow>\amp \qquad \left. + \frac{1}{2\cdot 4}\,k^4A_4 + \frac{1\cdot 3}{2\cdot 4\cdot 6}\,k^6A_6 + \cdots\right]</mrow>
+            <mrow>\amp = E(\phi,\, k).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 528 (with the footnote mark "*") -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-528">\int_0^x \frac{dx}{\sqrt{(1 - x^2)\,(1 - k^2x^2)}} \amp = \operatorname{sn}^{-1}(x,\, k) \tag{528}</mrow>
+            <mrow>\amp = F(\sin^{-1}x,\, k). \qquad 0 \lt x \lt 1.</mrow>
+        </md>
+        <fn xml:id="ch7-fn-1">The next forty-two integrals are copied in order from a class-room list of Prof. W. E. Byerly.</fn>
+    </p>
+
+    <!-- Original: formula 529 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-529">\int_x^1 \frac{dx}{\sqrt{(1 - x^2)\,(k'^2 + k^2x^2)}} = \operatorname{cn}^{-1}(x,\, k) \tag{529}</mrow>
+            <mrow>= F(\cos^{-1}x,\, k) = \operatorname{sn}^{-1}(\sqrt{1 - x^2},\, k). \qquad 0 \lt x \lt 1.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 530 -->
+    <!-- Here and below, the period after a large closing parenthesis is printed raised, at mid-height; read as a period. -->
+    <!-- As printed: the condition reads "0 < x < 1" (zoom p71e). -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-530">\int_x^1 \frac{dx}{\sqrt{(1 - x^2)\,(x^2 - k'^2)}} = \operatorname{dn}^{-1}(x,\, k) \tag{530}</mrow>
+            <mrow>= F(\Delta^{-1}x,\, k) = \operatorname{sn}^{-1}\left(\frac{1}{k}\sqrt{1 - x^2},\, k\right). \qquad 0 \lt x \lt 1.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 531 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-531">\int_0^x \frac{dx}{\sqrt{(1 + x^2)\,(1 + k'^2x^2)}} = \operatorname{tn}^{-1}(x,\, k) \tag{531}</mrow>
+            <mrow>= F(\tan^{-1}x,\, k) = \operatorname{sn}^{-1}\left(\frac{x}{\sqrt{1 + x^2}},\, k\right). \qquad 0 \lt x \lt 1.</mrow>
+        </md>
+    </p>
+
+    <!-- page 68 (PDF 72) -->
+    <!-- Original: formula 532 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-532">\int_0^x \frac{dx}{\sqrt{x\,(1 - x)\,(1 - k^2x)}} \amp = 2\operatorname{sn}^{-1}(\sqrt{x},\, k) \tag{532}</mrow>
+            <mrow>\amp = 2\,F(\sin^{-1}\sqrt{x},\, k). \quad 0 \lt x \lt 1.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 533 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-533">\int_x^1 \frac{dx}{\sqrt{x\,(1 - x)\,(k'^2 + k^2x)}} = 2\operatorname{cn}^{-1}(\sqrt{x},\, k) \tag{533}</mrow>
+            <mrow>= 2\,F(\cos^{-1}\sqrt{x},\, k) = 2\operatorname{sn}^{-1}(\sqrt{1 - x},\, k). \quad 0 \lt x \lt 1.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 534 -->
+    <!-- As printed: the condition reads "0 < x < 1" (zoom p72b). -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-534">\int_x^1 \frac{dx}{\sqrt{x\,(1 - x)\,(x - k'^2)}} = 2\operatorname{dn}^{-1}(\sqrt{x},\, k) \tag{534}</mrow>
+            <mrow>= 2\,F(\Delta^{-1}\sqrt{x},\, k) = 2\operatorname{sn}^{-1}\left(\frac{1}{k}\sqrt{1 - x},\, k\right). \quad 0 \lt x \lt 1.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 535 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-535">\int_0^x \frac{dx}{\sqrt{(1 + x)\,(1 + k'^2x)}} = 2\operatorname{tn}^{-1}(\sqrt{x},\, k) \tag{535}</mrow>
+            <mrow>= 2\,F(\tan^{-1}\sqrt{x},\, k) = 2\operatorname{sn}^{-1}\left(\sqrt{\frac{x}{1 + x}},\, k\right). \quad 0 \lt x \lt 1.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 536 -->
+    <p>
+        <md xml:id="ch7-eq-536">\int_0^x \frac{dx}{\sqrt{(a^2 - x^2)\,(b^2 - x^2)}} = \frac{1}{a}\operatorname{sn}^{-1}\left(\frac{x}{b},\, \frac{b}{a}\right). \qquad a \gt b \gt x \gt 0. \tag{536}</md>
+    </p>
+
+    <!-- Original: formula 537 -->
+    <p>
+        <md xml:id="ch7-eq-537">\int_x^\infty \frac{dx}{\sqrt{(x^2 - a^2)\,(x^2 - b^2)}} = \frac{1}{a}\operatorname{sn}^{-1}\left(\frac{a}{x},\, \frac{b}{a}\right). \qquad x \gt a \gt b. \tag{537}</md>
+    </p>
+
+    <!-- Original: formula 538 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-538">\int_x^b \frac{dx}{\sqrt{(a^2 + x^2)\,(b^2 - x^2)}} \tag{538}</mrow>
+            <mrow>\qquad = \frac{1}{\sqrt{a^2 + b^2}}\operatorname{cn}^{-1}\left(\frac{x}{b},\, \frac{b}{\sqrt{a^2 + b^2}}\right). \qquad b \gt x \gt 0.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 539 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-539">\int_b^x \frac{dx}{\sqrt{(a^2 + x^2)\,(x^2 - b^2)}} \tag{539}</mrow>
+            <mrow>\qquad = \frac{1}{\sqrt{a^2 + b^2}}\operatorname{cn}^{-1}\left(\frac{b}{x},\, \frac{a}{\sqrt{a^2 + b^2}}\right). \qquad x \gt b \gt 0.</mrow>
+        </md>
+    </p>
+
+    <!-- page 69 (PDF 73) -->
+    <!-- Original: formula 540 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-540">\int_x^a \frac{dx}{\sqrt{(a^2 - x^2)\,(x^2 - b^2)}} \tag{540}</mrow>
+            <mrow>\qquad = \frac{1}{a}\operatorname{sn}^{-1}\left(\sqrt{\frac{a^2 - x^2}{a^2 - b^2}},\ \sqrt{\frac{a^2 - b^2}{a^2}}\right). \qquad a \gt x \gt b.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 541 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-541">\int_0^x \frac{dx}{\sqrt{(x^2 + a^2)\,(x^2 + b^2)}} \tag{541}</mrow>
+            <mrow>\qquad = \frac{1}{a}\operatorname{tn}^{-1}\left(\frac{x}{b},\ \sqrt{\frac{a^2 - b^2}{a^2}}\right). \qquad x \gt 0.</mrow>
+        </md>
+    </p>
+
+    <!-- The condition for 542-546, centred on a line of its own. -->
+    <!-- From here to 557 the letter before beta is the heavy, round, upright alpha of the conventions, not the slim italic a of 540-541 (zoom p73e, 800 dpi). -->
+    <p>
+        <md>
+            <mrow>\alpha \gt \beta \gt \gamma.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 542 -->
+    <!-- The upper limit is small and worn; it is wider than the x of the lower limit, and read as infinity (zoom p73d, 800 dpi).  A speck after the denominator is not transcribed. -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-542">\int_x^\infty \frac{dx}{\sqrt{(x - \alpha)\,(x - \beta)\,(x - \gamma)}} \tag{542}</mrow>
+            <mrow>\qquad = \frac{2}{\sqrt{\alpha - \gamma}}\operatorname{sn}^{-1}\left(\sqrt{\frac{\alpha - \gamma}{x - \gamma}},\ \sqrt{\frac{\beta - \gamma}{\alpha - \gamma}}\right). \qquad x \gt \alpha.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 543 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-543">\int_\alpha^x \frac{dx}{\sqrt{(x - \alpha)\,(x - \beta)\,(x - \gamma)}} \tag{543}</mrow>
+            <mrow>\qquad = \frac{2}{\sqrt{\alpha - \gamma}}\operatorname{sn}^{-1}\left(\sqrt{\frac{x - \alpha}{x - \beta}},\ \sqrt{\frac{\beta - \gamma}{\alpha - \gamma}}\right). \qquad x \gt \alpha.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 544 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-544">\int_x^\alpha \frac{dx}{\sqrt{(\alpha - x)\,(x - \beta)\,(x - \gamma)}} \tag{544}</mrow>
+            <mrow>\qquad = \frac{2}{\sqrt{\alpha - \gamma}}\operatorname{sn}^{-1}\left(\sqrt{\frac{\alpha - x}{\alpha - \beta}},\ \sqrt{\frac{\alpha - \beta}{\alpha - \gamma}}\right). \qquad \alpha \gt x \gt \beta.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 545 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-545">\int_\beta^x \frac{dx}{\sqrt{(\alpha - x)\,(x - \beta)\,(x - \gamma)}} \tag{545}</mrow>
+            <mrow>\qquad = \frac{2}{\sqrt{\alpha - \gamma}}\operatorname{sn}^{-1}\left(\sqrt{\frac{\alpha - \gamma}{\alpha - \beta}\cdot\frac{x - \beta}{x - \gamma}},\ \sqrt{\frac{\alpha - \beta}{\alpha - \gamma}}\right). \quad \alpha \gt x \gt \beta.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 546 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-546">\int_x^\beta \frac{dx}{\sqrt{(\alpha - x)\,(\beta - x)\,(x - \gamma)}} \tag{546}</mrow>
+            <mrow>\qquad = \frac{2}{\sqrt{\alpha - \gamma}}\operatorname{sn}^{-1}\left(\sqrt{\frac{\alpha - \gamma}{\beta - \gamma}\cdot\frac{\beta - x}{\alpha - x}},\ \sqrt{\frac{\beta - \gamma}{\alpha - \gamma}}\right). \quad \beta \gt x \gt \gamma.</mrow>
+        </md>
+    </p>
+
+    <!-- page 70 (PDF 74) -->
+    <!-- Original: formula 547 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-547">\int_\gamma^x \frac{dx}{\sqrt{(\alpha - x)\,(\beta - x)\,(x - \gamma)}} \tag{547}</mrow>
+            <mrow>\qquad = \frac{2}{\sqrt{\alpha - \gamma}}\operatorname{sn}^{-1}\left(\sqrt{\frac{x - \gamma}{\beta - \gamma}},\ \sqrt{\frac{\beta - \gamma}{\alpha - \gamma}}\right). \qquad \beta \gt x \gt \gamma.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 548 -->
+    <!-- After the closing parenthesis the raised period has a fainter speck above it, so that it looks like a colon (zoom p74b, 800 dpi); read as the period of the neighbouring formulas. -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-548">\int_x^\gamma \frac{dx}{\sqrt{(\alpha - x)\,(\beta - x)\,(\gamma - x)}} \tag{548}</mrow>
+            <mrow>\qquad = \frac{2}{\sqrt{\alpha - \gamma}}\operatorname{sn}^{-1}\left(\sqrt{\frac{\gamma - x}{\beta - x}},\ \sqrt{\frac{\alpha - \beta}{\alpha - \gamma}}\right). \qquad \gamma \gt x.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 549 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-549">\int_{-\infty}^x \frac{dx}{\sqrt{(\alpha - x)\,(\beta - x)\,(\gamma - x)}} \tag{549}</mrow>
+            <mrow>\qquad = \frac{2}{\sqrt{\alpha - \gamma}}\operatorname{sn}^{-1}\left(\sqrt{\frac{\alpha - \gamma}{\alpha - x}},\ \sqrt{\frac{\alpha - \beta}{\alpha - \gamma}}\right). \qquad \gamma \gt x.</mrow>
+        </md>
+    </p>
+
+    <!-- The condition for 550-557, centred on a line of its own. -->
+    <p>
+        <md>
+            <mrow>\alpha \gt \beta \gt \gamma \gt \delta.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 550 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-550">\int_\alpha^x \frac{dx}{\sqrt{(x - \alpha)\,(x - \beta)\,(x - \gamma)\,(x - \delta)}} \tag{550}</mrow>
+            <mrow>= \frac{2}{\sqrt{(\alpha - \gamma)\,(\beta - \delta)}}\operatorname{sn}^{-1}\left(\sqrt{\frac{\beta - \delta}{\alpha - \delta}\cdot\frac{x - \alpha}{x - \beta}},\ \sqrt{\frac{\beta - \gamma}{\alpha - \gamma}\cdot\frac{\alpha - \delta}{\beta - \delta}}\right).</mrow>
+            <mrow>\qquad\qquad\qquad\qquad\qquad\qquadx \gt \alpha.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 551 -->
+    <!-- A speck stands over the minus sign of the denominator "\alpha - \beta" (zoom p74e): not transcribed. -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-551">\int_x^\alpha \frac{dx}{\sqrt{(\alpha - x)\,(x - \beta)\,(x - \gamma)\,(x - \delta)}} \tag{551}</mrow>
+            <mrow>= \frac{2}{\sqrt{(\alpha - \gamma)\,(\beta - \delta)}}\operatorname{sn}^{-1}\left(\sqrt{\frac{\beta - \delta}{\alpha - \beta}\cdot\frac{\alpha - x}{x - \delta}},\ \sqrt{\frac{\alpha - \beta}{\alpha - \gamma}\cdot\frac{\gamma - \delta}{\beta - \delta}}\right).</mrow>
+            <mrow>\qquad\qquad\qquad\qquad\qquad\qquad\alpha \gt x \gt \beta.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 552 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-552">\int_\beta^x \frac{dx}{\sqrt{(\alpha - x)\,(x - \beta)\,(x - \gamma)\,(x - \delta)}} \tag{552}</mrow>
+            <mrow>= \frac{2}{\sqrt{(\alpha - \gamma)\,(\beta - \delta)}}\operatorname{sn}^{-1}\left(\sqrt{\frac{\alpha - \gamma}{\alpha - \beta}\cdot\frac{x - \beta}{x - \gamma}},\ \sqrt{\frac{\alpha - \beta}{\alpha - \gamma}\cdot\frac{\gamma - \delta}{\beta - \delta}}\right).</mrow>
+            <mrow>\qquad\qquad\qquad\qquad\qquad\qquad\alpha \gt x \gt \beta.</mrow>
+        </md>
+    </p>
+
+    <!-- page 71 (PDF 75) -->
+    <!-- Original: formula 553 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-553">\int_x^\beta \frac{dx}{\sqrt{(\alpha - x)\,(\beta - x)\,(x - \gamma)\,(x - \delta)}} \tag{553}</mrow>
+            <mrow>= \frac{2}{\sqrt{(\alpha - \gamma)\,(\beta - \delta)}}\operatorname{sn}^{-1}\left(\sqrt{\frac{\alpha - \gamma}{\beta - \gamma}\cdot\frac{\beta - x}{\alpha - x}},\ \sqrt{\frac{\beta - \gamma}{\alpha - \gamma}\cdot\frac{\alpha - \delta}{\beta - \delta}}\right).</mrow>
+            <mrow>\qquad\qquad\qquad\qquad\qquad\qquad\beta \gt x \gt \gamma.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 554 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-554">\int_\gamma^x \frac{dx}{\sqrt{(\alpha - x)\,(\beta - x)\,(x - \gamma)\,(x - \delta)}} \tag{554}</mrow>
+            <mrow>= \frac{2}{\sqrt{(\alpha - \gamma)\,(\beta - \delta)}}\operatorname{sn}^{-1}\left(\sqrt{\frac{\beta - \delta}{\beta - \gamma}\cdot\frac{x - \gamma}{x - \delta}},\ \sqrt{\frac{\beta - \gamma}{\alpha - \gamma}\cdot\frac{\alpha - \delta}{\beta - \delta}}\right).</mrow>
+            <mrow>\qquad\qquad\qquad\qquad\qquad\qquad\beta \gt x \gt \gamma.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 555 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-555">\int_x^\gamma \frac{dx}{\sqrt{(\alpha - x)\,(\beta - x)\,(\gamma - x)\,(x - \delta)}} \tag{555}</mrow>
+            <mrow>= \frac{2}{\sqrt{(\alpha - \gamma)\,(\beta - \delta)}}\operatorname{sn}^{-1}\left(\sqrt{\frac{\beta - \delta}{\gamma - \delta}\cdot\frac{\gamma - x}{\beta - x}},\ \sqrt{\frac{\alpha - \beta}{\alpha - \gamma}\cdot\frac{\gamma - \delta}{\beta - \delta}}\right).</mrow>
+            <mrow>\qquad\qquad\qquad\qquad\qquad\qquad\gamma \gt x \gt \delta.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 556 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-556">\int_\delta^x \frac{dx}{\sqrt{(\alpha - x)\,(\beta - x)\,(\gamma - x)\,(x - \delta)}} \tag{556}</mrow>
+            <mrow>= \frac{2}{\sqrt{(\alpha - \gamma)\,(\beta - \delta)}}\operatorname{sn}^{-1}\left(\sqrt{\frac{\alpha - \gamma}{\gamma - \delta}\cdot\frac{x - \delta}{\alpha - x}},\ \sqrt{\frac{\alpha - \beta}{\alpha - \gamma}\cdot\frac{\gamma - \delta}{\beta - \delta}}\right).</mrow>
+            <mrow>\qquad\qquad\qquad\qquad\qquad\qquad\gamma \gt x \gt \delta.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 557 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-557">\int_x^\delta \frac{dx}{\sqrt{(\alpha - x)\,(\beta - x)\,(\gamma - x)\,(\delta - x)}} \tag{557}</mrow>
+            <mrow>= \frac{2}{\sqrt{(\alpha - \gamma)\,(\beta - \delta)}}\operatorname{sn}^{-1}\left(\sqrt{\frac{\alpha - \gamma}{\alpha - \delta}\cdot\frac{\delta - x}{\gamma - x}},\ \sqrt{\frac{\beta - \gamma}{\alpha - \gamma}\cdot\frac{\alpha - \delta}{\beta - \delta}}\right).</mrow>
+            <mrow>\qquad\qquad\qquad\qquad\qquad\qquad\delta \gt x.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 558 -->
+    <p>
+        <md xml:id="ch7-eq-558">\int \operatorname{sn} x\, dx = \frac{1}{k}\cosh^{-1}\left(\frac{\operatorname{dn} x}{k'}\right). \tag{558}</md>
+    </p>
+
+    <!-- Original: formula 559 -->
+    <p>
+        <md xml:id="ch7-eq-559">\int \operatorname{cn} x\, dx = \frac{1}{k}\cos^{-1}(\operatorname{dn} x). \tag{559}</md>
+    </p>
+
+    <!-- page 72 (PDF 76) -->
+    <!-- Original: formula 560 -->
+    <p>
+        <md xml:id="ch7-eq-560">\int \operatorname{dn} x\, dx = \sin^{-1}(\operatorname{sn} x) = \operatorname{am} x. \tag{560}</md>
+    </p>
+
+    <!-- Original: formula 561 -->
+    <p>
+        <md xml:id="ch7-eq-561">\int \frac{dx}{\operatorname{sn} x} = \log\left[\frac{\operatorname{sn} x}{\operatorname{cn} x + \operatorname{dn} x}\right]. \tag{561}</md>
+    </p>
+
+    <!-- Original: formula 562 -->
+    <p>
+        <md xml:id="ch7-eq-562">\int \frac{dx}{\operatorname{cn} x} = \frac{1}{k'}\log\left[\frac{k'\operatorname{sn} x + \operatorname{dn} x}{\operatorname{cn} x}\right]. \tag{562}</md>
+    </p>
+
+    <!-- Original: formula 563 -->
+    <p>
+        <md xml:id="ch7-eq-563">\int \frac{dx}{\operatorname{dn} x} = \frac{1}{k'}\tan^{-1}\left[\frac{k'\operatorname{sn} x - \operatorname{cn} x}{k'\operatorname{sn} x + \operatorname{cn} x}\right]. \tag{563}</md>
+    </p>
+
+    <!-- Original: formula 564 -->
+    <p>
+        <md xml:id="ch7-eq-564">\int_0^x \operatorname{sn}^2 x\, dx = \frac{1}{k^2}[x - E(\operatorname{am} x,\, k)]. \tag{564}</md>
+    </p>
+
+    <!-- Original: formula 565 -->
+    <p>
+        <md xml:id="ch7-eq-565">\int_0^x \operatorname{cn}^2 x\, dx = \frac{1}{k^2}[E(\operatorname{am} x,\, k) - k'^2x]. \tag{565}</md>
+    </p>
+
+    <!-- Original: formula 566 -->
+    <p>
+        <md xml:id="ch7-eq-566">\int_0^x \operatorname{dn}^2 x\, dx = E(\operatorname{am} x,\, k). \tag{566}</md>
+    </p>
+
+    <!-- Original: formula 567 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-567">(m + 1)\int \operatorname{sn}^m x\, dx \amp = (m + 2)\,(1 + k^2)\int \operatorname{sn}^{m+2} x\, dx \tag{567}</mrow>
+            <mrow>\amp \qquad - (m + 3)\,k^2\int \operatorname{sn}^{m+4} x\, dx + \operatorname{sn}^{m+1} x\operatorname{cn} x\operatorname{dn} x.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 568 -->
+    <!-- Specks above the line (zoom p76c) are not transcribed. -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-568">(m + 1)\,k'^2\int \operatorname{cn}^m x\, dx \amp = (m + 2)\,(1 - 2\,k^2)\int \operatorname{cn}^{m+2} x\, dx \tag{568}</mrow>
+            <mrow>\amp \qquad + (m + 3)\,k^2\int \operatorname{cn}^{m+4} x\, dx - \operatorname{cn}^{m+1} x\operatorname{sn} x\operatorname{dn} x.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 569 -->
+    <p>
+        <md>
+            <mrow xml:id="ch7-eq-569">(m + 1)\,k'^2\int \operatorname{dn}^m x\, dx \amp = (m + 2)\,(2 - k^2)\int \operatorname{dn}^{m+2} x\, dx \tag{569}</mrow>
+            <mrow>\amp \qquad - (m + 3)\int \operatorname{dn}^{m+4} x\, dx + k^2\operatorname{dn}^{m+1} x\operatorname{sn} x\operatorname{cn} x.</mrow>
+        </md>
+    </p>
+
+    <!-- Unnumbered closing identity (p. 72). -->
+    <p>
+        Since <m>\sin^2\theta \equiv \dfrac{1}{k^2} - \dfrac{1}{k^2}(1 - k^2\cdot\sin^2\theta)</m>,
+        <md>
+            <mrow>\int_0^{\frac{\pi}{2}} \frac{\sin^2\theta\cdot d\theta}{\sqrt{1 - k^2\sin^2\theta}} = \frac{1}{k^2}\int_0^{\frac{\pi}{2}} \frac{d\theta}{\sqrt{1 - k^2\sin^2\theta}} - \frac{1}{k^2}\int_0^{\frac{\pi}{2}} \sqrt{1 - k^2\sin^2\theta}\cdot d\theta.</mrow>
+        </md>
     </p>
 </chapter>
