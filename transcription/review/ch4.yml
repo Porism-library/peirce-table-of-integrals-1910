@@ -1,0 +1,17 @@
+entry: ch4
+decisions:
+  - pdf_page: 36
+    where: "formula 223, second line, after the closing brace"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints a period with no tail after the brace (zoom p36-223dot); the transcription had changed it to a comma to match 224. Restored the period as printed, with a comment."
+  - pdf_page: 36
+    where: "formula 223, end of the second line"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The file already ends 223 with 'b\\delta^4 = a.', which matches the period on the page (zoom p36-223end)."
+summary: "Formula 223 prints a period, not a comma, after the closing brace. It had been changed to match 224 and is now restored as printed. The final period that the reviewer thought was missing is already in the file."
