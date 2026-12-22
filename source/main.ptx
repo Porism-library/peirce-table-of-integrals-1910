@@ -11,6 +11,7 @@
             \newcommand{\ctn}{\operatorname{ctn}}
             \newcommand{\versin}{\operatorname{versin}}
             \newcommand{\coversin}{\operatorname{coversin}}
+            \newcommand{\ctnh}{\operatorname{ctnh}}
         </macros>
     </docinfo>
 
