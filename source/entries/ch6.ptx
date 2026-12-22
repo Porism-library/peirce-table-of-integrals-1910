@@ -1,8 +1,259 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VI. Miscellaneous definite integrals -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 62 (PDF 66) -->
     <title>Miscellaneous definite integrals</title>
+    <!-- The heading carries the footnote mark "*"; PreTeXt allows no footnote in a title, so the footnote hangs on formula 480, the first text of the chapter. -->
+
+    <!-- Original: formula 480 -->
     <p>
-        Not yet transcribed (printed pages 62-65).
+        <md xml:id="ch6-eq-480">\int_0^\infty \frac{a\, dx}{a^2 + x^2} = \frac{\pi}{2}, \text{ if } a \gt 0;\ 0, \text{ if } a = 0;\ -\frac{\pi}{2}, \text{ if } a \lt 0. \tag{480}</md>
+        <fn xml:id="ch6-fn-1">For very complete lists of definite integrals, see Bierens de Haan, <pubtitle>Tables d'intégrales définies</pubtitle>, Amsterdam, 1858<ndash/>64, and <pubtitle>Nouv. Tables d'intégrales définies</pubtitle>, Leyden, 1867.</fn>
+    </p>
+
+    <!-- Original: formula 481, followed by unnumbered lines on the Gamma function -->
+    <p>
+        <md xml:id="ch6-eq-481">\int_0^\infty x^{n-1} e^{-x}\, dx = \int_0^1 \left[\log \frac{1}{x}\right]^{n-1} dx \equiv \Gamma(n). \tag{481}</md>
+        <!-- A speck over "1 - y" in the second line is a blemish of the scan (zoom p66b). -->
+        <md>
+            <mrow>\Gamma(z + 1) = z\cdot\Gamma(z), \text{ if } z \gt 0.</mrow>
+            <mrow>\Gamma(y)\cdot\Gamma(1 - y) = \frac{\pi}{\sin \pi y}, \text{ if } 1 \gt y \gt 0. \quad \Gamma(2) = \Gamma(1) = 1.</mrow>
+            <mrow>\Gamma(n + 1) = n\,!, \text{ if } n \text{ is an integer.} \qquad \Gamma(z) = \Pi(z - 1).</mrow>
+            <mrow>\Gamma(\tfrac{1}{2}) = \sqrt{\pi}. \qquad Z(y) = D_y[\log \Gamma(y)]. \quad Z(1) = -0.577216.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 482 -->
+    <p>
+        <md xml:id="ch6-eq-482">\int_0^1 x^{m-1}(1 - x)^{n-1}\, dx = \int_0^\infty \frac{x^{m-1}\, dx}{(1 + x)^{m+n}} = \frac{\Gamma(m)\,\Gamma(n)}{\Gamma(m + n)}. \tag{482}</md>
+    </p>
+
+    <!-- Original: formula 483 -->
+    <p>
+        <md>
+            <mrow xml:id="ch6-eq-483">\int_0^{\frac{\pi}{2}} \sin^n x\, dx \amp = \int_0^{\frac{\pi}{2}} \cos^n x\, dx \tag{483}</mrow>
+            <mrow>\amp = \frac{1\cdot 3\cdot 5\cdots(n - 1)}{2\cdot 4\cdot 6\cdots(n)}\cdot\frac{\pi}{2}, \text{ if } n \text{ is an even integer,}</mrow>
+            <mrow>\amp = \frac{2\cdot 4\cdot 6\cdots(n - 1)}{1\cdot 3\cdot 5\cdot 7\cdots n}, \text{ if } n \text{ is an odd integer,}</mrow>
+            <mrow>\amp = \tfrac{1}{2}\sqrt{\pi}\,\frac{\Gamma\left(\dfrac{n + 1}{2}\right)}{\Gamma\left(\dfrac{n}{2} + 1\right)}, \text{ for any value of } n \text{ greater than } -1.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 484 -->
+    <p>
+        <md xml:id="ch6-eq-484">\int_0^\infty \frac{\sin mx\, dx}{x} = \frac{\pi}{2}, \text{ if } m \gt 0;\ 0, \text{ if } m = 0;\ -\frac{\pi}{2}, \text{ if } m \lt 0. \tag{484}</md>
+    </p>
+
+    <!-- page 63 (PDF 67) -->
+    <!-- Original: formula 485 -->
+    <!-- The mark between "sin x" and "cos mx" is printed low, like a comma; read as the product dot used in 488 (zoom p67b, 600 dpi). -->
+    <p>
+        <md>
+            <mrow xml:id="ch6-eq-485">\int_0^\infty \frac{\sin x\cdot\cos mx\, dx}{x} \amp = 0, \text{ if } m \lt -1 \text{ or } m \gt 1; \tag{485}</mrow>
+            <mrow>\amp \phantom{{}={}} \frac{\pi}{4}, \text{ if } m = -1 \text{ or } m = 1;\ \frac{\pi}{2}, \text{ if } -1 \lt m \lt 1.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 486 -->
+    <p>
+        <md xml:id="ch6-eq-486">\int_0^\infty \frac{\sin^2 x\, dx}{x^2} = \frac{\pi}{2}. \tag{486}</md>
+    </p>
+
+    <!-- Original: formula 487 -->
+    <p>
+        <md xml:id="ch6-eq-487">\int_0^\infty \cos(x^2)\, dx = \int_0^\infty \sin(x^2)\, dx = \tfrac{1}{2}\sqrt{\frac{\pi}{2}}. \tag{487}</md>
+    </p>
+
+    <!-- Original: formula 488 -->
+    <p>
+        <md>
+            <mrow xml:id="ch6-eq-488">\int_0^\pi \sin kx\cdot\sin mx\, dx = \int_0^\pi \cos kx\cdot\cos mx\, dx = 0, \tag{488}</mrow>
+            <mrow>\text{if } k \text{ is different from } m.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 489 -->
+    <p>
+        <md xml:id="ch6-eq-489">\int_0^\pi \sin^2 mx\, dx = \int_0^\pi \cos^2 mx\, dx = \frac{\pi}{2}. \tag{489}</md>
+    </p>
+
+    <!-- Original: formula 490 -->
+    <!-- The m of the condition "m > 0" at the right is printed in a heavier (bold) face; transcribed as the ordinary m (zoom p67d). -->
+    <p>
+        <md xml:id="ch6-eq-490">\int_0^\infty \frac{\cos mx\, dx}{1 + x^2} = \frac{\pi}{2}\cdot e^{-m}. \qquad m \gt 0. \tag{490}</md>
+    </p>
+
+    <!-- Original: formula 491 -->
+    <p>
+        <md xml:id="ch6-eq-491">\int_0^\infty \frac{\cos x\, dx}{\sqrt{x}} = \int_0^\infty \frac{\sin x\, dx}{\sqrt{x}} = \sqrt{\frac{\pi}{2}}. \tag{491}</md>
+    </p>
+
+    <!-- Original: formula 492 -->
+    <!-- As printed: a raised dot stands between "\sqrt{\pi}" and the second "=" (zoom p67e, 600 dpi). -->
+    <p>
+        <md xml:id="ch6-eq-492">\int_0^\infty e^{-a^2x^2}\, dx = \frac{1}{2a}\sqrt{\pi}\cdot = \frac{1}{2a}\Gamma(\tfrac{1}{2}). \tag{492}</md>
+    </p>
+
+    <!-- Original: formula 493 -->
+    <p>
+        <md xml:id="ch6-eq-493">\int_0^\infty x^n e^{-ax}\, dx = \frac{\Gamma(n + 1)}{a^{n+1}} = \frac{n\,!}{a^{n+1}}. \tag{493}</md>
+    </p>
+
+    <!-- Original: formula 494 -->
+    <p>
+        <md xml:id="ch6-eq-494">\int_0^\infty x^{2n} e^{-ax^2}\, dx = \frac{1\cdot 3\cdot 5\cdots(2n - 1)}{2^{n+1}a^n}\sqrt{\frac{\pi}{a}}. \tag{494}</md>
+    </p>
+
+    <!-- Original: formula 495 -->
+    <p>
+        <md xml:id="ch6-eq-495">\int_0^\infty e^{-x^2 - \frac{a^2}{x^2}}\, dx = \frac{e^{-2a}\sqrt{\pi}}{2}. \qquad a \gt 0. \tag{495}</md>
+    </p>
+
+    <!-- Original: formula 496 -->
+    <p>
+        <md xml:id="ch6-eq-496">\int_0^\infty e^{-nx}\sqrt{x}\, dx = \frac{1}{2n}\sqrt{\frac{\pi}{n}}. \tag{496}</md>
+    </p>
+
+    <!-- Original: formula 497 -->
+    <!-- As printed: the condition reads "a > 0", though the formula has n and no a (zoom p67h). -->
+    <p>
+        <md xml:id="ch6-eq-497">\int_0^\infty \frac{e^{-nx}}{\sqrt{x}}\, dx = \sqrt{\frac{\pi}{n}}. \qquad a \gt 0. \tag{497}</md>
+    </p>
+
+    <!-- page 64 (PDF 68) -->
+    <!-- Original: formula 498 -->
+    <p>
+        <md xml:id="ch6-eq-498">\int_0^\infty \frac{dx}{e^{nx} + e^{-nx}} = \frac{\pi}{4n}. \tag{498}</md>
+    </p>
+
+    <!-- Original: formula 499 -->
+    <p>
+        <md xml:id="ch6-eq-499">\int_0^\infty \frac{x\, dx}{e^{nx} - e^{-nx}} = \frac{\pi^2}{8n^2}. \tag{499}</md>
+    </p>
+
+    <!-- Original: formula 500 -->
+    <p>
+        <md>
+            <mrow xml:id="ch6-eq-500">\int_0^{\pi i} \sinh(mx)\cdot\sinh(nx)\, dx \amp = \int_0^{\pi i} \cosh(mx)\cdot\cosh(nx)\, dx \tag{500}</mrow>
+            <mrow>\amp = 0, \text{ if } m \text{ is different from } n.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 501 -->
+    <!-- The i of the second upper limit has lost its dot in the print (zoom p68b); read as i, like the first. -->
+    <p>
+        <md xml:id="ch6-eq-501">\int_0^{\pi i} \cosh^2(mx)\, dx = -\int_0^{\pi i} \sinh^2(mx)\, dx = \frac{\pi i}{2}. \tag{501}</md>
+    </p>
+
+    <!-- Original: formula 502 -->
+    <p>
+        <md xml:id="ch6-eq-502">\int_{-\pi i}^{+\pi i} \sinh(mx)\, dx = 0. \tag{502}</md>
+    </p>
+
+    <!-- Original: formula 503 -->
+    <p>
+        <md xml:id="ch6-eq-503">\int_0^{\pi i} \cosh(mx)\, dx = 0. \tag{503}</md>
+    </p>
+
+    <!-- Original: formula 504 -->
+    <p>
+        <md xml:id="ch6-eq-504">\int_{-\pi i}^{\pi i} \sinh(mx)\cosh(nx)\, dx = 0. \tag{504}</md>
+    </p>
+
+    <!-- Original: formula 505 -->
+    <p>
+        <md xml:id="ch6-eq-505">\int_0^{\pi i} \sinh(mx)\cosh(mx)\, dx = 0. \tag{505}</md>
+    </p>
+
+    <!-- Original: formula 506 -->
+    <p>
+        <md xml:id="ch6-eq-506">\int_0^\infty e^{-ax}\cos mx\, dx = \frac{a}{a^2 + m^2}, \text{ if } a \gt 0. \tag{506}</md>
+    </p>
+
+    <!-- Original: formula 507 -->
+    <p>
+        <md xml:id="ch6-eq-507">\int_0^\infty e^{-ax}\sin mx\, dx = \frac{m}{a^2 + m^2}, \text{ if } a \gt 0. \tag{507}</md>
+    </p>
+
+    <!-- Original: formula 508 -->
+    <p>
+        <md xml:id="ch6-eq-508">\int_0^\infty e^{-a^2x^2}\cos bx\, dx = \frac{\sqrt{\pi}\cdot e^{-\frac{b^2}{4a^2}}}{2a}. \qquad a \gt 0. \tag{508}</md>
+    </p>
+
+    <!-- Original: formula 509 -->
+    <p>
+        <md xml:id="ch6-eq-509">\int_0^1 \frac{\log x}{1 - x}\, dx = -\frac{\pi^2}{6}. \tag{509}</md>
+    </p>
+
+    <!-- Original: formula 510 -->
+    <p>
+        <md xml:id="ch6-eq-510">\int_0^1 \frac{\log x}{1 + x}\, dx = -\frac{\pi^2}{12}. \tag{510}</md>
+    </p>
+
+    <!-- Original: formula 511 -->
+    <p>
+        <md xml:id="ch6-eq-511">\int_0^1 \frac{\log x}{1 - x^2}\, dx = -\frac{\pi^2}{8}. \tag{511}</md>
+    </p>
+
+    <!-- page 65 (PDF 69) -->
+    <!-- Original: formula 512 -->
+    <p>
+        <md xml:id="ch6-eq-512">\int_0^1 \log\left(\frac{1 + x}{1 - x}\right)\cdot\frac{dx}{x} = \frac{\pi^2}{4}. \tag{512}</md>
+    </p>
+
+    <!-- Original: formula 513 -->
+    <p>
+        <md xml:id="ch6-eq-513">\int_0^1 \frac{\log x\, dx}{\sqrt{1 - x^2}} = -\frac{\pi}{2}\log 2. \tag{513}</md>
+    </p>
+
+    <!-- Original: formula 514 -->
+    <p>
+        <md xml:id="ch6-eq-514">\int_0^1 \frac{(x^p - x^q)\, dx}{\log x} = \log\frac{p + 1}{q + 1}, \text{ if } p + 1 \gt 0,\ q + 1 \gt 0. \tag{514}</md>
+    </p>
+
+    <!-- Original: formula 515 -->
+    <p>
+        <md xml:id="ch6-eq-515">\int_0^1 (\log x)^n\, dx = (-1)^n\cdot n!. \tag{515}</md>
+    </p>
+
+    <!-- Original: formula 516 -->
+    <p>
+        <md xml:id="ch6-eq-516">\int_0^1 \left(\log\frac{1}{x}\right)^{\frac{1}{2}} dx = \frac{\sqrt{\pi}}{2}. \tag{516}</md>
+    </p>
+
+    <!-- Original: formula 517 -->
+    <p>
+        <md xml:id="ch6-eq-517">\int_0^1 \left(\log\frac{1}{x}\right)^n dx = n!. \tag{517}</md>
+    </p>
+
+    <!-- Original: formula 518 -->
+    <p>
+        <md xml:id="ch6-eq-518">\int_0^1 \frac{dx}{\sqrt{\log\left(\dfrac{1}{x}\right)}} = \sqrt{\pi}. \tag{518}</md>
+    </p>
+
+    <!-- Original: formula 519 -->
+    <!-- As printed: the exponent n stands on the bracket "(1/x)", not on the logarithm (zoom p69b). -->
+    <p>
+        <md xml:id="ch6-eq-519">\int_0^1 x^m \log\left(\frac{1}{x}\right)^n dx = \frac{\Gamma(n + 1)}{(m + 1)^{n+1}}, \text{ if } m + 1 \gt 0,\ n + 1 \gt 0. \tag{519}</md>
+    </p>
+
+    <!-- Original: formula 520 -->
+    <p>
+        <md xml:id="ch6-eq-520">\int_0^\infty \log\left(\frac{e^x + 1}{e^x - 1}\right) dx = \frac{\pi^2}{4}. \tag{520}</md>
+    </p>
+
+    <!-- Original: formula 521 -->
+    <p>
+        <md xml:id="ch6-eq-521">\int_0^{\frac{\pi}{2}} \log\sin x\, dx = \int_0^{\frac{\pi}{2}} \log\cos x\, dx = -\frac{\pi}{2}\cdot\log 2. \tag{521}</md>
+    </p>
+
+    <!-- Original: formula 522 -->
+    <p>
+        <md xml:id="ch6-eq-522">\int_0^\pi x\cdot\log\sin x\, dx = -\frac{\pi^2}{2}\log 2. \tag{522}</md>
+    </p>
+
+    <!-- Original: formula 523 -->
+    <!-- The condition's sign is the doubly underlined "greater than or equal", printed as such (zoom p69d, 600 dpi). -->
+    <p>
+        <md xml:id="ch6-eq-523">\int_0^\pi \log(a \pm b\cos x)\, dx = \pi\log\left(\frac{a + \sqrt{a^2 - b^2}}{2}\right). \qquad a \geqq b. \tag{523}</md>
     </p>
 </chapter>
