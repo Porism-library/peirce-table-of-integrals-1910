@@ -1,7 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="front-matter" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>A Short Table of Integrals</title>
+
+    <!-- page [1] (PDF 5) -->
+    <!-- The title page.  Its lines are set in capitals and small capitals, centred; -->
+    <!-- here in ordinary case, one paragraph to each block of the page.             -->
     <p>
-        Not yet transcribed (printed pages [1]-[2]).
+        A Short Table of Integrals
+    </p>
+    <p>
+        by
+    </p>
+    <p>
+        B. O. Peirce
+    </p>
+    <p>
+        Hollis Professor of Mathematics and Natural Philosophy in Harvard University
+    </p>
+    <p>
+        Second Revised Edition
+    </p>
+    <p>
+        Ginn and Company
+    </p>
+    <p>
+        Boston · New York · Chicago · London
+    </p>
+    <p>
+        Atlanta · Dallas · Columbus · San Francisco
+    </p>
+
+    <!-- page [2] (PDF 6) -->
+    <!-- The verso.  A library's faint handwritten marks above the note and a stamp -->
+    <!-- reading "GIFT" below it are not the book's and are not transcribed.        -->
+    <p>
+        Copyright, 1899, 1910
+    </p>
+    <p>
+        By Ginn and Company
+    </p>
+    <p>
+        All Rights Reserved
+    </p>
+    <p>
+        522.2
+    </p>
+    <!-- The note and the place below the signature are printed in italic. -->
+    <p>
+        <em>Since I cannot hope that these formulas are wholly free from misprints, I shall be grateful to any person who will call my attention to such errors as he may discover.</em>
+    </p>
+    <p>
+        B. O. Peirce,
+    </p>
+    <p>
+        <em>Harvard University, Cambridge.</em>
+    </p>
+    <!-- Printer's imprint, its first line in black letter. -->
+    <p>
+        The Athenæum Press
+    </p>
+    <p>
+        Ginn and Company · Proprietors · Boston · U.S.A.
     </p>
 </preface>
