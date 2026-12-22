@@ -1753,8 +1753,8 @@
             <md>
                 <mrow xml:id="ch8-eq-815">f(x) \amp = \tfrac{1}{2}b_0 + b_1\cos\frac{\pi x}{c} + b_2\cos\frac{2\pi x}{c} + \cdots \tag{815}</mrow>
                 <mrow>\amp \qquad + a_1\sin\frac{\pi x}{c} + a_2\sin\frac{2\pi x}{c} + \cdots,\ [-c \lt x \lt c.]</mrow>
-                <mrow>\amp \text{where } b_m = \frac{1}{c}\int_{-c}^{+c}f(a)\cos\frac{m\pi a}{c}\,da,</mrow>
-                <mrow>\amp \phantom{\text{where }} a_m = \frac{1}{c}\int_{-c}^{+c}f(a)\sin\frac{m\pi a}{c}\,da.</mrow>
+                <mrow>\amp \text{where } b_m = \frac{1}{c}\int_{-c}^{+c}f(\alpha)\cos\frac{m\pi\alpha}{c}\,d\alpha,</mrow>
+                <mrow>\amp \phantom{\text{where }} a_m = \frac{1}{c}\int_{-c}^{+c}f(\alpha)\sin\frac{m\pi\alpha}{c}\,d\alpha.</mrow>
             </md>
         </p>
 
@@ -2353,9 +2353,10 @@
         </p>
 
         <!-- Original: formula 884 -->
+        <!-- As printed: the last angle reads (z, u); (z, n) is meant. -->
         <p>
             <md>
-                <mrow xml:id="ch8-eq-884">\iint[u\cos(x, n) + v\cos(y, n) + w\cos(z, n)]\,dS \amp \tag{884}</mrow>
+                <mrow xml:id="ch8-eq-884">\iint[u\cos(x, n) + v\cos(y, n) + w\cos(z, u)]\,dS \amp \tag{884}</mrow>
                 <mrow>\amp = \iiint(D_xu + D_yv + D_zw)\,d\tau.</mrow>
             </md>
         </p>
