@@ -1,0 +1,9 @@
+entry: tables
+decisions:
+  - pdf_page: 148
+    where: "Logarithms (100-199), row N = 101, column 1"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "At the largest zoom (300 dpi), the cell reads 0043 and matches the 0043 in column 0 before it. The correct value is log 1.011 = 0.0048, and the run 0043, ?, 0052 needs 0048. The transcription keeps 0048, with a comment saying the 8 is broken at the left. A person must check a better copy to decide between two readings. If the page has a broken 8, keep 0048 as it is. If it prints a 3, this is a misprint: write 0043 and add a comment that the correct value is 0048."
+summary: "The only finding is one log-table cell (p. 148, N = 101, column 1), where the scan cannot tell a broken 8 from a printed 3. It is left at 0048, the correct value, and recorded as a question. No other changes were made."
