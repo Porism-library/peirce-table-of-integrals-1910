@@ -1959,7 +1959,7 @@
             <col/>
             <row header="yes" bottom="major"><cell>N</cell><cell>0</cell><cell>1</cell><cell>2</cell><cell>3</cell><cell>4</cell><cell>5</cell><cell>6</cell><cell>7</cell><cell>8</cell><cell>9</cell><cell>10</cell></row>
             <row><cell>100</cell><cell>0000</cell><cell>0004</cell><cell>0009</cell><cell>0013</cell><cell>0017</cell><cell>0022</cell><cell>0026</cell><cell>0030</cell><cell>0035</cell><cell>0039</cell><cell>0043</cell></row>
-            <!-- 101, column 1: the 8 of 0048 is broken at the left and looks like a 3. -->
+            <!-- 101, column 1: the 8 of 0048 is broken at the left and looks like a 3; on the full-size photograph of PDF 148 it is plainly not the 3 of the 0043 beside it. -->
             <row><cell>101</cell><cell>0043</cell><cell>0048</cell><cell>0052</cell><cell>0056</cell><cell>0060</cell><cell>0065</cell><cell>0069</cell><cell>0073</cell><cell>0077</cell><cell>0082</cell><cell>0086</cell></row>
             <row><cell>102</cell><cell>0086</cell><cell>0090</cell><cell>0095</cell><cell>0099</cell><cell>0103</cell><cell>0107</cell><cell>0111</cell><cell>0116</cell><cell>0120</cell><cell>0124</cell><cell>0128</cell></row>
             <row><cell>103</cell><cell>0128</cell><cell>0133</cell><cell>0137</cell><cell>0141</cell><cell>0145</cell><cell>0149</cell><cell>0154</cell><cell>0158</cell><cell>0162</cell><cell>0166</cell><cell>0170</cell></row>
