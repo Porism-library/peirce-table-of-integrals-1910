@@ -1,0 +1,10 @@
+entry: ch3
+decisions:
+  - pdf_page: 34
+    where: "unnumbered identities after 213, the elliptic-integral line"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints a comma after the radical, before dx; added."
+summary: "One finding (claude), confirmed on the p. 30 (PDF 34) image and fixed: the comma before dx in the elliptic-integral line. Only findings-claude.yml could be located; no other reviewer's findings file was found under the expected names."

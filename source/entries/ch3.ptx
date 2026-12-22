@@ -837,7 +837,7 @@
             </md>
             <md>\frac{\sqrt{X}}{(x + a)(x + b)} = \frac{\sqrt{X}}{(b - a)(x + a)} + \frac{\sqrt{X}}{(a - b)(x + b)}.</md>
             <md>\frac{(x + a)\sqrt{X}}{x + b} = \sqrt{X} + \frac{(a - b)\sqrt{X}}{x + b}.</md>
-            <md>\int \sqrt{\frac{ax^2 + b}{a'x^2 + b'}}\, dx \text{ is an elliptic integral.}</md>
+            <md>\int \sqrt{\frac{ax^2 + b}{a'x^2 + b'}},\, dx \text{ is an elliptic integral.}</md>
             <md>\int \frac{x\sqrt{a + bx^2}}{\sqrt{a' + b'x^2}}\, dx = \frac{1}{b'\sqrt{b'}}\int \sqrt{ab' - a'b + by^2}\cdot dy,</md>
             where
             <md>y^2 = a' + b'x^2.</md>
