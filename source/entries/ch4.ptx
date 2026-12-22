@@ -1,8 +1,196 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: IV. Miscellaneous algebraic expressions -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 31 (PDF 35) -->
     <title>Miscellaneous algebraic expressions</title>
+
+    <!-- Original: formula 214 -->
+    <!-- The plus sign before a^2/2 is broken in the print (zoom p35a); read as +. -->
     <p>
-        Not yet transcribed (printed pages 31-34).
+        <md xml:id="ch4-eq-214">\int \sqrt{2ax - x^2}\cdot dx = \frac{x - a}{2}\sqrt{2ax - x^2} + \frac{a^2}{2}\sin^{-1}\frac{x - a}{a}. \tag{214}</md>
+    </p>
+
+    <!-- Original: formula 215 -->
+    <p>
+        <md>
+            <mrow xml:id="ch4-eq-215">\int \frac{dx}{\sqrt{2ax - x^2}} \amp = \versin^{-1}\frac{x}{a} = \cos^{-1}\left(1 - \frac{x}{a}\right) \tag{215}</mrow>
+            <mrow>\amp = 2\sin^{-1}\sqrt{\frac{x}{2a}}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 216 -->
+    <p>
+        <md>
+            <mrow xml:id="ch4-eq-216">\int \frac{x^n\, dx}{\sqrt{2ax - x^2}} \amp = -\frac{x^{n-1}\sqrt{2ax - x^2}}{n} \tag{216}</mrow>
+            <mrow>\amp \quad - \frac{a(1 - 2n)}{n}\int \frac{x^{n-1}\, dx}{\sqrt{2ax - x^2}}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 217 -->
+    <p>
+        <md>
+            <mrow xml:id="ch4-eq-217">\int \frac{dx}{x^n\sqrt{2ax - x^2}} \amp = \frac{\sqrt{2ax - x^2}}{a(1 - 2n)x^n} \tag{217}</mrow>
+            <mrow>\amp \quad + \frac{n - 1}{(2n - 1)a}\int \frac{dx}{x^{n-1}\sqrt{2ax - x^2}}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 218 -->
+    <p>
+        <md>
+            <mrow xml:id="ch4-eq-218">\int x^n\sqrt{2ax - x^2}\cdot dx \amp = -\frac{x^{n-1}\sqrt{(2ax - x^2)^3}}{n + 2} \tag{218}</mrow>
+            <mrow>\amp \quad + \frac{(2n + 1)a}{n + 2}\int x^{n-1}\sqrt{2ax - x^2}\cdot dx.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 219 -->
+    <p>
+        <md>
+            <mrow xml:id="ch4-eq-219">\int \frac{\sqrt{2ax - x^2}\cdot dx}{x^n} \amp = \frac{\sqrt{(2ax - x^2)^3}}{(3 - 2n)ax^n} \tag{219}</mrow>
+            <mrow>\amp \quad + \frac{n - 3}{(2n - 3)a}\int \frac{\sqrt{2ax - x^2}\cdot dx}{x^{n-1}}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 220 -->
+    <p>
+        <md xml:id="ch4-eq-220">\int \frac{dx}{x\sqrt{x^n - a^2}} = \frac{2}{an}\sec^{-1}\left(\frac{x^{\frac{n}{2}}}{a}\right). \tag{220}</md>
+    </p>
+
+    <!-- page 32 (PDF 36) -->
+    <!-- Original: formula 221 -->
+    <p>
+        <md xml:id="ch4-eq-221">\int \frac{dx}{x\sqrt{x^n + a^2}} = \frac{1}{an}\log\frac{\sqrt{a^2 + x^n} - a}{\sqrt{a^2 + x^n} + a}. \tag{221}</md>
+    </p>
+
+    <!-- Original: formula 222 -->
+    <p>
+        <md xml:id="ch4-eq-222">\int \frac{x^{\frac{1}{2}}\, dx}{\sqrt{a^3 - x^3}} = \frac{2}{3}\sin^{-1}\left(\frac{x}{a}\right)^{\frac{3}{2}}. \tag{222}</md>
+    </p>
+
+    <!-- Original: formula 223 -->
+    <!-- A speck before dx in the numerator (zoom p36b) is not transcribed.  The mark after the brace, before "where", is worn and looks like a period (zoom p36c); read as a comma, as in 224. -->
+    <p>
+        <md>
+            <mrow xml:id="ch4-eq-223">\int \frac{dx}{(a + bx^2)\sqrt{x}} \amp = \frac{1}{b\delta^3\sqrt{2}}\left\{\log\left(\frac{x + \delta^2 + \sqrt{2\delta^2 x}}{\sqrt{a + bx^2}}\right)\right. \tag{223}</mrow>
+            <mrow>\amp \quad \left. + \tan^{-1}\left(1 + \frac{\sqrt{2x}}{\delta}\right) - \tan^{-1}\left(1 - \frac{\sqrt{2x}}{\delta}\right)\right\}, \text{ where } b\delta^4 = a.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 224 -->
+    <!-- As printed: the coefficient is 1/(b delta sqrt 2), with no exponent on delta (zoom p36e, 600 dpi), where 223 has b delta^3 sqrt 2.  The 1 of the second tan^{-1} and the "= a" at the end are worn (zooms p36d, p36m); no period at the end. -->
+    <p>
+        <md>
+            <mrow xml:id="ch4-eq-224">\int \frac{\sqrt{x}\cdot dx}{a + bx^2} \amp = \frac{1}{b\delta\sqrt{2}}\left\{\tan^{-1}\left(1 + \frac{\sqrt{2x}}{\delta}\right) - \tan^{-1}\left(1 - \frac{\sqrt{2x}}{\delta}\right)\right. \tag{224}</mrow>
+            <mrow>\amp \quad \left. - \log\left(\frac{x + \delta^2 + \sqrt{2\delta^2 x}}{\sqrt{a + bx^2}}\right)\right\}, \text{ where } b\delta^4 = a</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 225 -->
+    <p>
+        <md xml:id="ch4-eq-225">\int \frac{x^{\frac{3}{2}}\cdot dx}{a + bx^2} = \frac{2\sqrt{x}}{b} - \frac{a}{b}\int \frac{dx}{(a + bx^2)\sqrt{x}}. \tag{225}</md>
+    </p>
+
+    <!-- Original: formula 226 -->
+    <p>
+        <md xml:id="ch4-eq-226">\int \frac{dx}{(a + bx^2)^2\sqrt{x}} = \frac{\sqrt{x}}{2a(a + bx^2)} + \frac{3}{4a}\int \frac{dx}{(a + bx^2)\sqrt{x}}. \tag{226}</md>
+    </p>
+
+    <!-- Original: formula 227 -->
+    <p>
+        <md xml:id="ch4-eq-227">\int \frac{\sqrt{x}\cdot dx}{(a + bx^2)^2} = \frac{x^{\frac{3}{2}}}{2a(a + bx^2)} + \frac{1}{4a}\int \frac{\sqrt{x}\cdot dx}{(a + bx^2)}. \tag{227}</md>
+    </p>
+
+    <p>
+        If <m>a_1</m>, <m>a_2</m>, <m>a_3</m>, etc., are the roots of the equation
+        <md>p_0x^n + p_1x^{n-1} + p_2x^{n-2} + \cdots + p_n = 0,</md>
+        the integrand in the expression
+        <md>\int \frac{(q_0x^m + q_1x^{m-1} + \cdots + q_n)\, dx}{(p_0x^n + p_1x^{n-1} + \cdots + p_n)\sqrt{a + bx + cx^2}},</md>
+        <!-- page 33 (PDF 37) -->
+        where <m>m \lt n</m>, may be expressed as the sum of a number of partial fractions of the form <m>\frac{A}{(x - a_k)^r\sqrt{a + bx + cx^2}}</m>, and these can be integrated by the aid of equations given above. Thus,
+    </p>
+
+    <!-- Original: formula 228 -->
+    <p>
+        <md>
+            <mrow xml:id="ch4-eq-228">\int \frac{(px + q)\, dx}{(x - a')(x - b')\sqrt{a + bx + cx^2}} \amp \tag{228}</mrow>
+            <mrow>\amp = \frac{q + a'p}{a' - b'}\int \frac{dx}{(x - a')\sqrt{a + bx + cx^2}}</mrow>
+            <mrow>\amp \quad - \frac{q + b'p}{a' - b'}\int \frac{dx}{(x - b')\sqrt{a + bx + cx^2}}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 229 -->
+    <!-- No punctuation at the ends of the lines (zooms p37c, p37d). -->
+    <p>
+        <md>
+            <mrow xml:id="ch4-eq-229">\int \frac{dx}{(a' + c'x^2)\sqrt{a + cx^2}} \amp \tag{229}</mrow>
+            <mrow>\amp = \frac{1}{\sqrt{a'(ac' - a'c)}}\tan^{-1} x\sqrt{\frac{(ac' - a'c)}{a'(a + cx^2)}}</mrow>
+            <mrow>\amp = \frac{1}{2\sqrt{a'(a'c - ac')}}\log\frac{\sqrt{a'(a + cx^2)} + x\sqrt{a'c - ac'}}{\sqrt{a'(a + cx^2)} - x\sqrt{a'c - ac'}}</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 230 -->
+    <p>
+        <md>
+            <mrow xml:id="ch4-eq-230">\int \frac{x\, dx}{(a' + c'x^2)\sqrt{a + cx^2}} \amp \tag{230}</mrow>
+            <mrow>\amp = \frac{1}{\sqrt{c'(a'c - ac')}}\tan^{-1}\sqrt{\frac{c'(a + cx^2)}{a'c - ac'}}</mrow>
+            <mrow>\amp = \frac{1}{2\sqrt{c'(ac' - a'c)}}\log\frac{\sqrt{c'(a + cx^2)} - \sqrt{ac' - a'c}}{\sqrt{c'(a + cx^2)} + \sqrt{ac' - a'c}}</mrow>
+        </md>
+    </p>
+
+    <!-- Original: formula 231 -->
+    <p>
+        <md>
+            <mrow xml:id="ch4-eq-231">\int f\left\{x, \sqrt[n]{\frac{a + bx}{a' + b'x}}\right\} dx \amp \tag{231}</mrow>
+            <mrow>\amp = n(a'b - ab')\int f\left(\frac{a - a'z^n}{b'z^n - b}, z\right)\cdot\frac{z^{n-1}\, dz}{(b'z^n - b)^2},</mrow>
+        </md>
+        where <m>z^n(a' + b'x) = a + bx</m>.
+    </p>
+
+    <!-- page 34 (PDF 38) -->
+    <!-- Original: formula 232 -->
+    <p>
+        <md>
+            <mrow xml:id="ch4-eq-232">\int f(x, \sqrt[n]{c + \sqrt[m]{a + bx}})\, dx \amp \tag{232}</mrow>
+            <mrow>\amp = \frac{mn}{b}\int f\left\{\frac{(z^n - c)^m - a}{b}, z\right\}(z^n - c)^{m-1}z^{n-1}\, dz,</mrow>
+        </md>
+        where <m>z^n = c + \sqrt[m]{a + bx}</m>.
+    </p>
+
+    <!-- Original: formula 233 -->
+    <p>
+        <md>
+            <mrow xml:id="ch4-eq-233">\int f\left\{x, \left[\frac{a + bx}{a' + b'x}\right]^{\frac{m}{n}}, \left[\frac{a + bx}{a' + b'x}\right]^{\frac{p}{q}}, \cdots\right\} dx \amp \tag{233}</mrow>
+            <mrow>\amp = s(a'b - ab')\int f\left\{\frac{a'y^s - a}{b - b'y^s}, y^{\frac{ms}{n}}, y^{\frac{ps}{q}}, \cdots\right\}\frac{y^{s-1}\, dy}{(b - b'y^s)^2},</mrow>
+        </md>
+        where <m>y^s(a' + b'x) = a + bx</m> and <m>s</m> is the least common multiple of <m>n</m>, <m>q</m>, etc.
+    </p>
+
+    <!-- Original: formula 234 -->
+    <p>
+        <md>
+            <mrow xml:id="ch4-eq-234">\int f(x, \sqrt{a + bx + x^2})\, dx \amp \tag{234}</mrow>
+            <mrow>\amp = 2\int f\left(\frac{2\sqrt{a}\cdot z - b}{1 - z^2}, \frac{z^2\sqrt{a} - bz + \sqrt{a}}{1 - z^2}\right)\cdot\frac{(z^2\sqrt{a} - bz + \sqrt{a})\, dz}{(1 - z^2)^2},</mrow>
+        </md>
+        where <m>xz + \sqrt{a} = \sqrt{a + bx + x^2}</m>.
+    </p>
+
+    <!-- Original: formula 235 -->
+    <p>
+        <md>
+            <mrow xml:id="ch4-eq-235">\int f(x, \sqrt{a + bx + x^2})\, dx \amp \tag{235}</mrow>
+            <mrow>\amp = \int f\left(\frac{u^2 - a}{b - 2u}, \frac{u^2 - bu + a}{2u - b}\right)\frac{2(bu - a - u^2)\, du}{(b - 2u)^2},</mrow>
+        </md>
+        where <m>u = \sqrt{a + bx + x^2} - x</m>.
+    </p>
+
+    <!-- A short centred rule is printed here, before the two unnumbered integrals; PreTeXt has no element for it. -->
+    <!-- Original: unnumbered formula -->
+    <!-- The mark between "=" and the fraction is the start of the fraction bar, not a minus sign (zoom p38i, 800 dpi). -->
+    <p>
+        <md xml:id="ch4-eq-x4-plus-a4">\int \frac{dx}{x^4 + a^4} = \frac{1}{4a^3\sqrt{2}}\left\{\log\left(\frac{x^2 + ax\sqrt{2} + a^2}{x^2 - ax\sqrt{2} + a^2}\right) + 2\tan^{-1}\left(\frac{ax\sqrt{2}}{a^2 - x^2}\right)\right\}.</md>
+    </p>
+
+    <!-- Original: unnumbered formula -->
+    <p>
+        <md xml:id="ch4-eq-x4-minus-a4">\int \frac{dx}{x^4 - a^4} = \frac{1}{4a^3}\left\{\log\left(\frac{x - a}{x + a}\right) - 2\tan^{-1}\left(\frac{x}{a}\right)\right\}.</md>
     </p>
 </chapter>
