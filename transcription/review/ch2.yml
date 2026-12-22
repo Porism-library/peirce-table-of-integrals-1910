@@ -1,0 +1,3 @@
+entry: ch2
+decisions: []
+summary: "The one reviewer (claude) reported no findings for PDF pages 9-19, and there was no checks file. A spot-check of PDF page 17 (formula 89 and the case ab'^2 - a'bb' + ca'^2 = 0) matched the transcription, so source/entries/ch2.ptx is unchanged."
