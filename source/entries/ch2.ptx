@@ -1,8 +1,540 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: II. Rational algebraic functions -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 5 (PDF 9) -->
     <title>Rational algebraic functions</title>
-    <p>
-        Not yet transcribed (printed pages 5-15).
-    </p>
+
+    <!-- Original: A. Expressions Involving (a + bx) -->
+    <section xml:id="ch2-section-a">
+        <title>Expressions Involving <m>(a + bx)</m></title>
+
+        <p>
+            The substitution of <m>y</m> or <m>z</m> for <m>x</m>, where <m>y \equiv a + bx</m>, <m>z \equiv (a + bx)/x</m>, gives
+        </p>
+
+        <!-- Original: formula 21 -->
+        <p>
+            <md xml:id="ch2-eq-21">\int (a + bx)^m\, dx = \frac{1}{b}\int y^m\, dy. \tag{21}</md>
+        </p>
+
+        <!-- Original: formula 22 -->
+        <p>
+            <md xml:id="ch2-eq-22">\int x(a + bx)^m\, dx = \frac{1}{b^2}\int y^m (y - a)\, dy. \tag{22}</md>
+        </p>
+
+        <!-- Original: formula 23 -->
+        <p>
+            <md xml:id="ch2-eq-23">\int x^n (a + bx)^m\, dx = \frac{1}{b^{n+1}}\int y^m (y - a)^n\, dy. \tag{23}</md>
+        </p>
+
+        <!-- Original: formula 24 -->
+        <p>
+            <md xml:id="ch2-eq-24">\int \frac{x^n\, dx}{(a + bx)^m} = \frac{1}{b^{n+1}}\int \frac{(y - a)^n\, dy}{y^m}. \tag{24}</md>
+        </p>
+
+        <!-- Original: formula 25 -->
+        <!-- The final period prints as a small broken mark like a "c" (zoom p9-25end); read as a period. -->
+        <p>
+            <md xml:id="ch2-eq-25">\int \frac{dx}{x^n (a + bx)^m} = -\frac{1}{a^{m+n-1}}\int \frac{(z - b)^{m+n-2}\, dz}{z^m}. \tag{25}</md>
+        </p>
+
+        <p>
+            Whence
+        </p>
+
+        <!-- Original: formula 26 -->
+        <p>
+            <md xml:id="ch2-eq-26">\int \frac{dx}{a + bx} = \frac{1}{b}\log (a + bx). \tag{26}</md>
+        </p>
+
+        <!-- Original: formula 27 -->
+        <p>
+            <md xml:id="ch2-eq-27">\int \frac{dx}{(a + bx)^2} = -\frac{1}{b(a + bx)}. \tag{27}</md>
+        </p>
+
+        <!-- Original: formula 28 -->
+        <p>
+            <md xml:id="ch2-eq-28">\int \frac{dx}{(a + bx)^3} = -\frac{1}{2b(a + bx)^2}. \tag{28}</md>
+        </p>
+
+        <!-- Original: formula 29 -->
+        <p>
+            <md xml:id="ch2-eq-29">\int \frac{x\, dx}{a + bx} = \frac{1}{b^2}[a + bx - a\log (a + bx)]. \tag{29}</md>
+        </p>
+
+        <!-- Original: formula 30 -->
+        <p>
+            <md xml:id="ch2-eq-30">\int \frac{x\, dx}{(a + bx)^2} = \frac{1}{b^2}\left[\log (a + bx) + \frac{a}{a + bx}\right]. \tag{30}</md>
+        </p>
+
+        <!-- page 6 (PDF 10) -->
+        <!-- Original: formula 31 -->
+        <p>
+            <md xml:id="ch2-eq-31">\int \frac{x\, dx}{(a + bx)^3} = \frac{1}{b^2}\left[-\frac{1}{a + bx} + \frac{a}{2(a + bx)^2}\right]. \tag{31}</md>
+        </p>
+
+        <!-- Original: formula 32 -->
+        <p>
+            <md xml:id="ch2-eq-32">\int \frac{x^2\, dx}{a + bx} = \frac{1}{b^3}\left[\tfrac{1}{2}(a + bx)^2 - 2a(a + bx) + a^2\log (a + bx)\right]. \tag{32}</md>
+        </p>
+
+        <!-- Original: formula 33 -->
+        <p>
+            <md xml:id="ch2-eq-33">\int \frac{x^2\, dx}{(a + bx)^2} = \frac{1}{b^3}\left[a + bx - 2a\log (a + bx) - \frac{a^2}{a + bx}\right]. \tag{33}</md>
+        </p>
+
+        <!-- Original: formula 34, with a footnote marked * after the formula -->
+        <p>
+            <md xml:id="ch2-eq-34">\int \frac{dx}{x(a + bx)} = -\frac{1}{a}\log \frac{a + bx}{x}. \tag{34}</md>
+            <!-- Original: footnote * to formula 34 --><fn xml:id="ch2-fn-34"><m>\displaystyle\int \frac{dx}{x^2(a + bx)} = -\frac{1}{ax} + \frac{b}{a^2}\log \frac{a + bx}{x}.</m></fn>
+        </p>
+
+        <!-- Original: formula 35 -->
+        <p>
+            <md xml:id="ch2-eq-35">\int \frac{dx}{x(a + bx)^2} = \frac{1}{a(a + bx)} - \frac{1}{a^2}\log \frac{a + bx}{x}. \tag{35}</md>
+        </p>
+
+        <!-- Original: formula 36 -->
+        <p>
+            <md xml:id="ch2-eq-36">\int \frac{(a + bx)\, dx}{a' + b'x} = \frac{bx}{b'} + \frac{ab' - a'b}{b'^2}\log (a' + b'x). \tag{36}</md>
+        </p>
+
+        <!-- Original: formula 37 -->
+        <p>
+            <md>
+                <mrow xml:id="ch2-eq-37">\int (a + bx)^n (a' + b'x)^m\, dx \amp = \frac{1}{(m + n + 1)b}\biggl((a + bx)^{n+1}(a' + b'x)^m \tag{37}</mrow>
+                <mrow>\amp \qquad - m(ab' - a'b)\int (a + bx)^n (a' + b'x)^{m-1}\, dx\biggr).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 38 -->
+        <!-- Specks after the first and third numerators' lines are not punctuation (zooms p10-38a, p10-38b). -->
+        <p>
+            <md>
+                <mrow xml:id="ch2-eq-38">\int \frac{(a + bx)^n\, dx}{(a' + b'x)^m} \amp = -\frac{1}{(m - 1)(ab' - a'b)}\biggl(\frac{(a + bx)^{n+1}}{(a' + b'x)^{m-1}} \tag{38}</mrow>
+                <mrow>\amp \qquad + (m - n - 2)b\int \frac{(a + bx)^n\, dx}{(a' + b'x)^{m-1}}\biggr)</mrow>
+                <mrow>\amp = -\frac{1}{(m - n - 1)b'}\biggl(\frac{(a + bx)^n}{(a' + b'x)^{m-1}}</mrow>
+                <mrow>\amp \qquad + n(ab' - a'b)\int \frac{(a + bx)^{n-1}\, dx}{(a' + b'x)^m}\biggr)</mrow>
+                <mrow>\amp = -\frac{1}{(m - 1)b'}\biggl(\frac{(a + bx)^n}{(a' + b'x)^{m-1}} - nb\int \frac{(a + bx)^{n-1}\, dx}{(a' + b'x)^{m-1}}\biggr).</mrow>
+            </md>
+        </p>
+
+        <!-- page 7 (PDF 11) -->
+        <!-- Original: formula 39 -->
+        <p>
+            <md xml:id="ch2-eq-39">\int \frac{dx}{(a + bx)(a' + b'x)} = \frac{1}{ab' - a'b}\cdot\log \frac{a' + b'x}{a + bx}. \tag{39}</md>
+        </p>
+
+        <!-- Original: formula 40 -->
+        <p>
+            <md>
+                <mrow xml:id="ch2-eq-40">\int \frac{dx}{(a + bx)^n (a' + b'x)^m} \amp \tag{40}</mrow>
+                <mrow>\amp = \frac{1}{(m - 1)(ab' - a'b)}\biggl(\frac{1}{(a + bx)^{n-1}(a' + b'x)^{m-1}}</mrow>
+                <mrow>\amp \qquad - (m + n - 2)b\int \frac{dx}{(a + bx)^n (a' + b'x)^{m-1}}\biggr).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 41 -->
+        <p>
+            <md>
+                <mrow xml:id="ch2-eq-41">\int \frac{x\, dx}{(a + bx)(a' + b'x)} \amp \tag{41}</mrow>
+                <mrow>\amp = \frac{1}{ab' - a'b}\biggl(\frac{a}{b}\log (a + bx) - \frac{a'}{b'}\log (a' + b'x)\biggr).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 42 -->
+        <p>
+            <md>
+                <mrow xml:id="ch2-eq-42">\int \frac{dx}{(a + bx)^2(a' + b'x)} \amp \tag{42}</mrow>
+                <mrow>\amp = \frac{1}{ab' - a'b}\biggl(\frac{1}{a + bx} + \frac{b'}{ab' - a'b}\log \frac{a' + b'x}{a + bx}\biggr).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 43 -->
+        <p>
+            <md>
+                <mrow xml:id="ch2-eq-43">\int \frac{x\, dx}{(a + bx)^2(a' + b'x)} \amp \tag{43}</mrow>
+                <mrow>\amp = \frac{-a}{b(ab' - a'b)(a + bx)} - \frac{a'}{(ab' - a'b)^2}\log \frac{a' + b'x}{a + bx}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 44 -->
+        <p>
+            <md>
+                <mrow xml:id="ch2-eq-44">\int \frac{x^2\, dx}{(a + bx)^2(a' + b'x)} \amp = \frac{a^2}{b^2(ab' - a'b)(a + bx)} \tag{44}</mrow>
+                <mrow>\amp \qquad + \frac{1}{(ab' - a'b)^2}\biggl[\frac{a'^2}{b'}\log (a' + b'x) + \frac{a(ab' - 2a'b)}{b^2}\log (a + bx)\biggr].</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 45 -->
+        <p>
+            <md xml:id="ch2-eq-45">\int (a + bx)^{\frac{1}{n}}\, dx = \frac{n}{(n + 1)b}(a + bx)^{\frac{n+1}{n}}. \tag{45}</md>
+        </p>
+
+        <!-- Original: formula 46 -->
+        <p>
+            <md xml:id="ch2-eq-46">\int \frac{dx}{(a + bx)^{\frac{1}{n}}} = \frac{n}{(n - 1)b}(a + bx)^{\frac{n-1}{n}}. \tag{46}</md>
+        </p>
+    </section>
+
+    <!-- page 8 (PDF 12) -->
+    <!-- Original: B. Expressions Involving (a + bx^n) -->
+    <section xml:id="ch2-section-b">
+        <title>Expressions Involving <m>(a + bx^n)</m></title>
+
+        <!-- Original: formula 47 -->
+        <p>
+            <md xml:id="ch2-eq-47">\int \frac{dx}{c^2 + x^2} = \frac{1}{c}\tan^{-1}\frac{x}{c} = \frac{1}{c}\sin^{-1}\frac{x}{\sqrt{x^2 + c^2}}. \tag{47}</md>
+        </p>
+
+        <!-- Original: formula 48, with a footnote marked * after the formula -->
+        <p>
+            <md xml:id="ch2-eq-48">\int \frac{dx}{c^2 - x^2} = \frac{1}{2c}\log \frac{c + x}{c - x}, \quad \int \frac{dx}{x^2 - c^2} = \frac{1}{2c}\log \frac{x - c}{x + c}. \tag{48}</md>
+            <!-- Original: footnote * to formula 48 --><fn xml:id="ch2-fn-48"><m>\displaystyle\int \frac{dx}{c^2 - x^2} = \frac{1}{c}\tanh^{-1}\left(\frac{x}{c}\right)</m>; <m>\displaystyle\int \frac{dx}{x^2 - c^2} = -\frac{1}{c}\ctnh^{-1}\left(\frac{x}{c}\right).</m></fn>
+        </p>
+
+        <!-- Original: formula 49 -->
+        <!-- No period at the end on the page (zoom p12-49end). -->
+        <p>
+            <md xml:id="ch2-eq-49">\int \frac{dx}{a + bx^2} = \frac{1}{\sqrt{ab}}\tan^{-1}\left(x\sqrt{\frac{b}{a}}\right), \text{ or } \frac{1}{\sqrt{-ab}}\cdot\tanh^{-1}\left(x\sqrt{\frac{-b}{a}}\right) \tag{49}</md>
+        </p>
+
+        <!-- Original: formula 50 -->
+        <p>
+            <md xml:id="ch2-eq-50">\int \frac{dx}{a + bx^2} = \frac{1}{2\sqrt{-ab}}\log \frac{\sqrt{a} + x\sqrt{-b}}{\sqrt{a} - x\sqrt{-b}}, \text{ if } a \gt 0,\ b \lt 0. \tag{50}</md>
+        </p>
+
+        <!-- Original: formula 51 -->
+        <p>
+            <md xml:id="ch2-eq-51">\int \frac{dx}{(a + bx^2)^2} = \frac{x}{2a(a + bx^2)} + \frac{1}{2a}\int \frac{dx}{a + bx^2}. \tag{51}</md>
+        </p>
+
+        <!-- Original: formula 52 -->
+        <!-- No period at the end on the page (zoom p12-52end). -->
+        <p>
+            <md xml:id="ch2-eq-52">\int \frac{dx}{(a + bx^2)^{m+1}} = \frac{1}{2ma}\,\frac{x}{(a + bx^2)^m} + \frac{2m - 1}{2ma}\int \frac{dx}{(a + bx^2)^m} \tag{52}</md>
+        </p>
+
+        <!-- Original: formula 53 -->
+        <p>
+            <md xml:id="ch2-eq-53">\int \frac{x\, dx}{a + bx^2} = \frac{1}{2b}\log \left(x^2 + \frac{a}{b}\right). \tag{53}</md>
+        </p>
+
+        <!-- Original: formula 54 -->
+        <p>
+            <md xml:id="ch2-eq-54">\int \frac{x\, dx}{(a + bx^2)^{m+1}} = \frac{1}{2}\int \frac{dz}{(a + bz)^{m+1}}, \text{ where } z = x^2. \tag{54}</md>
+        </p>
+
+        <!-- Original: formula 55 -->
+        <p>
+            <md xml:id="ch2-eq-55">\int \frac{dx}{x(a + bx^2)} = \frac{1}{2a}\log \frac{x^2}{a + bx^2}. \tag{55}</md>
+        </p>
+
+        <!-- Original: formula 56 -->
+        <p>
+            <md xml:id="ch2-eq-56">\int \frac{x^2\, dx}{a + bx^2} = \frac{x}{b} - \frac{a}{b}\int \frac{dx}{a + bx^2}. \tag{56}</md>
+        </p>
+
+        <!-- Original: formula 57 -->
+        <p>
+            <md xml:id="ch2-eq-57">\int \frac{dx}{x^2(a + bx^2)} = -\frac{1}{ax} - \frac{b}{a}\int \frac{dx}{a + bx^2}. \tag{57}</md>
+        </p>
+
+        <!-- Original: formula 58 -->
+        <p>
+            <md xml:id="ch2-eq-58">\int \frac{x^2\, dx}{(a + bx^2)^{m+1}} = \frac{-x}{2mb(a + bx^2)^m} + \frac{1}{2mb}\int \frac{dx}{(a + bx^2)^m}. \tag{58}</md>
+        </p>
+
+        <!-- Original: formula 59 -->
+        <p>
+            <md xml:id="ch2-eq-59">\int \frac{dx}{x^2(a + bx^2)^{m+1}} = \frac{1}{a}\int \frac{dx}{x^2(a + bx^2)^m} - \frac{b}{a}\int \frac{dx}{(a + bx^2)^{m+1}}. \tag{59}</md>
+        </p>
+
+        <!-- page 9 (PDF 13) -->
+        <!-- This page is set sideways (rotated a quarter turn) in the original. -->
+        <!-- Original: formula 60 -->
+        <p>
+            <md xml:id="ch2-eq-60">\int \frac{dx}{a + bx^3} = \frac{k}{3a}\left[\tfrac{1}{2}\log \left(\frac{(k + x)^2}{k^2 - kx + x^2}\right) + \sqrt{3}\tan^{-1}\frac{2x - k}{k\sqrt{3}}\right], \text{ where } bk^3 = a. \tag{60}</md>
+        </p>
+
+        <!-- Original: formula 61 -->
+        <!-- As printed: the exponent in the denominator prints as 8 (a + bx^8), with two closed loops, where formula 60 and "where bk^3 = a" have 3 (zoom p13-exp2, 1200 dpi). -->
+        <p>
+            <md xml:id="ch2-eq-61">\int \frac{x\, dx}{a + bx^8} = \frac{1}{3bk}\left[\tfrac{1}{2}\log \left(\frac{k^2 - kx + x^2}{(k + x)^2}\right) + \sqrt{3}\tan^{-1}\frac{2x - k}{k\sqrt{3}}\right], \text{ where } bk^3 = a. \tag{61}</md>
+        </p>
+
+        <!-- Original: formula 62 (printed on one line with formula 63) -->
+        <p>
+            <md xml:id="ch2-eq-62">\int \frac{dx}{x(a + bx^n)} = \frac{1}{an}\log \frac{x^n}{a + bx^n}. \tag{62}</md>
+        </p>
+
+        <!-- Original: formula 63 -->
+        <p>
+            <md xml:id="ch2-eq-63">\int \frac{dx}{(a + bx^n)^{m+1}} = \frac{1}{a}\int \frac{dx}{(a + bx^n)^m} - \frac{b}{a}\int \frac{x^n\, dx}{(a + bx^n)^{m+1}}. \tag{63}</md>
+        </p>
+
+        <!-- Original: formula 64 -->
+        <p>
+            <md xml:id="ch2-eq-64">\int \frac{x^m\, dx}{(a + bx^n)^{p+1}} = \frac{1}{b}\int \frac{x^{m-n}\, dx}{(a + bx^n)^p} - \frac{a}{b}\int \frac{x^{m-n}\, dx}{(a + bx^n)^{p+1}}. \tag{64}</md>
+        </p>
+
+        <!-- Original: formula 65 -->
+        <p>
+            <md xml:id="ch2-eq-65">\int \frac{dx}{x^m(a + bx^n)^{p+1}} = \frac{1}{a}\int \frac{dx}{x^m(a + bx^n)^p} - \frac{b}{a}\int \frac{dx}{x^{m-n}(a + bx^n)^{p+1}}. \tag{65}</md>
+        </p>
+
+        <!-- Original: formula 66 -->
+        <!-- One left brace embraces four alternative right-hand sides, each a line of its own; kept as one array. -->
+        <p>
+            <md xml:id="ch2-eq-66">\int x^{m-1}(a + bx^n)^p\, dx = \left\{\begin{array}{ll}
+                \dfrac{1}{b(m + np)} \amp \biggl[x^{m-n}(a + bx^n)^{p+1} - (m - n)a\displaystyle\int x^{m-n-1}(a + bx^n)^p\, dx\biggr].\\[2ex]
+                \dfrac{1}{m + np} \amp \biggl[x^m(a + bx^n)^p + npa\displaystyle\int x^{m-1}(a + bx^n)^{p-1}\, dx\biggr].\\[2ex]
+                \dfrac{1}{ma} \amp \biggl[x^m(a + bx^n)^{p+1} - (m + np + n)b\displaystyle\int x^{m+n-1}(a + bx^n)^p\, dx\biggr].\\[2ex]
+                \dfrac{1}{an(p + 1)} \amp \biggl[-x^m(a + bx^n)^{p+1} + (m + np + n)\displaystyle\int x^{m-1}(a + bx^n)^{p+1}\, dx\biggr].
+                \end{array}\right. \tag{66}</md>
+        </p>
+    </section>
+
+    <!-- page 10 (PDF 14) -->
+    <!-- Original: C. Expressions Involving (a + bx + cx^2) -->
+    <section xml:id="ch2-section-c">
+        <title>Expressions Involving <m>(a + bx + cx^2)</m></title>
+
+        <p>
+            Let <m>X = a + bx + cx^2</m> and <m>q = 4ac - b^2</m>, then
+        </p>
+
+        <!-- Original: formula 67 -->
+        <!-- No period at the end on the page (zoom p14-67end).  The c of the last numerator 2cx + b is worn (looks like r); read as c. -->
+        <p>
+            <md xml:id="ch2-eq-67">\int \frac{dx}{X} = \frac{2}{\sqrt{q}}\tan^{-1}\frac{2cx + b}{\sqrt{q}}, \text{ or } -\frac{2}{\sqrt{-q}}\cdot\tanh^{-1}\frac{2cx + b}{\sqrt{-q}} \tag{67}</md>
+        </p>
+
+        <!-- Original: formula 68 -->
+        <p>
+            <md xml:id="ch2-eq-68">\int \frac{dx}{X} = \frac{1}{\sqrt{-q}}\log \frac{2cx + b - \sqrt{-q}}{2cx + b + \sqrt{-q}}, \text{ when } q \lt 0. \tag{68}</md>
+        </p>
+
+        <!-- Original: formula 69 -->
+        <p>
+            <md xml:id="ch2-eq-69">\int \frac{dx}{X^2} = \frac{2cx + b}{qX} + \frac{2c}{q}\int \frac{dx}{X}. \tag{69}</md>
+        </p>
+
+        <!-- Original: formula 70 -->
+        <p>
+            <md xml:id="ch2-eq-70">\int \frac{dx}{X^3} = \frac{2cx + b}{q}\left(\frac{1}{2X^2} + \frac{3c}{qX}\right) + \frac{6c^2}{q^2}\int \frac{dx}{X}. \tag{70}</md>
+        </p>
+
+        <!-- Original: formula 71 -->
+        <p>
+            <md xml:id="ch2-eq-71">\int \frac{dx}{X^{n+1}} = \frac{2cx + b}{nqX^n} + \frac{2(2n - 1)c}{qn}\int \frac{dx}{X^n}. \tag{71}</md>
+        </p>
+
+        <!-- Original: formula 72 -->
+        <p>
+            <md xml:id="ch2-eq-72">\int \frac{x\, dx}{X} = \frac{1}{2c}\log X - \frac{b}{2c}\int \frac{dx}{X}. \tag{72}</md>
+        </p>
+
+        <!-- Original: formula 73 -->
+        <p>
+            <md xml:id="ch2-eq-73">\int \frac{x\, dx}{X^2} = -\frac{bx + 2a}{qX} - \frac{b}{q}\int \frac{dx}{X}. \tag{73}</md>
+        </p>
+
+        <!-- Original: formula 74 -->
+        <p>
+            <md xml:id="ch2-eq-74">\int \frac{x\, dx}{X^{n+1}} = -\frac{2a + bx}{nqX^n} - \frac{b(2n - 1)}{nq}\int \frac{dx}{X^n}. \tag{74}</md>
+        </p>
+
+        <!-- Original: formula 75 -->
+        <p>
+            <md xml:id="ch2-eq-75">\int \frac{x^2}{X}\, dx = \frac{x}{c} - \frac{b}{2c^2}\log X + \frac{b^2 - 2ac}{2c^2}\int \frac{dx}{X}. \tag{75}</md>
+        </p>
+
+        <!-- Original: formula 76 -->
+        <p>
+            <md xml:id="ch2-eq-76">\int \frac{x^2}{X^2}\, dx = \frac{(b^2 - 2ac)x + ab}{cqX} + \frac{2a}{q}\int \frac{dx}{X}. \tag{76}</md>
+        </p>
+
+        <!-- Original: formula 77 -->
+        <p>
+            <md>
+                <mrow xml:id="ch2-eq-77">\int \frac{x^m\, dx}{X^{n+1}} \amp = -\frac{x^{m-1}}{(2n - m + 1)cX^n} - \frac{n - m + 1}{2n - m + 1}\cdot\frac{b}{c}\int \frac{x^{m-1}\, dx}{X^{n+1}} \tag{77}</mrow>
+                <mrow>\amp \qquad + \frac{m - 1}{2n - m + 1}\cdot\frac{a}{c}\int \frac{x^{m-2}\, dx}{X^{n+1}}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 11 (PDF 15) -->
+        <!-- Original: formula 78 -->
+        <p>
+            <md xml:id="ch2-eq-78">\int \frac{dx}{xX} = \frac{1}{2a}\log \frac{x^2}{X} - \frac{b}{2a}\int \frac{dx}{X}. \tag{78}</md>
+        </p>
+
+        <!-- Original: formula 79 -->
+        <p>
+            <md xml:id="ch2-eq-79">\int \frac{dx}{x^2X} = \frac{b}{2a^2}\log \frac{X}{x^2} - \frac{1}{ax} + \left(\frac{b^2}{2a^2} - \frac{c}{a}\right)\int \frac{dx}{X}. \tag{79}</md>
+        </p>
+
+        <!-- Original: formula 80 -->
+        <p>
+            <md>
+                <mrow xml:id="ch2-eq-80">\int \frac{dx}{x^mX^{n+1}} \amp = -\frac{1}{(m - 1)ax^{m-1}X^n} - \frac{n + m - 1}{m - 1}\cdot\frac{b}{a}\int \frac{dx}{x^{m-1}X^{n+1}} \tag{80}</mrow>
+                <mrow>\amp \qquad - \frac{2n + m - 1}{m - 1}\cdot\frac{c}{a}\int \frac{dx}{x^{m-2}X^{n+1}}.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 81 -->
+        <p>
+            <md xml:id="ch2-eq-81">\int X^n\, dx = \frac{1}{2(2n + 1)c}\left((b + 2cx)X^n + nq\int X^{n-1}\, dx\right). \tag{81}</md>
+        </p>
+
+        <!-- Original: formula 82 -->
+        <p>
+            <md xml:id="ch2-eq-82">\int \frac{dx}{xX^n} = \frac{1}{2a(n - 1)X^{n-1}} - \frac{b}{2a}\int \frac{dx}{X^n} + \frac{1}{a}\int \frac{dx}{xX^{n-1}}. \tag{82}</md>
+        </p>
+
+        <!-- Original: formula 83 -->
+        <p>
+            <md>
+                <mrow xml:id="ch2-eq-83">\int \frac{dx}{(a' + b'x)X} \amp = \frac{1}{2(ab'^2 - a'bb' + a'^2c)}\biggl(b'(\log (a' + b'x)^2 \tag{83}</mrow>
+                <mrow>\amp \qquad - \log X) + (2a'c - bb')\int \frac{dx}{X}\biggr).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 84 -->
+        <p>
+            <md xml:id="ch2-eq-84">\int (a' + b'x)X^n\, dx = \frac{b'X^{n+1}}{2(n + 1)c} + \frac{2a'c - bb'}{2c}\int X^n\, dx. \tag{84}</md>
+        </p>
+
+        <!-- Original: formula 85 -->
+        <p>
+            <md xml:id="ch2-eq-85">\int \frac{(a' + b'x)\, dx}{X^n} = -\frac{b'}{2(n - 1)cX^{n-1}} + \frac{2a'c - bb'}{2c}\int \frac{dx}{X^n}. \tag{85}</md>
+        </p>
+
+        <!-- Original: formula 86 -->
+        <p>
+            <md>
+                <mrow xml:id="ch2-eq-86">\int (a' + b'x)^m X^n\, dx \amp = \frac{1}{(m + 2n + 1)c}\biggl(b'(a' + b'x)^{m-1}X^{n+1} \tag{86}</mrow>
+                <mrow>\amp \qquad + (m + n)(2a'c - bb')\int (a' + b'x)^{m-1}X^n\, dx</mrow>
+                <mrow>\amp \qquad - (m - 1)(ab'^2 - a'bb' + ca'^2)\int (a' + b'x)^{m-2}X^n\, dx\biggr).</mrow>
+            </md>
+        </p>
+
+        <!-- page 12 (PDF 16) -->
+        <!-- Original: formula 87 -->
+        <!-- The minus in (m - 2n + 1) has a speck beside it; a dot after the last X^n, inside the closing parenthesis, is a speck, not a period (zooms p16-87m, p16-87end). No period at the end. -->
+        <p>
+            <md>
+                <mrow xml:id="ch2-eq-87">\int \frac{(a' + b'x)^m\, dx}{X^n} \amp = \frac{1}{q(n - 1)}\biggl(\frac{(b + 2cx)(a' + b'x)^m}{X^{n-1}} \tag{87}</mrow>
+                <mrow>\amp \qquad - 2(m - 2n + 3)c\int \frac{(a' + b'x)^m\, dx}{X^{n-1}}</mrow>
+                <mrow>\amp \qquad + m(2a'c - bb')\int \frac{(a' + b'x)^{m-1}\, dx}{X^{n-1}}\biggr)</mrow>
+                <mrow>\amp = \frac{1}{(m - 2n + 1)c}\biggl(\frac{b'(a' + b'x)^{m-1}}{X^{n-1}}</mrow>
+                <mrow>\amp \qquad + (m - n)(2a'c - bb')\int \frac{(a' + b'x)^{m-1}\, dx}{X^n}</mrow>
+                <mrow>\amp \qquad - (m - 1)(ab'^2 - a'bb' + ca'^2)\int \frac{(a' + b'x)^{m-2}\, dx}{X^n}\biggr)</mrow>
+            </md>
+        </p>
+
+        <!-- Original: formula 88 -->
+        <p>
+            <md>
+                <mrow xml:id="ch2-eq-88">\int \frac{X^n\, dx}{(a' + b'x)^m} \amp \tag{88}</mrow>
+                <mrow>\amp = \frac{1}{b'^2(m - 1)}\biggl(\frac{-b'X^n}{(a' + b'x)^{m-1}}</mrow>
+                <mrow>\amp \qquad + n(bb' - 2a'c)\int \frac{X^{n-1}\, dx}{(a' + b'x)^{m-1}}</mrow>
+                <mrow>\amp \qquad + 2nc\int \frac{X^{n-1}\, dx}{(a' + b'x)^{m-2}}\biggr)</mrow>
+                <mrow>\amp = -\frac{1}{(m - 2n - 1)b'^2}\biggl(\frac{+b'X^n}{(a' + b'x)^{m-1}}</mrow>
+                <mrow>\amp \qquad + 2b'n(ab'^2 - a'bb' + ca'^2)\int \frac{X^{n-1}\, dx}{(a' + b'x)^m}</mrow>
+                <mrow>\amp \qquad + n(bb' - 2a'c)\int \frac{X^{n-1}\, dx}{(a' + b'x)^{m-1}}\biggr).</mrow>
+            </md>
+        </p>
+
+        <!-- page 13 (PDF 17) -->
+        <!-- Original: formula 89 -->
+        <p>
+            <md>
+                <mrow xml:id="ch2-eq-89">\int \frac{dx}{(a' + b'x)^mX^n} \amp \tag{89}</mrow>
+                <mrow>\amp = -\frac{1}{(m - 1)(ab'^2 - a'bb' + ca'^2)}\biggl(\frac{b'}{(a' + b'x)^{m-1}X^{n-1}}</mrow>
+                <mrow>\amp \qquad + (m + n - 2)(bb' - 2ca')\int \frac{dx}{(a' + b'x)^{m-1}X^n}</mrow>
+                <mrow>\amp \qquad + (m + 2n - 3)c\int \frac{dx}{(a' + b'x)^{m-2}X^n}\biggr)</mrow>
+                <mrow>\amp = \frac{1}{2(ab'^2 - a'bb' + ca'^2)}\biggl(\frac{b'}{(n - 1)(a' + b'x)^{m-1}X^{n-1}}</mrow>
+                <mrow>\amp \qquad + (2a'c - bb')\int \frac{dx}{(a' + b'x)^{m-1}X^n}</mrow>
+                <mrow>\amp \qquad + \frac{(m + 2n - 3)b'^2}{n + 1}\int \frac{dx}{(a' + b'x)^mX^{n-1}}\biggr).</mrow>
+            </md>
+        </p>
+
+        <p>
+            If <m>ab'^2 - a'bb' + ca'^2 = 0</m>,
+            <md>
+                <mrow>\int \frac{dx}{(a' + b'x)^mX^n} \amp </mrow>
+                <mrow>\amp = \frac{-1}{(m + n - 1)(bb' - 2a'c)}\biggl(\frac{b'}{(a' + b'x)^mX^{n-1}}</mrow>
+                <mrow>\amp \qquad + (m + 2n - 2)c\int \frac{dx}{(a' + b'x)^{m-1}X^n}\biggr).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: D. Rational Fractions -->
+    <section xml:id="ch2-section-d">
+        <title>Rational Fractions</title>
+
+        <p>
+            Every proper fraction can be represented by the general form:
+            <md>\frac{f(x)}{F(x)} = \frac{g_1x^{n-1} + g_2x^{n-2} + g_3x^{n-3} + \cdots + g_n}{x^n + k_1x^{n-1} + k_2x^{n-2} + \cdots + k_n}.</md>
+        </p>
+
+        <p>
+            If <m>a</m>, <m>b</m>, <m>c</m>, etc., are the roots of the equation <m>F(x) = 0</m>, so that
+            <md>F(x) = (x - a)^p (x - b)^q (x - c)^r \cdots,</md>
+            <!-- page 14 (PDF 18) -->
+            then
+            <!-- As printed: the numerator B^q at the end of the second line has a superscript q, where A_p and C_r have subscripts (zoom p18-Bq). -->
+            <md>
+                <mrow>\frac{f(x)}{F(x)} \amp = \frac{A_1}{(x - a)^p} + \frac{A_2}{(x - a)^{p-1}} + \frac{A_3}{(x - a)^{p-2}} + \cdots + \frac{A_p}{x - a}</mrow>
+                <mrow>\amp \qquad + \frac{B_1}{(x - b)^q} + \frac{B_2}{(x - b)^{q-1}} + \frac{B_3}{(x - b)^{q-2}} + \cdots + \frac{B^q}{x - b}</mrow>
+                <mrow>\amp \qquad + \frac{C_1}{(x - c)^r} + \frac{C_2}{(x - c)^{r-1}} + \frac{C_3}{(x - c)^{r-2}} + \cdots + \frac{C_r}{x - c}</mrow>
+                <mrow>\amp \qquad + \quad \cdots \qquad \cdots \qquad \cdots \qquad \cdots \qquad \cdots,</mrow>
+            </md>
+            where the numerators of the separate fractions may be determined by the equations
+            <md>A_m = \frac{\phi_1^{[m-1]}(a)}{(m - 1)!}, \quad B_m = \frac{\phi_2^{[m-1]}(b)}{(m - 1)!} \quad \text{etc., etc.}</md>
+            <md>\phi_1(x) = \frac{f(x)(x - a)^p}{F(x)}, \quad \phi_2(x) = \frac{f(x)(x - b)^q}{F(x)}, \text{ etc., etc.}</md>
+        </p>
+
+        <p>
+            If <m>a</m>, <m>b</m>, <m>c</m>, etc., are single roots, then <m>p = q = r = \cdots = 1</m>, and
+            <md>\frac{f(x)}{F(x)} = \frac{A}{x - a} + \frac{B}{x - b} + \frac{C}{x - c}\cdots</md>
+            where
+            <md>A = \frac{f(a)}{F'(a)}, \quad B = \frac{f(b)}{F'(b)}, \text{ etc.}</md>
+        </p>
+
+        <p>
+            The simpler fractions, into which the original fraction is thus divided, may be integrated by means of the formulas:
+        </p>
+
+        <!-- Original: formula 90 -->
+        <p>
+            <md xml:id="ch2-eq-90">\int \frac{h\, dx}{(mx + n)^l} = \int \frac{h\, d(mx + n)}{m(mx + n)^l} = \frac{h}{m(1 - l)(mx + n)^{l-1}}, \tag{90}</md>
+            and
+            <md>\int \frac{h\, dx}{mx + n} = \frac{h}{m}\log (mx + n).</md>
+        </p>
+
+        <!-- page 15 (PDF 19) -->
+        <p>
+            If any of the roots of the equation <m>f(x) = 0</m> are imaginary, the parts of the integral which arise from conjugate roots can be combined and the integral brought into a real form. The following formula, in which <m>i = \sqrt{-1}</m>, is often useful in combining logarithms of conjugate complex quantities:
+            <md>\log (x \pm yi) = \tfrac{1}{2}\log (x^2 + y^2) \pm i\tan^{-1}\frac{y}{x}.</md>
+        </p>
+
+        <p>
+            The identities given below are sometimes convenient:
+            <md>\frac{1}{(a + bx^2)(a' + b'x^2)} \equiv \frac{1}{a'b - ab'}\cdot\left[\frac{b}{a + bx^2} - \frac{b'}{a' + b'x^2}\right],</md>
+            <!-- The plus sign in the numerator l + mx^n and the l of l(ml - nk) have specks beneath them (zoom p19-lmx); read as + and l. -->
+            <md>
+                <mrow>\frac{m + nx}{(k + lx)(a + bx + cx^2)} \equiv \frac{1}{al^2 + ck^2 - bkl}\cdot</mrow>
+                <mrow>\qquad \left[\frac{l(ml - nk)}{k + lx} + \frac{c(nk - ml)x + (aln + ckm - blm)}{a + bx + cx^2}\right],</mrow>
+            </md>
+            <md>\frac{l + mx^n}{(a + bx^n)(a' + b'x^n)} \equiv \frac{1}{a'b - ab'}\cdot\left[\frac{bl - am}{a + bx^n} + \frac{a'm - b'l}{a' + b'x^n}\right].</md>
+            <md>\frac{1}{(x + a)(x + b)(x + c)} = \frac{A}{x + a} + \frac{B}{x + b} + \frac{C}{x + c},</md>
+            where
+            <md>A = \frac{1}{(a - b)(a - c)}, \ B = \frac{1}{(b - c)(b - a)}, \ C = \frac{1}{(c - a)(c - b)}.</md>
+            <md>\frac{1}{(x + a)(x + b)(x + c)(x + g)} = \frac{A}{x + a} + \frac{B}{x + b} + \frac{C}{x + c} + \frac{G}{x + g};</md>
+            where
+            <md>A = \frac{1}{(b - a)(c - a)(g - a)}, \quad B = \frac{1}{(a - b)(c - b)(g - b)}, \text{ etc.}</md>
+        </p>
+    </section>
 </chapter>
