@@ -67,11 +67,11 @@
     </p>
 
     <!-- Original: formula 223 -->
-    <!-- A speck before dx in the numerator (zoom p36b) is not transcribed.  The mark after the brace, before "where", is worn and looks like a period (zoom p36c); read as a comma, as in 224. -->
+    <!-- A speck before dx in the numerator (zoom p36b) is not transcribed.  The mark after the brace, before "where", is a period with no tail (zooms p36c, p36-223dot), where 224 prints a comma; kept as printed. -->
     <p>
         <md>
             <mrow xml:id="ch4-eq-223">\int \frac{dx}{(a + bx^2)\sqrt{x}} \amp = \frac{1}{b\delta^3\sqrt{2}}\left\{\log\left(\frac{x + \delta^2 + \sqrt{2\delta^2 x}}{\sqrt{a + bx^2}}\right)\right. \tag{223}</mrow>
-            <mrow>\amp \quad \left. + \tan^{-1}\left(1 + \frac{\sqrt{2x}}{\delta}\right) - \tan^{-1}\left(1 - \frac{\sqrt{2x}}{\delta}\right)\right\}, \text{ where } b\delta^4 = a.</mrow>
+            <mrow>\amp \quad \left. + \tan^{-1}\left(1 + \frac{\sqrt{2x}}{\delta}\right) - \tan^{-1}\left(1 - \frac{\sqrt{2x}}{\delta}\right)\right\}. \text{ where } b\delta^4 = a.</mrow>
         </md>
     </p>
 
