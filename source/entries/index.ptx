@@ -1,7 +1,195 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="book-index" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 152 (PDF 156) -->
     <title>Page index</title>
-    <p>
-        Not yet transcribed (printed pages 152).
-    </p>
+    <!-- The page prints its title as "PAGE INDEX." in capitals. Leader dots between subject and pages are typography and are not transcribed. Ditto marks (printed as opening double quotes, one under each word of the line above) are written <lq/>. -->
+
+    <paragraphs xml:id="index-integrals">
+        <title>Integrals</title>
+        <tabular halign="left">
+            <col/>
+            <col halign="right"/>
+            <row header="yes">
+                <cell/>
+                <cell>Pages</cell>
+            </row>
+            <row>
+                <cell>Fundamental forms</cell>
+                <cell><xref ref="ch1" text="custom">3, 4</xref></cell>
+            </row>
+            <row>
+                <cell>Rational algebraic expressions involving <m>(a + bx)</m> and <m>(a' + b'x)</m></cell>
+                <cell><xref ref="ch2-section-a" text="custom">5, 7</xref></cell>
+            </row>
+            <row>
+                <cell><lq/> <lq/> <lq/> <lq/> <m>(a + bx^n)</m></cell>
+                <cell><xref ref="ch2-section-b" text="custom">8, 9</xref></cell>
+            </row>
+            <row>
+                <cell><lq/> <lq/> <lq/> <lq/> <m>(a + bx + cx^2)</m></cell>
+                <cell><xref ref="ch2-section-c" text="custom">10, 11</xref></cell>
+            </row>
+            <row>
+                <cell><lq/> <lq/> <lq/> <lq/> <m>(a' + b'x)</m> and <m>(a + bx + cx^2)</m></cell>
+                <cell><xref ref="ch2-eq-83" text="custom">11<ndash/>13</xref></cell>
+            </row>
+            <row>
+                <cell>Rational fractions</cell>
+                <cell><xref ref="ch2-section-d" text="custom">13, 14</xref></cell>
+            </row>
+            <row>
+                <cell>Irrational algebraic expressions involving <m>\sqrt{a + bx}</m> or <m>\sqrt[n]{a + bx}</m></cell>
+                <cell><xref ref="ch3-section-a" text="custom">16, 17</xref></cell>
+            </row>
+            <row>
+                <cell><lq/> <lq/> <lq/> <lq/> <m>\sqrt{a + bx}</m> and <m>\sqrt{a' + b'x}</m></cell>
+                <cell><xref ref="ch3-section-b" text="custom">18, 19</xref></cell>
+            </row>
+            <row>
+                <cell><lq/> <lq/> <lq/> <lq/> <m>\sqrt{x^2 \pm a^2}</m> or <m>\sqrt{a^2 - x^2}</m></cell>
+                <cell><xref ref="ch3-section-c" text="custom">20<ndash/>23</xref></cell>
+            </row>
+            <row>
+                <!-- Printed in this place, between 20-23 and 23-27, though its page is 31. -->
+                <cell><lq/> <lq/> <lq/> <lq/> <m>\sqrt{2ax - x^2}</m></cell>
+                <cell><xref ref="ch4-eq-214" text="custom">31</xref></cell>
+            </row>
+            <row>
+                <cell><lq/> <lq/> <lq/> <lq/> <m>\sqrt{a + bx + cx^2}</m></cell>
+                <cell><xref ref="ch3-section-d" text="custom">23<ndash/>27</xref></cell>
+            </row>
+            <row>
+                <cell><lq/> <lq/> <lq/> <lq/> <m>(a' + b'x)</m> and <m>\sqrt{a + bx + cx^2}</m></cell>
+                <cell><xref ref="ch3-section-e" text="custom">27<ndash/>30</xref></cell>
+            </row>
+            <row>
+                <cell>Miscellaneous algebraic expressions</cell>
+                <cell><xref ref="ch4-eq-221" text="custom">32<ndash/>34</xref></cell>
+            </row>
+            <row>
+                <cell>General transcendental forms</cell>
+                <cell><xref ref="ch5" text="custom">35<ndash/>37</xref></cell>
+            </row>
+            <row>
+                <cell>Expressions involving simple direct trigonometric functions</cell>
+                <cell><xref ref="ch5-eq-260" text="custom">38<ndash/>51</xref></cell>
+            </row>
+            <row>
+                <cell>Expressions involving inverse trigonometric functions</cell>
+                <cell><xref ref="ch5-eq-380" text="custom">51<ndash/>53</xref></cell>
+            </row>
+            <row>
+                <cell>Exponential forms</cell>
+                <cell><xref ref="ch5-eq-401" text="custom">53<ndash/>56</xref></cell>
+            </row>
+            <row>
+                <cell>Logarithmic forms</cell>
+                <cell><xref ref="ch5-eq-426" text="custom">56<ndash/>58</xref></cell>
+            </row>
+            <row>
+                <cell>Expressions involving hyperbolic functions</cell>
+                <cell><xref ref="ch5-eq-446" text="custom">58<ndash/>61</xref></cell>
+            </row>
+            <row>
+                <cell>Miscellaneous definite integrals</cell>
+                <cell><xref ref="ch6" text="custom">62<ndash/>65</xref></cell>
+            </row>
+            <row>
+                <cell>Elliptic integrals</cell>
+                <cell><xref ref="ch7" text="custom">66<ndash/>72</xref></cell>
+            </row>
+        </tabular>
+    </paragraphs>
+
+    <!-- A short rule is printed between the two parts. -->
+    <paragraphs xml:id="index-auxiliary">
+        <title>Auxiliary formulas and tables</title>
+        <tabular halign="left">
+            <col/>
+            <col halign="right"/>
+            <row>
+                <cell>Trigonometric functions</cell>
+                <cell><xref ref="ch8-section-a" text="custom">73<ndash/>80</xref></cell>
+            </row>
+            <row>
+                <cell>Hyperbolic functions</cell>
+                <cell><xref ref="ch8-section-b" text="custom">81<ndash/>83</xref></cell>
+            </row>
+            <row>
+                <!-- One range for two sections: C (Elliptic Functions) and D (Bessel's Functions). The link goes to C. -->
+                <cell>Elliptic functions, Bessel's functions</cell>
+                <cell><xref ref="ch8-section-c" text="custom">84<ndash/>87</xref></cell>
+            </row>
+            <row>
+                <cell>Series</cell>
+                <cell><xref ref="ch8-section-e" text="custom">88<ndash/>96</xref></cell>
+            </row>
+            <row>
+                <cell>Derivatives</cell>
+                <cell><xref ref="ch8-section-f" text="custom">97<ndash/>106</xref></cell>
+            </row>
+            <row>
+                <cell>Green's Theorem and allied formulas</cell>
+                <cell><xref ref="ch8-section-g" text="custom">106<ndash/>109</xref></cell>
+            </row>
+            <row>
+                <cell>Table of mathematical constants</cell>
+                <cell><xref ref="ch8-section-h" text="custom">109</xref></cell>
+            </row>
+            <row>
+                <!-- The range 110-114 also covers section J (alternating currents, ch8-section-j); the link goes to I. -->
+                <cell>General formulas of integration</cell>
+                <cell><xref ref="ch8-section-i" text="custom">110<ndash/>114</xref></cell>
+            </row>
+            <row>
+                <cell>Note on interpolation</cell>
+                <cell>115<!-- XREF: page 115 (PDF 119), Note on interpolation, in entry "tables" --></cell>
+            </row>
+            <row>
+                <cell>Table of the probability integral</cell>
+                <cell>116<ndash/>120<!-- XREF: pages 116-120 (PDF 120-124), table of the probability integral, in entry "tables" --></cell>
+            </row>
+            <row>
+                <cell>Tables of elliptic integrals</cell>
+                <cell>121<ndash/>123<!-- XREF: pages 121-123 (PDF 125-127), tables of elliptic integrals, in entry "tables" --></cell>
+            </row>
+            <row>
+                <!-- The final s of "functions" is a damaged glyph (zoom hyp); read as s. -->
+                <cell>Table of hyperbolic functions</cell>
+                <cell>124<ndash/>127<!-- XREF: pages 124-127 (PDF 128-131), table of hyperbolic functions, in entry "tables" --></cell>
+            </row>
+            <row>
+                <cell>Table of values of <m>e^{-x}</m></cell>
+                <cell>127<!-- XREF: page 127 (PDF 131), table of values of e^{-x}, in entry "tables" --></cell>
+            </row>
+            <row>
+                <cell>Table of common logarithms of <m>e^x</m> and <m>e^{-x}</m></cell>
+                <cell>128, 129<!-- XREF: pages 128-129 (PDF 132-133), table of common logarithms of e^x and e^{-x}, in entry "tables" --></cell>
+            </row>
+            <row>
+                <cell>Five-place table of natural logarithms</cell>
+                <cell>130<ndash/>139<!-- XREF: pages 130-139 (PDF 134-143), five-place table of natural logarithms, in entry "tables" --></cell>
+            </row>
+            <row>
+                <cell>Table of logarithms of <m>\Gamma(x)</m></cell>
+                <cell>140<!-- XREF: page 140 (PDF 144), table of logarithms of Gamma(x), in entry "tables" --></cell>
+            </row>
+            <row>
+                <cell>Three-place table of natural trigonometric functions</cell>
+                <cell>141<!-- XREF: page 141 (PDF 145), three-place table of natural trigonometric functions, in entry "tables" --></cell>
+            </row>
+            <row>
+                <cell>Four-place table of common logarithms of numbers</cell>
+                <cell>142<ndash/>145<!-- XREF: pages 142-145 (PDF 146-149), four-place table of common logarithms, in entry "tables" --></cell>
+            </row>
+            <row>
+                <cell>Four-place table of trigonometric functions</cell>
+                <cell>146<ndash/>150<!-- XREF: pages 146-150 (PDF 150-154), four-place table of trigonometric functions, in entry "tables" --></cell>
+            </row>
+            <row>
+                <cell>Tables for reducing radians to degrees</cell>
+                <cell>151<!-- XREF: page 151 (PDF 155), tables for reducing radians to degrees, in entry "tables" --></cell>
+            </row>
+        </tabular>
+    </paragraphs>
 </appendix>
