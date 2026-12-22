@@ -1,0 +1,10 @@
+entry: ch6
+decisions:
+  - pdf_page: 67
+    where: "formula 485, numerator of the integrand"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed (p67-485b): the mark between 'sin x' and 'cos mx' stands at mid-height with a small tail, a damaged or tilted product dot rather than a baseline comma. A comma between two factors makes no sense, and the reading does not change the mathematics, so the product dot (as in 488) stays; the existing XML comment already records what the page shows."
+summary: "One finding, rejected: the comma-like mark in 485 is a damaged product dot that does not change the mathematics, already read as \\cdot with a comment. No changes to the transcription."
