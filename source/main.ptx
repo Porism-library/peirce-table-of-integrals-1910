@@ -27,12 +27,14 @@
         <title>A Short Table of Integrals</title>
 
         <frontmatter>
-            <bibinfo>
-                <author><personname>B. O. Peirce</personname></author>
-            </bibinfo>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
             <titlepage>
                 <titlepage-items/>
             </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
             <!-- Original: A Short Table of Integrals, printed pages [1]-[2] -->
             <xi:include href="entries/front-matter.ptx"/>
         </frontmatter>
