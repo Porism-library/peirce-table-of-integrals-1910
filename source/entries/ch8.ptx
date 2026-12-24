@@ -972,7 +972,7 @@
             and is written <m>\am(u, \operatorname{mod} k)</m>, or, more simply, <m>\am u</m>;
             <m>x \equiv \sin\phi \equiv \sn u</m>,
             <md>
-                <mrow>\sqrt{1 - x^2} \equiv \cos\phi \equiv \cn u,\quad \sqrt{1 - k^2x^2} \equiv \Delta\phi \equiv \operatorname{\Delta n} u \equiv \dn u,</mrow>
+                <mrow>\sqrt{1 - x^2} \equiv \cos\phi \equiv \cn u,\quad \sqrt{1 - k^2x^2} \equiv \Delta\phi \equiv \mathop{\Delta\mathrm{n}}\nolimits u \equiv \dn u,</mrow>
                 <mrow>K \equiv F(\tfrac{1}{2}\pi, k),\qquad K' \equiv F(\tfrac{1}{2}\pi, k').</mrow>
             </md>
             Hence,
