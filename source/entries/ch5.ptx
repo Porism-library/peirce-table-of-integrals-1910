@@ -84,9 +84,8 @@
     </p>
 
     <!-- Original: formula 250 -->
-    <!-- As printed: ", dx," follows the last fraction (zoom p40b). -->
-    <p>
-        <md xml:id="ch5-eq-250">\int f(x)\cdot\sin^{-1} x\cdot dx = \sin^{-1} x\cdot\phi(x) - \int \frac{\phi(x)\, dx}{\sqrt{1 - x^2}},\ dx, \tag{250}</md>
+    <p><fn xml:id="ch5-corrected-1">The original prints a second <m>dx</m> after the last fraction, an apparent misprint.</fn>
+        <md xml:id="ch5-eq-250">\int f(x)\cdot\sin^{-1} x\cdot dx = \sin^{-1} x\cdot\phi(x) - \int \frac{\phi(x)\, dx}{\sqrt{1 - x^2}}, \tag{250}</md>
         where <m>\phi(x) = \int f(x)\, dx</m>.
     </p>
 
@@ -792,11 +791,10 @@
     </p>
 
     <!-- Original: formula 357 -->
-    <!-- As printed: "nx cos x" in the numerator (zoom p52-357, 600 dpi), where 356 has "nx cos x" against sin x. -->
-    <p>
+    <p><fn xml:id="ch5-corrected-2">The original prints <m>nx\cos x</m>, an apparent misprint. Differentiation of the right-hand side requires it.</fn>
         <md>
             <mrow xml:id="ch5-eq-357">\int \frac{\cos^n x\, dx}{x^m} \amp \tag{357}</mrow>
-            <mrow>\amp = \frac{1}{(m - 1)(m - 2)}\left[\frac{\cos^{n-1} x(nx\cos x - (m - 2)\cos x)}{x^{m-1}}\right.</mrow>
+            <mrow>\amp = \frac{1}{(m - 1)(m - 2)}\left[\frac{\cos^{n-1} x(nx\sin x - (m - 2)\cos x)}{x^{m-1}}\right.</mrow>
             <mrow>\amp \left. - n^2\int \frac{\cos^n x\, dx}{x^{m-2}} + n(n - 1)\int \frac{\cos^{n-2} x\, dx}{x^{m-2}}\right].</mrow>
         </md>
     </p>
@@ -1218,12 +1216,11 @@
     </p>
 
     <!-- Original: formula 425 -->
-    <!-- As printed: "sin^{mx} x" in the first line of the right side (zoom p59-425a) and "cos^{m-1} x" in the second (zoom p59-425c), both at 600 dpi.  No period at the end. -->
-    <p>
+    <p><fn xml:id="ch5-corrected-3">The original prints <m>\cos^{m-1} x</m> in the second line of the right-hand side, an apparent misprint. Differentiation of the right-hand side requires it.</fn><fn xml:id="ch5-corrected-4">The original prints <m>\sin^{mx} x</m> in the first line of the right-hand side, an apparent misprint.</fn>
         <md>
             <mrow xml:id="ch5-eq-425">\int e^{ax}\sin^m x\cos^n x\, dx \amp \tag{425}</mrow>
-            <mrow>\amp = \frac{1}{(m + n)^2 + a^2}\left\{e^{ax}\sin^{mx} x\cos^{n-1} x(a\cos x + (m + n)\sin x)\right.</mrow>
-            <mrow>\amp \qquad - ma\int e^{ax}\sin^{m-1} x\cos^{m-1} x\, dx</mrow>
+            <mrow>\amp = \frac{1}{(m + n)^2 + a^2}\left\{e^{ax}\sin^m x\cos^{n-1} x(a\cos x + (m + n)\sin x)\right.</mrow>
+            <mrow>\amp \qquad - ma\int e^{ax}\sin^{m-1} x\cos^{n-1} x\, dx</mrow>
             <mrow>\amp \qquad \left. + (n - 1)(m + n)\int e^{ax}\sin^m x\cos^{n-2} x\, dx\right\}</mrow>
             <!-- page 56 (PDF 60) -->
             <mrow>\amp = \frac{1}{(m + n)^2 + a^2}\left\{e^{ax}\sin^{m-1} x\cos^n x(a\sin x - (m + n)\cos x)\right.</mrow>
@@ -1321,7 +1318,7 @@
         <md>
             <mrow xml:id="ch5-eq-439">\int \frac{\log(a + bx)\, dx}{x} \amp \tag{439}</mrow>
             <mrow>\amp = \log a\cdot\log x + \frac{bx}{a} - \frac{1}{2^2}\left(\frac{bx}{a}\right)^2 + \frac{1}{3^2}\left(\frac{bx}{a}\right)^3 - \cdots</mrow>
-            <mrow>\amp = \tfrac{1}{2}(\log bx)^2 - \frac{a}{bx} + \frac{1}{2^2}\left(\frac{a}{bx}\right)^2 - \frac{1}{3^2}\left(\frac{a}{bx}\right)^5 + \cdots.</mrow>
+            <mrow>\amp = \tfrac{1}{2}(\log bx)^2 - \frac{a}{bx} + \frac{1}{2^2}\left(\frac{a}{bx}\right)^2 - \frac{1}{3^2}\left(\frac{a}{bx}\right)^3 + \cdots.</mrow>
         </md>
     </p>
 

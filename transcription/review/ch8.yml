@@ -15,4 +15,68 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints 'w cos (z, u)', a misprint for (z, n). The transcription had silently corrected it. It is restored as printed, with an XML comment saying so."
+  - pdf_page: 87
+    where: 'p. 83, the number of formula 699'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\pm i\sinh x. \tag{799}'
+    corrected: '\pm i\sinh x. \tag{699}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 99
+    where: 'p. 95, formula 807'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'k^3\frac{\partial f(x, y)}{\partial y^3}'
+    corrected: 'k^3\frac{\partial^3 f(x, y)}{\partial y^3}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 104
+    where: 'p. 100, formula 863'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial^2f}{\partial^2v}'
+    corrected: '\frac{\partial^2f}{\partial v^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 104
+    where: 'p. 100, formula 864'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- 2D_zf\cdot D_xf\cdot D_xD_yf'
+    corrected: '- 2D_zf\cdot D_xf\cdot D_xD_zf'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 108
+    where: 'p. 104, formula 871'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\qquad \frac{dx}{D_yF_1\cdot D_zF_2'
+    corrected: '\qquad = \frac{dx}{D_yF_1\cdot D_zF_2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 110
+    where: 'p. 106, formula 878, last line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'v(D_x^2u + D_y^2v)'
+    corrected: 'v(D_x^2u + D_y^2u)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 115
+    where: 'p. 111, formula 919'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int\frac{F''}{F\sqrt{F^2 - b^2}}'
+    corrected: '\int\frac{F''\cdot dx}{F\sqrt{F^2 - b^2}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were confirmed on the scan. The integration variable of 815 is α, not a. The misprint (z, u) in 884 is now kept as printed, with a comment."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -59,8 +59,7 @@
             <col/>
             <row header="yes" bottom="minor"><cell><m>x</m></cell><cell>0</cell><cell>1</cell><cell>2</cell><cell>3</cell><cell>4</cell><cell>5</cell><cell>6</cell><cell>7</cell><cell>8</cell><cell>9</cell></row>
             <row><cell>0.00</cell><cell>0.00000</cell><cell>00113</cell><cell>00226</cell><cell>00339</cell><cell>00451</cell><cell>00564</cell><cell>00677</cell><cell>00790</cell><cell>00903</cell><cell>01016</cell></row>
-            <!-- 0.01, column 5: the page prints 01792 (between 01580 and 01805), kept as printed. -->
-            <row><cell>0.01</cell><cell>0.01128</cell><cell>01241</cell><cell>01354</cell><cell>01467</cell><cell>01580</cell><cell>01792</cell><cell>01805</cell><cell>01918</cell><cell>02031</cell><cell>02144</cell></row>
+            <row><cell>0.01</cell><cell>0.01128</cell><cell>01241</cell><cell>01354</cell><cell>01467</cell><cell>01580</cell><cell>01692<tn>Corrected (Porism note, not in the original). The original prints 01792, an apparent typo. The numbers beside it require 01692.</tn></cell><cell>01805</cell><cell>01918</cell><cell>02031</cell><cell>02144</cell></row>
             <row><cell>0.02</cell><cell>0.02256</cell><cell>02369</cell><cell>02482</cell><cell>02595</cell><cell>02708</cell><cell>02820</cell><cell>02933</cell><cell>03046</cell><cell>03159</cell><cell>03271</cell></row>
             <row><cell>0.03</cell><cell>0.03384</cell><cell>03497</cell><cell>03610</cell><cell>03722</cell><cell>03835</cell><cell>03948</cell><cell>04060</cell><cell>04173</cell><cell>04286</cell><cell>04398</cell></row>
             <!-- 0.04, column 6: the second digit is broken in the print (it shows as a speck); read 05187, which the run of values requires. -->
@@ -89,8 +88,7 @@
             <row><cell>0.26</cell><cell>0.28690</cell><cell>28795</cell><cell>28901</cell><cell>29006</cell><cell>29111</cell><cell>29217</cell><cell>29322</cell><cell>29427</cell><cell>29532</cell><cell>29637</cell></row>
             <row><cell>0.27</cell><cell>0.29742</cell><cell>29847</cell><cell>29952</cell><cell>30056</cell><cell>30161</cell><cell>30266</cell><cell>30370</cell><cell>30475</cell><cell>30579</cell><cell>30684</cell></row>
             <row><cell>0.28</cell><cell>0.30788</cell><cell>30892</cell><cell>30997</cell><cell>31101</cell><cell>31205</cell><cell>31309</cell><cell>31413</cell><cell>31517</cell><cell>31621</cell><cell>31725</cell></row>
-            <!-- 0.29, column 1: the page prints 31922 (between 31828 and 32036), kept as printed. -->
-            <row><cell>0.29</cell><cell>0.31828</cell><cell>31922</cell><cell>32036</cell><cell>32139</cell><cell>32243</cell><cell>32346</cell><cell>32450</cell><cell>32553</cell><cell>32656</cell><cell>32760</cell></row>
+            <row><cell>0.29</cell><cell>0.31828</cell><cell>31932<tn>Corrected (Porism note, not in the original). The original prints 31922, an apparent typo. The numbers beside it require 31932.</tn></cell><cell>32036</cell><cell>32139</cell><cell>32243</cell><cell>32346</cell><cell>32450</cell><cell>32553</cell><cell>32656</cell><cell>32760</cell></row>
             <row><cell>0.30</cell><cell>0.32863</cell><cell>32966</cell><cell>33069</cell><cell>33172</cell><cell>33275</cell><cell>33378</cell><cell>33480</cell><cell>33583</cell><cell>33686</cell><cell>33788</cell></row>
             <row><cell>0.31</cell><cell>0.33891</cell><cell>33993</cell><cell>34096</cell><cell>34198</cell><cell>34300</cell><cell>34403</cell><cell>34505</cell><cell>34607</cell><cell>34709</cell><cell>34811</cell></row>
             <row><cell>0.32</cell><cell>0.34913</cell><cell>35014</cell><cell>35116</cell><cell>35218</cell><cell>35319</cell><cell>35421</cell><cell>35523</cell><cell>35624</cell><cell>35725</cell><cell>35827</cell></row>
@@ -369,10 +367,9 @@
             <md>
                 <mrow>I = \frac{2}{\sqrt{\pi}}\left(x - \frac{x^3}{3\cdot 1\,!} + \frac{x^5}{5\cdot 2\,!} - \frac{x^7}{7\cdot 3\,!} + \cdots\right),</mrow>
             </md>
-            but for large values of <m>x</m>, the semiconvergent series
-            <!-- The numerator is printed e^{-x}, with no exponent 2 on the x (checked at 1200 dpi); kept as printed. -->
+            but for large values of <m>x</m>, the semiconvergent series<fn xml:id="tables-corrected-1">The original prints <m>e^{-x}</m>, an apparent misprint. The integral is that of <m>e^{-x^2}</m>.</fn>
             <md>
-                <mrow>I = 1 - \frac{e^{-x}}{x\sqrt{\pi}}\left(1 - \frac{1}{2\,x^2} + \frac{1\cdot 3}{(2x^2)^2} - \frac{1\cdot 3\cdot 5}{(2x^2)^3} + \cdots\right)</mrow>
+                <mrow>I = 1 - \frac{e^{-x^2}}{x\sqrt{\pi}}\left(1 - \frac{1}{2\,x^2} + \frac{1\cdot 3}{(2x^2)^2} - \frac{1\cdot 3\cdot 5}{(2x^2)^3} + \cdots\right)</mrow>
             </md>
             is convenient.
         </p>
@@ -739,16 +736,14 @@
             <row><cell>1.36</cell><cell>.2600</cell><cell>.3173</cell><cell>1.86</cell><cell>.4961</cell><cell>.5172</cell><cell>2.36</cell><cell>.7200</cell><cell>.7278</cell></row>
             <row><cell>1.37</cell><cell>.2650</cell><cell>.3211</cell><cell>1.87</cell><cell>.5007</cell><cell>.5213</cell><cell>2.37</cell><cell>.7244</cell><cell>.7320</cell></row>
             <row><cell>1.38</cell><cell>.2699</cell><cell>.3249</cell><cell>1.88</cell><cell>.5052</cell><cell>.5254</cell><cell>2.38</cell><cell>.7289</cell><cell>.7363</cell></row>
-            <!-- Third block: the argument of this row is printed 2.38, a second time (for 2.39); kept as printed. -->
-            <row><cell>1.39</cell><cell>.2748</cell><cell>.3288</cell><cell>1.89</cell><cell>.5098</cell><cell>.5296</cell><cell>2.38</cell><cell>.7333</cell><cell>.7406</cell></row>
+            <row><cell>1.39</cell><cell>.2748</cell><cell>.3288</cell><cell>1.89</cell><cell>.5098</cell><cell>.5296</cell><cell>2.39<tn>Corrected (Porism note, not in the original). The original prints 2.38, an apparent typo. The numbers beside it require 2.39.</tn></cell><cell>.7333</cell><cell>.7406</cell></row>
             <row><cell>1.40</cell><cell>.2797</cell><cell>.3326</cell><cell>1.90</cell><cell>.5143</cell><cell>.5337</cell><cell>2.40</cell><cell>.7377</cell><cell>.7448</cell></row>
             <row><cell>1.41</cell><cell>.2846</cell><cell>.3365</cell><cell>1.91</cell><cell>.5188</cell><cell>.5379</cell><cell>2.41</cell><cell>.7421</cell><cell>.7491</cell></row>
             <row><cell>1.42</cell><cell>.2895</cell><cell>.3403</cell><cell>1.92</cell><cell>.5234</cell><cell>.5421</cell><cell>2.42</cell><cell>.7465</cell><cell>.7534</cell></row>
             <row><cell>1.43</cell><cell>.2944</cell><cell>.3442</cell><cell>1.93</cell><cell>.5279</cell><cell>.5462</cell><cell>2.43</cell><cell>.7509</cell><cell>.7577</cell></row>
             <row><cell>1.44</cell><cell>.2993</cell><cell>.3481</cell><cell>1.94</cell><cell>.5324</cell><cell>.5504</cell><cell>2.44</cell><cell>.7553</cell><cell>.7619</cell></row>
             <row><cell>1.45</cell><cell>.3041</cell><cell>.3520</cell><cell>1.95</cell><cell>.5370</cell><cell>.5545</cell><cell>2.45</cell><cell>.7597</cell><cell>.7662</cell></row>
-            <!-- 1.96, l cosh x: printed .5687 (between .5545 and .5629); kept as printed. -->
-            <row><cell>1.46</cell><cell>.3090</cell><cell>.3559</cell><cell>1.96</cell><cell>.5415</cell><cell>.5687</cell><cell>2.46</cell><cell>.7642</cell><cell>.7705</cell></row>
+            <row><cell>1.46</cell><cell>.3090</cell><cell>.3559</cell><cell>1.96</cell><cell>.5415</cell><cell>.5587<tn>Corrected (Porism note, not in the original). The original prints .5687, an apparent typo. The numbers beside it require .5587.</tn></cell><cell>2.46</cell><cell>.7642</cell><cell>.7705</cell></row>
             <row><cell>1.47</cell><cell>.3138</cell><cell>.3598</cell><cell>1.97</cell><cell>.5460</cell><cell>.5629</cell><cell>2.47</cell><cell>.7686</cell><cell>.7748</cell></row>
             <row><cell>1.48</cell><cell>.3186</cell><cell>.3637</cell><cell>1.98</cell><cell>.5505</cell><cell>.5671</cell><cell>2.48</cell><cell>.7730</cell><cell>.7791</cell></row>
             <row><cell>1.49</cell><cell>.3234</cell><cell>.3676</cell><cell>1.99</cell><cell>.5550</cell><cell>.5713</cell><cell>2.49</cell><cell>.7774</cell><cell>.7833</cell></row>
@@ -965,8 +960,7 @@
             <row><cell>1.06</cell><cell>0.0 5827</cell><cell>5921</cell><cell>6015</cell><cell>6110</cell><cell>6204</cell><cell>6297</cell><cell>6391</cell><cell>6485</cell><cell>6579</cell><cell>6672</cell><cell>94</cell></row>
             <row><cell>1.07</cell><cell>0.0 6766</cell><cell>6859</cell><cell>6953</cell><cell>7046</cell><cell>7139</cell><cell>7232</cell><cell>7325</cell><cell>7418</cell><cell>7511</cell><cell>7603</cell><cell>93</cell></row>
             <row><cell>1.08</cell><cell>0.0 7696</cell><cell>7789</cell><cell>7881</cell><cell>7973</cell><cell>8066</cell><cell>8158</cell><cell>8250</cell><cell>8342</cell><cell>8434</cell><cell>8526</cell><cell>93<ndash/>92</cell></row>
-            <!-- 1.09, column 9: printed 9430 (between 9349 and 9531 of the next row); kept as printed. -->
-            <row bottom="minor"><cell>1.09</cell><cell>0.0 8618</cell><cell>8709</cell><cell>8801</cell><cell>8893</cell><cell>8984</cell><cell>9075</cell><cell>9167</cell><cell>9258</cell><cell>9349</cell><cell>9430</cell><cell>92<ndash/>91</cell></row>
+            <row bottom="minor"><cell>1.09</cell><cell>0.0 8618</cell><cell>8709</cell><cell>8801</cell><cell>8893</cell><cell>8984</cell><cell>9075</cell><cell>9167</cell><cell>9258</cell><cell>9349</cell><cell>9440<tn>Corrected (Porism note, not in the original). The original prints 9430, an apparent typo. The numbers beside it require 9440.</tn></cell><cell>92<ndash/>91</cell></row>
             <row><cell>1.10</cell><cell>0.0 9531</cell><cell>9622</cell><cell>9713</cell><cell>9803</cell><cell>9894</cell><cell>9985</cell><cell>*0075</cell><cell>0165</cell><cell>0256</cell><cell>0346</cell><cell>91<ndash/>90</cell></row>
             <row><cell>1.11</cell><cell>0.1 0436</cell><cell>0526</cell><cell>0616</cell><cell>0706</cell><cell>0796</cell><cell>0885</cell><cell>0975</cell><cell>1065</cell><cell>1154</cell><cell>1244</cell><cell>90<ndash/>89</cell></row>
             <row><cell>1.12</cell><cell>0.1 1333</cell><cell>1422</cell><cell>1511</cell><cell>1600</cell><cell>1689</cell><cell>1778</cell><cell>1867</cell><cell>1956</cell><cell>2045</cell><cell>2133</cell><cell>89</cell></row>
@@ -977,8 +971,7 @@
             <row><cell>1.17</cell><cell>0.1 5700</cell><cell>5786</cell><cell>5871</cell><cell>5956</cell><cell>6042</cell><cell>6127</cell><cell>6212</cell><cell>6297</cell><cell>6382</cell><cell>6467</cell><cell>85</cell></row>
             <row><cell>1.18</cell><cell>0.1 6551</cell><cell>6636</cell><cell>6721</cell><cell>6805</cell><cell>6890</cell><cell>6974</cell><cell>7059</cell><cell>7143</cell><cell>7227</cell><cell>7311</cell><cell>85<ndash/>84</cell></row>
             <row bottom="minor"><cell>1.19</cell><cell>0.1 7395</cell><cell>7479</cell><cell>7563</cell><cell>7647</cell><cell>7731</cell><cell>7815</cell><cell>7898</cell><cell>7982</cell><cell>8065</cell><cell>8149</cell><cell>84<ndash/>83</cell></row>
-            <!-- 1.20, column 9: printed 9979 (between 8897 and 9062 of the next row); kept as printed. -->
-            <row><cell>1.20</cell><cell>0.1 8232</cell><cell>8315</cell><cell>8399</cell><cell>8482</cell><cell>8565</cell><cell>8648</cell><cell>8731</cell><cell>8814</cell><cell>8897</cell><cell>9979</cell><cell>83</cell></row>
+            <row><cell>1.20</cell><cell>0.1 8232</cell><cell>8315</cell><cell>8399</cell><cell>8482</cell><cell>8565</cell><cell>8648</cell><cell>8731</cell><cell>8814</cell><cell>8897</cell><cell>8979<tn>Corrected (Porism note, not in the original). The original prints 9979, an apparent typo. The numbers beside it require 8979.</tn></cell><cell>83</cell></row>
             <row><cell>1.21</cell><cell>0.1 9062</cell><cell>9145</cell><cell>9227</cell><cell>9310</cell><cell>9392</cell><cell>9474</cell><cell>9557</cell><cell>9639</cell><cell>9721</cell><cell>9803</cell><cell>83<ndash/>82</cell></row>
             <row><cell>1.22</cell><cell>0.1 9885</cell><cell>9967</cell><cell>*0049</cell><cell>0131</cell><cell>0212</cell><cell>0294</cell><cell>0376</cell><cell>0457</cell><cell>0539</cell><cell>0620</cell><cell>82<ndash/>81</cell></row>
             <row><cell>1.23</cell><cell>0.2 0701</cell><cell>0783</cell><cell>0864</cell><cell>0945</cell><cell>1026</cell><cell>1107</cell><cell>1188</cell><cell>1269</cell><cell>1350</cell><cell>1430</cell><cell>81</cell></row>
@@ -987,8 +980,7 @@
             <row><cell>1.26</cell><cell>0.2 3111</cell><cell>3191</cell><cell>3270</cell><cell>3349</cell><cell>3428</cell><cell>3507</cell><cell>3586</cell><cell>3665</cell><cell>3744</cell><cell>3823</cell><cell>79</cell></row>
             <row><cell>1.27</cell><cell>0.2 3902</cell><cell>3980</cell><cell>4059</cell><cell>4138</cell><cell>4216</cell><cell>4295</cell><cell>4373</cell><cell>4451</cell><cell>4530</cell><cell>4608</cell><cell>79<ndash/>78</cell></row>
             <row><cell>1.28</cell><cell>0.2 4686</cell><cell>4764</cell><cell>4842</cell><cell>4920</cell><cell>4998</cell><cell>5076</cell><cell>5154</cell><cell>5231</cell><cell>5309</cell><cell>5387</cell><cell>78</cell></row>
-            <!-- 1.29, column 5: printed 5811 (between 5774 and 5928); kept as printed. -->
-            <row bottom="minor"><cell>1.29</cell><cell>0.2 5464</cell><cell>5542</cell><cell>5619</cell><cell>5697</cell><cell>5774</cell><cell>5811</cell><cell>5928</cell><cell>6005</cell><cell>6082</cell><cell>6159</cell><cell>77</cell></row>
+            <row bottom="minor"><cell>1.29</cell><cell>0.2 5464</cell><cell>5542</cell><cell>5619</cell><cell>5697</cell><cell>5774</cell><cell>5851<tn>Corrected (Porism note, not in the original). The original prints 5811, an apparent typo. The numbers beside it require 5851.</tn></cell><cell>5928</cell><cell>6005</cell><cell>6082</cell><cell>6159</cell><cell>77</cell></row>
             <row><cell>1.30</cell><cell>0.2 6236</cell><cell>6313</cell><cell>6390</cell><cell>6467</cell><cell>6544</cell><cell>6620</cell><cell>6697</cell><cell>6773</cell><cell>6850</cell><cell>6926</cell><cell>77<ndash/>76</cell></row>
             <row><cell>1.31</cell><cell>0.2 7003</cell><cell>7079</cell><cell>7155</cell><cell>7231</cell><cell>7308</cell><cell>7384</cell><cell>7460</cell><cell>7536</cell><cell>7612</cell><cell>7687</cell><cell>76</cell></row>
             <row><cell>1.32</cell><cell>0.2 7763</cell><cell>7839</cell><cell>7915</cell><cell>7990</cell><cell>8066</cell><cell>8141</cell><cell>8217</cell><cell>8292</cell><cell>8367</cell><cell>8443</cell><cell>76<ndash/>75</cell></row>
@@ -1001,10 +993,8 @@
             <row bottom="minor"><cell>1.39</cell><cell>0.3 2930</cell><cell>3002</cell><cell>3074</cell><cell>3146</cell><cell>3218</cell><cell>3289</cell><cell>3361</cell><cell>3433</cell><cell>3504</cell><cell>3576</cell><cell>72<ndash/>71</cell></row>
             <row><cell>1.40</cell><cell>0.3 3647</cell><cell>3719</cell><cell>3790</cell><cell>3861</cell><cell>3933</cell><cell>4004</cell><cell>4075</cell><cell>4146</cell><cell>4217</cell><cell>4288</cell><cell>71</cell></row>
             <row><cell>1.41</cell><cell>0.3 4359</cell><cell>4430</cell><cell>4501</cell><cell>4572</cell><cell>4642</cell><cell>4713</cell><cell>4784</cell><cell>4854</cell><cell>4925</cell><cell>4995</cell><cell>71<ndash/>70</cell></row>
-            <!-- 1.42, column 8: printed 5677 (between 5557 and 5697); kept as printed. -->
-            <row><cell>1.42</cell><cell>0.3 5066</cell><cell>5136</cell><cell>5206</cell><cell>5277</cell><cell>5347</cell><cell>5417</cell><cell>5487</cell><cell>5557</cell><cell>5677</cell><cell>5697</cell><cell>70</cell></row>
-            <!-- 1.43, column 8: printed 6335 (between 6256 and 6395); kept as printed. -->
-            <row><cell>1.43</cell><cell>0.3 5767</cell><cell>5837</cell><cell>5907</cell><cell>5977</cell><cell>6047</cell><cell>6116</cell><cell>6186</cell><cell>6256</cell><cell>6335</cell><cell>6395</cell><cell>70<ndash/>69</cell></row>
+            <row><cell>1.42</cell><cell>0.3 5066</cell><cell>5136</cell><cell>5206</cell><cell>5277</cell><cell>5347</cell><cell>5417</cell><cell>5487</cell><cell>5557</cell><cell>5627<tn>Corrected (Porism note, not in the original). The original prints 5677, an apparent typo. The numbers beside it require 5627.</tn></cell><cell>5697</cell><cell>70</cell></row>
+            <row><cell>1.43</cell><cell>0.3 5767</cell><cell>5837</cell><cell>5907</cell><cell>5977</cell><cell>6047</cell><cell>6116</cell><cell>6186</cell><cell>6256</cell><cell>6325<tn>Corrected (Porism note, not in the original). The original prints 6335, an apparent typo. The numbers beside it require 6325.</tn></cell><cell>6395</cell><cell>70<ndash/>69</cell></row>
             <row><cell>1.44</cell><cell>0.3 6464</cell><cell>6534</cell><cell>6603</cell><cell>6672</cell><cell>6742</cell><cell>6811</cell><cell>6880</cell><cell>6949</cell><cell>7018</cell><cell>7087</cell><cell>69</cell></row>
             <row><cell>1.45</cell><cell>0.3 7156</cell><cell>7225</cell><cell>7294</cell><cell>7363</cell><cell>7432</cell><cell>7501</cell><cell>7569</cell><cell>7638</cell><cell>7707</cell><cell>7775</cell><cell>69</cell></row>
             <row><cell>1.46</cell><cell>0.3 7844</cell><cell>7912</cell><cell>7981</cell><cell>8049</cell><cell>8117</cell><cell>8186</cell><cell>8254</cell><cell>8322</cell><cell>8390</cell><cell>8458</cell><cell>68</cell></row>
@@ -1199,8 +1189,7 @@
             <row><cell>2.75</cell><cell>1.0 1160</cell><cell>1196</cell><cell>1233</cell><cell>1269</cell><cell>1305</cell><cell>1342</cell><cell>1378</cell><cell>1414</cell><cell>1451</cell><cell>1487</cell><cell>36</cell></row>
             <row><cell>2.76</cell><cell>1.0 1523</cell><cell>1559</cell><cell>1596</cell><cell>1632</cell><cell>1668</cell><cell>1704</cell><cell>1740</cell><cell>1776</cell><cell>1813</cell><cell>1849</cell><cell>36</cell></row>
             <row><cell>2.77</cell><cell>1.0 1885</cell><cell>1921</cell><cell>1957</cell><cell>1993</cell><cell>2029</cell><cell>2065</cell><cell>2101</cell><cell>2137</cell><cell>2173</cell><cell>2209</cell><cell>36</cell></row>
-            <!-- 2.78, column 9: printed 2588 (between 2532 and 2604 of the next row); kept as printed. -->
-            <row><cell>2.78</cell><cell>1.0 2245</cell><cell>2281</cell><cell>2317</cell><cell>2353</cell><cell>2389</cell><cell>2425</cell><cell>2461</cell><cell>2497</cell><cell>2532</cell><cell>2588</cell><cell>36</cell></row>
+            <row><cell>2.78</cell><cell>1.0 2245</cell><cell>2281</cell><cell>2317</cell><cell>2353</cell><cell>2389</cell><cell>2425</cell><cell>2461</cell><cell>2497</cell><cell>2532</cell><cell>2568<tn>Corrected (Porism note, not in the original). The original prints 2588, an apparent typo. The numbers beside it require 2568.</tn></cell><cell>36</cell></row>
             <row bottom="minor"><cell>2.79</cell><cell>1.0 2604</cell><cell>2640</cell><cell>2676</cell><cell>2712</cell><cell>2747</cell><cell>2783</cell><cell>2819</cell><cell>2855</cell><cell>2890</cell><cell>2926</cell><cell>36</cell></row>
             <row><cell>2.80</cell><cell>1.0 2962</cell><cell>2998</cell><cell>3033</cell><cell>3069</cell><cell>3105</cell><cell>3140</cell><cell>3176</cell><cell>3212</cell><cell>3247</cell><cell>3283</cell><cell>36</cell></row>
             <row><cell>2.81</cell><cell>1.0 3318</cell><cell>3354</cell><cell>3390</cell><cell>3425</cell><cell>3461</cell><cell>3496</cell><cell>3532</cell><cell>3567</cell><cell>3603</cell><cell>3638</cell><cell>36<ndash/>35</cell></row>
@@ -1254,8 +1243,7 @@
             <row bottom="minor"><cell>3.09</cell><cell>1.1 2817</cell><cell>2849</cell><cell>2882</cell><cell>2914</cell><cell>2946</cell><cell>2979</cell><cell>3011</cell><cell>3043</cell><cell>3076</cell><cell>3108</cell><cell>32</cell></row>
             <row><cell>3.10</cell><cell>1.1 3140</cell><cell>3172</cell><cell>3205</cell><cell>3237</cell><cell>3269</cell><cell>3301</cell><cell>3334</cell><cell>3366</cell><cell>3398</cell><cell>3430</cell><cell>32</cell></row>
             <row><cell>3.11</cell><cell>1.1 3462</cell><cell>3494</cell><cell>3527</cell><cell>3559</cell><cell>3591</cell><cell>3623</cell><cell>3655</cell><cell>3687</cell><cell>3719</cell><cell>3751</cell><cell>32</cell></row>
-            <!-- 3.12, column 6: printed 3955 (between 3943 and 4007); kept as printed. -->
-            <row><cell>3.12</cell><cell>1.1 3783</cell><cell>3815</cell><cell>3847</cell><cell>3879</cell><cell>3911</cell><cell>3943</cell><cell>3955</cell><cell>4007</cell><cell>4039</cell><cell>4071</cell><cell>32</cell></row>
+            <row><cell>3.12</cell><cell>1.1 3783</cell><cell>3815</cell><cell>3847</cell><cell>3879</cell><cell>3911</cell><cell>3943</cell><cell>3975<tn>Corrected (Porism note, not in the original). The original prints 3955, an apparent typo. The numbers beside it require 3975.</tn></cell><cell>4007</cell><cell>4039</cell><cell>4071</cell><cell>32</cell></row>
             <row><cell>3.13</cell><cell>1.1 4103</cell><cell>4135</cell><cell>4167</cell><cell>4199</cell><cell>4231</cell><cell>4263</cell><cell>4295</cell><cell>4327</cell><cell>4359</cell><cell>4390</cell><cell>32</cell></row>
             <row><cell>3.14</cell><cell>1.1 4422</cell><cell>4454</cell><cell>4486</cell><cell>4518</cell><cell>4550</cell><cell>4581</cell><cell>4613</cell><cell>4645</cell><cell>4677</cell><cell>4708</cell><cell>32</cell></row>
             <row><cell>3.15</cell><cell>1.1 4740</cell><cell>4772</cell><cell>4804</cell><cell>4835</cell><cell>4867</cell><cell>4899</cell><cell>4931</cell><cell>4962</cell><cell>4994</cell><cell>5026</cell><cell>32</cell></row>
@@ -1361,8 +1349,7 @@
             <row><cell>3.95</cell><cell>1.3 7372</cell><cell>7397</cell><cell>7422</cell><cell>7447</cell><cell>7473</cell><cell>7498</cell><cell>7523</cell><cell>7549</cell><cell>7574</cell><cell>7599</cell><cell>25</cell></row>
             <row><cell>3.96</cell><cell>1.3 7624</cell><cell>7650</cell><cell>7675</cell><cell>7700</cell><cell>7725</cell><cell>7751</cell><cell>7776</cell><cell>7801</cell><cell>7826</cell><cell>7851</cell><cell>25</cell></row>
             <row><cell>3.97</cell><cell>1.3 7877</cell><cell>7902</cell><cell>7927</cell><cell>7952</cell><cell>7977</cell><cell>8002</cell><cell>8028</cell><cell>8053</cell><cell>8078</cell><cell>8103</cell><cell>25</cell></row>
-            <!-- 3.98, column 1: printed 8143 (between 8128 and 8178); kept as printed. -->
-            <row><cell>3.98</cell><cell>1.3 8128</cell><cell>8143</cell><cell>8178</cell><cell>8204</cell><cell>8229</cell><cell>8254</cell><cell>8279</cell><cell>8304</cell><cell>8329</cell><cell>8354</cell><cell>25</cell></row>
+            <row><cell>3.98</cell><cell>1.3 8128</cell><cell>8153<tn>Corrected (Porism note, not in the original). The original prints 8143, an apparent typo. The numbers beside it require 8153.</tn></cell><cell>8178</cell><cell>8204</cell><cell>8229</cell><cell>8254</cell><cell>8279</cell><cell>8304</cell><cell>8329</cell><cell>8354</cell><cell>25</cell></row>
             <row bottom="minor"><cell>3.99</cell><cell>1.3 8379</cell><cell>8404</cell><cell>8429</cell><cell>8454</cell><cell>8479</cell><cell>8504</cell><cell>8529</cell><cell>8554</cell><cell>8579</cell><cell>8604</cell><cell>25</cell></row>
             <row bottom="minor"><cell>4.00</cell><cell>1.3 8629</cell><cell>8654</cell><cell>8679</cell><cell>8704</cell><cell>8729</cell><cell>8754</cell><cell>8779</cell><cell>8804</cell><cell>8829</cell><cell>8854</cell><cell>25</cell></row>
             <row header="yes"><cell/><cell>0</cell><cell>1</cell><cell>2</cell><cell>3</cell><cell>4</cell><cell>5</cell><cell>6</cell><cell>7</cell><cell>8</cell><cell>9</cell><cell/></row>

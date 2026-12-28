@@ -114,9 +114,8 @@
     </p>
 
     <!-- Original: formula 497 -->
-    <!-- As printed: the condition reads "a > 0", though the formula has n and no a (zoom p67h). -->
-    <p>
-        <md xml:id="ch6-eq-497">\int_0^\infty \frac{e^{-nx}}{\sqrt{x}}\, dx = \sqrt{\frac{\pi}{n}}. \qquad a \gt 0. \tag{497}</md>
+    <p><fn xml:id="ch6-corrected-1">The original prints <m>a &gt; 0</m>, an apparent misprint. The formula has no <m>a</m>.</fn>
+        <md xml:id="ch6-eq-497">\int_0^\infty \frac{e^{-nx}}{\sqrt{x}}\, dx = \sqrt{\frac{\pi}{n}}. \qquad n \gt 0. \tag{497}</md>
     </p>
 
     <!-- page 64 (PDF 68) -->

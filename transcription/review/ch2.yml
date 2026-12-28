@@ -1,3 +1,13 @@
 entry: ch2
-decisions: []
+decisions:
+  - pdf_page: 18
+    where: 'p. 14'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{B^q}{x - b}'
+    corrected: '\frac{B_q}{x - b}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one reviewer (claude) reported no findings for PDF pages 9-19, and there was no checks file. A spot-check of PDF page 17 (formula 89 and the case ab'^2 - a'bb' + ca'^2 = 0) matched the transcription, so source/entries/ch2.ptx is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
