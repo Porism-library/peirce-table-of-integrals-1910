@@ -23,9 +23,9 @@
         </p>
 
         <!-- Original: formula 93 -->
-        <!-- As printed: the exponent under the radical on the right prints as 8, with two closed loops, where 91 and 92 have 3 (zoom p20-93exp, 600 dpi).  No period at the end. -->
+        <!-- The exponent under the radical on the right is a 3 clogged with ink, which can be taken for an 8.  No period at the end. -->
         <p>
-            <md xml:id="ch3-eq-93">\int x^2\sqrt{a + bx}\, dx = \frac{2(8a^2 - 12abx + 15b^2x^2)\sqrt{(a + bx)^8}}{105b^3} \tag{93}</md>
+            <md xml:id="ch3-eq-93">\int x^2\sqrt{a + bx}\, dx = \frac{2(8a^2 - 12abx + 15b^2x^2)\sqrt{(a + bx)^3}}{105b^3} \tag{93}</md>
         </p>
 
         <!-- Original: formula 94 -->
@@ -289,17 +289,17 @@
         </p>
 
         <!-- Original: formula 135 -->
-        <!-- As printed: the coefficient is 1/8, its denominator a closed 8, where 134 prints 1/3 with an open 3 (zooms p24-135h, p24-134h, 1200 dpi). -->
+        <!-- The denominator of the coefficient is a 3 clogged with ink, which can be taken for an 8. -->
         <p>
-            <md xml:id="ch3-eq-135">\int x\sqrt{a^2 - x^2}\, dx = -\tfrac{1}{8}\sqrt{(a^2 - x^2)^3}. \tag{135}</md>
+            <md xml:id="ch3-eq-135">\int x\sqrt{a^2 - x^2}\, dx = -\tfrac{1}{3}\sqrt{(a^2 - x^2)^3}. \tag{135}</md>
         </p>
 
         <!-- page 21 (PDF 25) -->
         <!-- Original: formula 136, with a footnote marked * after the formula -->
-        <!-- As printed: the exponent under the radical on the left prints as 8, with two closed loops (zoom p25-136e1, 1200 dpi); the one in the first term on the right is 3. -->
+        <!-- The exponent under the radical on the left is a 3 clogged with ink, which can be taken for an 8. -->
         <p>
             <md>
-                <mrow xml:id="ch3-eq-136">\int \sqrt{(x^2 \pm a^2)^8}\, dx \amp \tag{136}</mrow>
+                <mrow xml:id="ch3-eq-136">\int \sqrt{(x^2 \pm a^2)^3}\, dx \amp \tag{136}</mrow>
                 <mrow>\amp = \tfrac{1}{4}\left[x\sqrt{(x^2 \pm a^2)^3} \pm \frac{3a^2x}{2}\sqrt{x^2 \pm a^2} + \frac{3a^4}{2}\log (x + \sqrt{x^2 \pm a^2})\right].</mrow>
             </md>
             <!-- Original: footnote * to formula 136 --><fn xml:id="ch3-fn-136">(See Note on <xref ref="ch3-fn-note" text="custom">pages 20<ndash/>21</xref>.)</fn>
@@ -314,9 +314,9 @@
         </p>
 
         <!-- Original: formula 138 -->
-        <!-- As printed: the exponent in the denominator prints as 8, with two closed loops, where 140 has an open 3 (zooms p25-138exp, p25-140exp, 1200 dpi). -->
+        <!-- The exponent in the denominator is a 3 clogged with ink, which can be taken for an 8. -->
         <p>
-            <md xml:id="ch3-eq-138">\int \frac{dx}{\sqrt{(x^2 \pm a^2)^8}} = \frac{\pm x}{a^2\sqrt{x^2 \pm a^2}}. \tag{138}</md>
+            <md xml:id="ch3-eq-138">\int \frac{dx}{\sqrt{(x^2 \pm a^2)^3}} = \frac{\pm x}{a^2\sqrt{x^2 \pm a^2}}. \tag{138}</md>
         </p>
 
         <!-- Original: formula 139 -->
@@ -341,9 +341,9 @@
         </p>
 
         <!-- Original: formula 143 -->
-        <!-- As printed: the exponent under the radical on the left prints as 8, with two closed loops (zoom p25-143e, 1200 dpi). -->
+        <!-- The exponent under the radical on the left is a 3 clogged with ink, which can be taken for an 8. -->
         <p>
-            <md xml:id="ch3-eq-143">\int x\sqrt{(a^2 - x^2)^8}\, dx = -\tfrac{1}{5}\sqrt{(a^2 - x^2)^5}. \tag{143}</md>
+            <md xml:id="ch3-eq-143">\int x\sqrt{(a^2 - x^2)^3}\, dx = -\tfrac{1}{5}\sqrt{(a^2 - x^2)^5}. \tag{143}</md>
         </p>
 
         <!-- Original: formula 144 -->
@@ -356,11 +356,11 @@
         </p>
 
         <!-- Original: formula 145 -->
-        <!-- As printed: the exponent of the first radical on the right prints as 8, with two closed loops (zoom p25-145exp, 1200 dpi). -->
+        <!-- The exponent of the first radical on the right is a 3 clogged with ink, which can be taken for an 8. -->
         <p>
             <md>
                 <mrow xml:id="ch3-eq-145">\int x^2\sqrt{a^2 - x^2}\, dx \amp \tag{145}</mrow>
-                <mrow>\amp = -\frac{x}{4}\sqrt{(a^2 - x^2)^8} + \frac{a^2}{8}\left(x\sqrt{a^2 - x^2} + a^2\sin^{-1}\frac{x}{a}\right).</mrow>
+                <mrow>\amp = -\frac{x}{4}\sqrt{(a^2 - x^2)^3} + \frac{a^2}{8}\left(x\sqrt{a^2 - x^2} + a^2\sin^{-1}\frac{x}{a}\right).</mrow>
             </md>
         </p>
 

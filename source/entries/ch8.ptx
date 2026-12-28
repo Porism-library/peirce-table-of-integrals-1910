@@ -927,8 +927,8 @@
         </p>
 
         <!-- Original: formula 799 (as printed; it stands between 698 and 700) -->
-        <p>
-            <md xml:id="ch8-eq-699">\cosh\left(\frac{\pi i}{2} \pm x\right) = \pm i\sinh x. \tag{799}</md>
+        <p><fn xml:id="ch8-corrected-1">The original prints the number of this formula as 799, an apparent typo. It stands between 698 and 700.</fn>
+            <md xml:id="ch8-eq-699">\cosh\left(\frac{\pi i}{2} \pm x\right) = \pm i\sinh x. \tag{699}</md>
         </p>
 
         <!-- Original: formula 700 -->
@@ -1689,15 +1689,13 @@
         </p>
 
         <!-- Original: formula 807 (runs onto page 95, PDF 99) -->
-        <!-- As printed: the last term of the third-order bracket has "\partial f(x, y)" over "\partial y^3",
-             with no exponent on the upper partial sign (zoom p99a). -->
-        <p>
+        <p><fn xml:id="ch8-corrected-2">The original prints <m>\partial f(x, y)</m> in the last fraction of the third-order term, an apparent misprint. It is the third derivative.</fn>
             <md>
                 <mrow xml:id="ch8-eq-807">f(x + h, y + k) \amp = f(x, y) + \left(h\frac{\partial f(x, y)}{\partial x} + k\frac{\partial f(x, y)}{\partial y}\right) \tag{807}</mrow>
                 <mrow>\amp \quad + \frac{1}{2!}\left(h^2\frac{\partial^2 f(x, y)}{\partial x^2} + 2hk\frac{\partial^2 f(x, y)}{\partial x\cdot\partial y} + k^2\frac{\partial^2 f(x, y)}{\partial y^2}\right)</mrow>
                 <!-- page 95 (PDF 99) -->
                 <mrow>\amp \quad + \frac{1}{3!}\biggl(h^3\frac{\partial^3 f(x, y)}{\partial x^3} + 3h^2k\frac{\partial^3 f(x, y)}{\partial y\cdot\partial x^2} + 3hk^2\frac{\partial^3 f(x, y)}{\partial x\cdot\partial y^2}</mrow>
-                <mrow>\amp \quad + k^3\frac{\partial f(x, y)}{\partial y^3}\biggr) + \cdots + R_n</mrow>
+                <mrow>\amp \quad + k^3\frac{\partial^3 f(x, y)}{\partial y^3}\biggr) + \cdots + R_n</mrow>
                 <mrow>\amp = f(x, y) + (hD_x + kD_y)f(x, y) + \frac{1}{2!}(hD_x + kD_y)^2f(x, y)</mrow>
                 <mrow>\amp \quad + \cdots + \frac{1}{(n - 1)!}(hD_x + kD_y)^{n - 1}f(x, y)</mrow>
                 <mrow>\amp \quad + \frac{1}{n!}(hD_x + kD_y)^nf(x + \theta h, y + \theta k).</mrow>
@@ -2029,12 +2027,11 @@
         </p>
 
         <!-- Original: formula 863 -->
-        <!-- As printed: the third term of the second derivative has "\partial^2 v" in its denominator (zoom p104b). -->
-        <p>
+        <p><fn xml:id="ch8-corrected-3">The original prints <m>\partial^2 v</m> in a denominator, an apparent misprint.</fn>
             <md>
                 <mrow xml:id="ch8-eq-863">\amp \text{If } y = f(u, v),\ u = \phi(x), \text{ and } v = \psi(x), \tag{863}</mrow>
                 <mrow>\amp \frac{df}{dx} = \frac{\partial f}{\partial u}\cdot\frac{du}{dx} + \frac{\partial f}{\partial v}\cdot\frac{dv}{dx} = u'\cdot D_uf + v'\cdot D_vf,</mrow>
-                <mrow>\amp \frac{d^2f}{dx^2} = \frac{\partial^2f}{\partial u^2}\cdot\left(\frac{du}{dx}\right)^2 + 2\frac{\partial^2f}{\partial u\cdot\partial v}\cdot\frac{du}{dx}\cdot\frac{dv}{dx} + \frac{\partial^2f}{\partial^2v}\cdot\left(\frac{dv}{dx}\right)^2</mrow>
+                <mrow>\amp \frac{d^2f}{dx^2} = \frac{\partial^2f}{\partial u^2}\cdot\left(\frac{du}{dx}\right)^2 + 2\frac{\partial^2f}{\partial u\cdot\partial v}\cdot\frac{du}{dx}\cdot\frac{dv}{dx} + \frac{\partial^2f}{\partial v^2}\cdot\left(\frac{dv}{dx}\right)^2</mrow>
                 <mrow>\amp \qquad\qquad + \frac{\partial f}{\partial u}\cdot\frac{d^2u}{dx^2} + \frac{\partial f}{\partial v}\cdot\frac{d^2v}{dx^2}</mrow>
                 <mrow>\amp \qquad = u'^2\cdot D^2_uf + 2u'\cdot v'\cdot D_uD_vf + v'^2\cdot D_v^2f</mrow>
                 <mrow>\amp \qquad\qquad + u''\cdot D_uf + v''\cdot D_vf.</mrow>
@@ -2042,13 +2039,11 @@
         </p>
 
         <!-- Original: formula 864 -->
-        <!-- As printed: "D_x D_y f" in the second line of D_x^2 z (zoom p104d, 600 dpi).
-             The exponents of the last (D_z f) in both fractions are partly broken; read as 3. -->
-        <p>
+        <p><fn xml:id="ch8-corrected-4">The original prints <m>D_xD_yf</m> in <m>D_x^2z</m>, an apparent misprint. There is no differentiation with respect to <m>y</m> in it.</fn>
             <md>
                 <mrow xml:id="ch8-eq-864">\amp \text{If } f(x, y, z) = 0,\ D_xz = -D_xf/D_zf, \tag{864}</mrow>
                 <mrow>\amp D_x^2z = -[D_x^2f\cdot(D_zf)^2</mrow>
-                <mrow>\amp \qquad - 2D_zf\cdot D_xf\cdot D_xD_yf + D_z^2f(D_xf)^2]/(D_zf)^3,</mrow>
+                <mrow>\amp \qquad - 2D_zf\cdot D_xf\cdot D_xD_zf + D_z^2f(D_xf)^2]/(D_zf)^3,</mrow>
                 <mrow>\amp D_xD_yz = -[D_xD_yf\cdot(D_zf)^2 - D_zf\,D_xf\cdot D_yD_zf</mrow>
                 <mrow>\amp \qquad + D_zf\cdot D_yf\cdot D_xD_zf + D_xf\cdot D_yf\cdot D_z^2f]/(D_zf)^3.</mrow>
             </md>
@@ -2187,13 +2182,11 @@
         </p>
 
         <!-- Original: formula 871 -->
-        <!-- As printed: no sign of equality before the third fraction, which stands alone on the
-             line below (zoom p108d, 600 dpi). -->
-        <p>
+        <p><fn xml:id="ch8-corrected-5">The original prints the third fraction without a sign of equality before it, an apparent typo.</fn>
             <md>
                 <mrow xml:id="ch8-eq-871">\amp \text{If } F_1(x, y, z) = 0, \text{ and } F_2(x, y, z) = 0, \tag{871}</mrow>
                 <mrow>\amp \frac{dy}{D_zF_1\cdot D_xF_2 - D_zF_2\cdot D_xF_1} = \frac{dz}{D_xF_1\cdot D_yF_2 - D_xF_2\cdot D_yF_1}</mrow>
-                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \frac{dx}{D_yF_1\cdot D_zF_2 - D_yF_2\cdot D_zF_1}.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad = \frac{dx}{D_yF_1\cdot D_zF_2 - D_yF_2\cdot D_zF_1}.</mrow>
             </md>
         </p>
 
@@ -2297,13 +2290,11 @@
         </p>
 
         <!-- Original: formula 878 -->
-        <!-- As printed: the last line ends "D_y^2 v" where the first line's pattern has u
-             (zoom p110d, 600 dpi; the letter is the book's italic v, which on this page looks like an r). -->
-        <p>
+        <p><fn xml:id="ch8-corrected-6">The original prints <m>D_y^2v</m> in the last line, an apparent misprint. Compare the line before it, with <m>u</m> and <m>v</m> exchanged.</fn>
             <md>
                 <mrow xml:id="ch8-eq-878">\iint(D_xu\cdot D_xv + D_yu\cdot D_yv)\,dA \amp \tag{878}</mrow>
                 <mrow>\amp = \int u\cdot D_nv\cdot ds - \iint u(D_x^2v + D_y^2v)\,dA</mrow>
-                <mrow>\amp = \int v\cdot D_nu\cdot ds - \iint v(D_x^2u + D_y^2v)\,dA.</mrow>
+                <mrow>\amp = \int v\cdot D_nu\cdot ds - \iint v(D_x^2u + D_y^2u)\,dA.</mrow>
             </md>
         </p>
 
@@ -2353,10 +2344,9 @@
         </p>
 
         <!-- Original: formula 884 -->
-        <!-- As printed: the last angle reads (z, u); (z, n) is meant. -->
         <p>
             <md>
-                <mrow xml:id="ch8-eq-884">\iint[u\cos(x, n) + v\cos(y, n) + w\cos(z, u)]\,dS \amp \tag{884}</mrow>
+                <mrow xml:id="ch8-eq-884">\iint[u\cos(x, n) + v\cos(y, n) + w\cos(z, n)]\,dS \amp \tag{884}</mrow>
                 <mrow>\amp = \iiint(D_xu + D_yv + D_zw)\,d\tau.</mrow>
             </md>
         </p>
@@ -2472,11 +2462,11 @@
             </md>
         </p>
 
-        <!-- Original: formula 397 (as printed; it is the 897 that the text above names, between 896 and 898).
-             The first digit is a clean 3 at 600 dpi (zoom p113d). No final period on the page. -->
+        <!-- Original: formula 897.  The first digit is a battered 8 whose left side is nearly gone, so that it looks
+             like a 3; the text above names 897. No final period on the page. -->
         <p>
             <md>
-                <mrow xml:id="ch8-eq-897">h_\xi\cdot h_\eta\cdot h_\zeta\biggl\{D_\xi\left(\frac{h_\xi}{h_\eta h_\zeta}\cdot D_\xi V\right) + D_\eta\left(\frac{h_\eta}{h_\xi h_\zeta}\cdot D_\eta V\right) \amp \tag{397}</mrow>
+                <mrow xml:id="ch8-eq-897">h_\xi\cdot h_\eta\cdot h_\zeta\biggl\{D_\xi\left(\frac{h_\xi}{h_\eta h_\zeta}\cdot D_\xi V\right) + D_\eta\left(\frac{h_\eta}{h_\xi h_\zeta}\cdot D_\eta V\right) \amp \tag{897}</mrow>
                 <mrow>\amp + D_\zeta\left(\frac{h_\zeta}{h_\xi h_\eta}\cdot D_\zeta V\right)\biggr\} = -4\pi\rho</mrow>
             </md>
         </p>
@@ -2622,9 +2612,8 @@
         </p>
 
         <!-- Original: formula 919 -->
-        <!-- As printed: the numerator is F' alone, with no dx (zoom p115b). -->
-        <p>
-            <md xml:id="ch8-eq-919">\int\frac{F'}{F\sqrt{F^2 - b^2}} = \frac{1}{b}\sec^{-1}\left(\frac{F}{b}\right). \tag{919}</md>
+        <p><fn xml:id="ch8-corrected-7">The original prints the numerator <m>F'</m> without <m>dx</m>, an apparent misprint. Compare <xref ref="ch8-eq-918" text="custom">formula 918</xref>.</fn>
+            <md xml:id="ch8-eq-919">\int\frac{F'\cdot dx}{F\sqrt{F^2 - b^2}} = \frac{1}{b}\sec^{-1}\left(\frac{F}{b}\right). \tag{919}</md>
         </p>
 
         <!-- Original: formula 920 -->

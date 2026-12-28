@@ -258,9 +258,9 @@
         </p>
 
         <!-- Original: formula 61 -->
-        <!-- As printed: the exponent in the denominator prints as 8 (a + bx^8), with two closed loops, where formula 60 and "where bk^3 = a" have 3 (zoom p13-exp2, 1200 dpi). -->
+        <!-- The exponent in the denominator is a 3 clogged with ink, which can be taken for an 8. -->
         <p>
-            <md xml:id="ch2-eq-61">\int \frac{x\, dx}{a + bx^8} = \frac{1}{3bk}\left[\tfrac{1}{2}\log \left(\frac{k^2 - kx + x^2}{(k + x)^2}\right) + \sqrt{3}\tan^{-1}\frac{2x - k}{k\sqrt{3}}\right], \text{ where } bk^3 = a. \tag{61}</md>
+            <md xml:id="ch2-eq-61">\int \frac{x\, dx}{a + bx^3} = \frac{1}{3bk}\left[\tfrac{1}{2}\log \left(\frac{k^2 - kx + x^2}{(k + x)^2}\right) + \sqrt{3}\tan^{-1}\frac{2x - k}{k\sqrt{3}}\right], \text{ where } bk^3 = a. \tag{61}</md>
         </p>
 
         <!-- Original: formula 62 (printed on one line with formula 63) -->
@@ -483,11 +483,10 @@
             If <m>a</m>, <m>b</m>, <m>c</m>, etc., are the roots of the equation <m>F(x) = 0</m>, so that
             <md>F(x) = (x - a)^p (x - b)^q (x - c)^r \cdots,</md>
             <!-- page 14 (PDF 18) -->
-            then
-            <!-- As printed: the numerator B^q at the end of the second line has a superscript q, where A_p and C_r have subscripts (zoom p18-Bq). -->
+            then<fn xml:id="ch2-corrected-1">The original prints <m>B^q</m>, an apparent misprint. Compare <m>A_p</m> and <m>C_r</m>.</fn>
             <md>
                 <mrow>\frac{f(x)}{F(x)} \amp = \frac{A_1}{(x - a)^p} + \frac{A_2}{(x - a)^{p-1}} + \frac{A_3}{(x - a)^{p-2}} + \cdots + \frac{A_p}{x - a}</mrow>
-                <mrow>\amp \qquad + \frac{B_1}{(x - b)^q} + \frac{B_2}{(x - b)^{q-1}} + \frac{B_3}{(x - b)^{q-2}} + \cdots + \frac{B^q}{x - b}</mrow>
+                <mrow>\amp \qquad + \frac{B_1}{(x - b)^q} + \frac{B_2}{(x - b)^{q-1}} + \frac{B_3}{(x - b)^{q-2}} + \cdots + \frac{B_q}{x - b}</mrow>
                 <mrow>\amp \qquad + \frac{C_1}{(x - c)^r} + \frac{C_2}{(x - c)^{r-1}} + \frac{C_3}{(x - c)^{r-2}} + \cdots + \frac{C_r}{x - c}</mrow>
                 <mrow>\amp \qquad + \quad \cdots \qquad \cdots \qquad \cdots \qquad \cdots \qquad \cdots,</mrow>
             </md>

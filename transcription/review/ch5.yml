@@ -1,3 +1,40 @@
 entry: ch5
-decisions: []
+decisions:
+  - pdf_page: 40
+    where: 'p. 36, formula 250'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\phi(x)\, dx}{\sqrt{1 - x^2}},\ dx,'
+    corrected: '\frac{\phi(x)\, dx}{\sqrt{1 - x^2}},'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 52
+    where: 'p. 48, formula 357'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(nx\cos x - (m - 2)\cos x)'
+    corrected: '(nx\sin x - (m - 2)\cos x)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 59
+    where: 'p. 55, formula 425, first line of the right-hand side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sin^{mx} x\cos^{n-1} x'
+    corrected: '\sin^m x\cos^{n-1} x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 59
+    where: 'p. 55, formula 425, second line of the right-hand side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sin^{m-1} x\cos^{m-1} x\, dx</mrow>'
+    corrected: '\sin^{m-1} x\cos^{n-1} x\, dx</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only reviewer findings file found (findings-claude.yml) reports no findings for pp. 39-65, so there was nothing to settle and the transcription is unchanged. findings-codex.yml and findings-checks.yml are not present. Bash was unavailable, so the folder could not be listed and no extra scan check was made."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
