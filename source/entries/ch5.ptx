@@ -791,7 +791,7 @@
     </p>
 
     <!-- Original: formula 357 -->
-    <p><fn xml:id="ch5-corrected-2">The original prints <m>nx\cos x</m>, an apparent misprint. Differentiation of the right-hand side requires it.</fn>
+    <p><fn xml:id="ch5-corrected-2">The original prints <m>nx\cos x</m>, an apparent misprint for <m>nx\sin x</m>. Differentiation of the right-hand side requires it.</fn>
         <md>
             <mrow xml:id="ch5-eq-357">\int \frac{\cos^n x\, dx}{x^m} \amp \tag{357}</mrow>
             <mrow>\amp = \frac{1}{(m - 1)(m - 2)}\left[\frac{\cos^{n-1} x(nx\sin x - (m - 2)\cos x)}{x^{m-1}}\right.</mrow>
@@ -1216,7 +1216,7 @@
     </p>
 
     <!-- Original: formula 425 -->
-    <p><fn xml:id="ch5-corrected-3">The original prints <m>\cos^{m-1} x</m> in the second line of the right-hand side, an apparent misprint. Differentiation of the right-hand side requires it.</fn><fn xml:id="ch5-corrected-4">The original prints <m>\sin^{mx} x</m> in the first line of the right-hand side, an apparent misprint.</fn>
+    <p><fn xml:id="ch5-corrected-3">The original prints <m>\cos^{m-1} x</m> in the second line of the right-hand side, an apparent misprint for <m>\cos^{n-1} x</m>. Differentiation of the right-hand side requires it.</fn><fn xml:id="ch5-corrected-4">The original prints <m>\sin^{mx} x</m> in the first line of the right-hand side, an apparent misprint for <m>\sin^m x</m>.</fn>
         <md>
             <mrow xml:id="ch5-eq-425">\int e^{ax}\sin^m x\cos^n x\, dx \amp \tag{425}</mrow>
             <mrow>\amp = \frac{1}{(m + n)^2 + a^2}\left\{e^{ax}\sin^m x\cos^{n-1} x(a\cos x + (m + n)\sin x)\right.</mrow>
