@@ -927,7 +927,7 @@
         </p>
 
         <!-- Original: formula 799 (as printed; it stands between 698 and 700) -->
-        <p><fn xml:id="ch8-corrected-1">The original prints the number of this formula as 799, an apparent typo. It stands between 698 and 700.</fn>
+        <p><fn xml:id="ch8-corrected-1">The original prints the number of this formula as 799, an apparent typo for 699. It stands between 698 and 700.</fn>
             <md xml:id="ch8-eq-699">\cosh\left(\frac{\pi i}{2} \pm x\right) = \pm i\sinh x. \tag{699}</md>
         </p>
 
@@ -1689,7 +1689,7 @@
         </p>
 
         <!-- Original: formula 807 (runs onto page 95, PDF 99) -->
-        <p><fn xml:id="ch8-corrected-2">The original prints <m>\partial f(x, y)</m> in the last fraction of the third-order term, an apparent misprint. It is the third derivative.</fn>
+        <p><fn xml:id="ch8-corrected-2">The original prints <m>\partial f(x, y)</m> in the last fraction of the third-order term, an apparent misprint for <m>\partial^3 f(x, y)</m>. It is the third derivative.</fn>
             <md>
                 <mrow xml:id="ch8-eq-807">f(x + h, y + k) \amp = f(x, y) + \left(h\frac{\partial f(x, y)}{\partial x} + k\frac{\partial f(x, y)}{\partial y}\right) \tag{807}</mrow>
                 <mrow>\amp \quad + \frac{1}{2!}\left(h^2\frac{\partial^2 f(x, y)}{\partial x^2} + 2hk\frac{\partial^2 f(x, y)}{\partial x\cdot\partial y} + k^2\frac{\partial^2 f(x, y)}{\partial y^2}\right)</mrow>
@@ -2027,7 +2027,7 @@
         </p>
 
         <!-- Original: formula 863 -->
-        <p><fn xml:id="ch8-corrected-3">The original prints <m>\partial^2 v</m> in a denominator, an apparent misprint.</fn>
+        <p><fn xml:id="ch8-corrected-3">The original prints <m>\partial^2 v</m> in a denominator, an apparent misprint for <m>\partial v^2</m>.</fn>
             <md>
                 <mrow xml:id="ch8-eq-863">\amp \text{If } y = f(u, v),\ u = \phi(x), \text{ and } v = \psi(x), \tag{863}</mrow>
                 <mrow>\amp \frac{df}{dx} = \frac{\partial f}{\partial u}\cdot\frac{du}{dx} + \frac{\partial f}{\partial v}\cdot\frac{dv}{dx} = u'\cdot D_uf + v'\cdot D_vf,</mrow>
@@ -2039,7 +2039,7 @@
         </p>
 
         <!-- Original: formula 864 -->
-        <p><fn xml:id="ch8-corrected-4">The original prints <m>D_xD_yf</m> in <m>D_x^2z</m>, an apparent misprint. There is no differentiation with respect to <m>y</m> in it.</fn>
+        <p><fn xml:id="ch8-corrected-4">The original prints <m>D_xD_yf</m> in <m>D_x^2z</m>, an apparent misprint for <m>D_xD_zf</m>. There is no differentiation with respect to <m>y</m> in it.</fn>
             <md>
                 <mrow xml:id="ch8-eq-864">\amp \text{If } f(x, y, z) = 0,\ D_xz = -D_xf/D_zf, \tag{864}</mrow>
                 <mrow>\amp D_x^2z = -[D_x^2f\cdot(D_zf)^2</mrow>
@@ -2290,7 +2290,7 @@
         </p>
 
         <!-- Original: formula 878 -->
-        <p><fn xml:id="ch8-corrected-6">The original prints <m>D_y^2v</m> in the last line, an apparent misprint. Compare the line before it, with <m>u</m> and <m>v</m> exchanged.</fn>
+        <p><fn xml:id="ch8-corrected-6">The original prints <m>D_y^2v</m> in the last line, an apparent misprint for <m>D_y^2u</m>. Compare the line before it, with <m>u</m> and <m>v</m> exchanged.</fn>
             <md>
                 <mrow xml:id="ch8-eq-878">\iint(D_xu\cdot D_xv + D_yu\cdot D_yv)\,dA \amp \tag{878}</mrow>
                 <mrow>\amp = \int u\cdot D_nv\cdot ds - \iint u(D_x^2v + D_y^2v)\,dA</mrow>
@@ -2612,7 +2612,7 @@
         </p>
 
         <!-- Original: formula 919 -->
-        <p><fn xml:id="ch8-corrected-7">The original prints the numerator <m>F'</m> without <m>dx</m>, an apparent misprint. Compare <xref ref="ch8-eq-918" text="custom">formula 918</xref>.</fn>
+        <p><fn xml:id="ch8-corrected-7">The original prints the numerator <m>F'</m> without <m>dx</m>, an apparent misprint for <m>F'\cdot dx</m>. Compare <xref ref="ch8-eq-918" text="custom">formula 918</xref>.</fn>
             <md xml:id="ch8-eq-919">\int\frac{F'\cdot dx}{F\sqrt{F^2 - b^2}} = \frac{1}{b}\sec^{-1}\left(\frac{F}{b}\right). \tag{919}</md>
         </p>
 

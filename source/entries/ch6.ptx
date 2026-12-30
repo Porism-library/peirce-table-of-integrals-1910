@@ -114,7 +114,7 @@
     </p>
 
     <!-- Original: formula 497 -->
-    <p><fn xml:id="ch6-corrected-1">The original prints <m>a &gt; 0</m>, an apparent misprint. The formula has no <m>a</m>.</fn>
+    <p><fn xml:id="ch6-corrected-1">The original prints <m>a &gt; 0</m>, an apparent misprint for <m>n &gt; 0</m>. The formula has no <m>a</m>.</fn>
         <md xml:id="ch6-eq-497">\int_0^\infty \frac{e^{-nx}}{\sqrt{x}}\, dx = \sqrt{\frac{\pi}{n}}. \qquad n \gt 0. \tag{497}</md>
     </p>
 

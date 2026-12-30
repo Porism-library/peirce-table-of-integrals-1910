@@ -483,7 +483,7 @@
             If <m>a</m>, <m>b</m>, <m>c</m>, etc., are the roots of the equation <m>F(x) = 0</m>, so that
             <md>F(x) = (x - a)^p (x - b)^q (x - c)^r \cdots,</md>
             <!-- page 14 (PDF 18) -->
-            then<fn xml:id="ch2-corrected-1">The original prints <m>B^q</m>, an apparent misprint. Compare <m>A_p</m> and <m>C_r</m>.</fn>
+            then<fn xml:id="ch2-corrected-1">The original prints <m>B^q</m>, an apparent misprint for <m>B_q</m>. Compare <m>A_p</m> and <m>C_r</m>.</fn>
             <md>
                 <mrow>\frac{f(x)}{F(x)} \amp = \frac{A_1}{(x - a)^p} + \frac{A_2}{(x - a)^{p-1}} + \frac{A_3}{(x - a)^{p-2}} + \cdots + \frac{A_p}{x - a}</mrow>
                 <mrow>\amp \qquad + \frac{B_1}{(x - b)^q} + \frac{B_2}{(x - b)^{q-1}} + \frac{B_3}{(x - b)^{q-2}} + \cdots + \frac{B_q}{x - b}</mrow>
